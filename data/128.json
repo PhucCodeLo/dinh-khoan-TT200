@@ -1,0 +1,109 @@
+{
+  "ma": "128",
+  "ten": "Đầu tư nắm giữ đến ngày đáo hạn",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 28",
+  "ban_chat": "Phản ánh các khoản đầu tư mà doanh nghiệp có ý định và khả năng nắm giữ đến ngày đáo hạn.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; không đánh giá lại theo giá trị thị trường.",
+  "ket_cau": {
+    "no": "Giá trị đầu tư phát sinh",
+    "co": "Thu hồi hoặc thanh lý khoản đầu tư"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Doanh nghiệp đầu tư nắm giữ đến ngày đáo hạn bằng tiền gửi ngân hàng",
+      "dinh_khoan": "Nợ 128 / Có 112"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1281",
+      "ten": "Tiền gửi có kỳ hạn",
+      "cap": 2,
+      "ban_chat": "Tiền gửi ngân hàng có kỳ hạn xác định.",
+      "pham_vi_su_dung": "Tiền gửi tiết kiệm, tiền gửi có kỳ hạn.",
+      "ket_cau": {
+        "no": "Gửi tiền có kỳ hạn",
+        "co": "Rút tiền gửi"
+      },
+      "nguyen_tac_ke_toan": "Theo giá trị thực tế gửi.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Gửi tiền có kỳ hạn 6 tháng tại ngân hàng",
+          "dinh_khoan": "Nợ 1281 / Có 112"
+        },
+        {
+          "nghiep_vu": "Đáo hạn rút tiền gửi có kỳ hạn",
+          "dinh_khoan": "Nợ 112 / Có 1281"
+        }
+      ]
+    },
+    {
+      "ma": "1282",
+      "ten": "Trái phiếu",
+      "cap": 2,
+      "ban_chat": "Trái phiếu nắm giữ đến ngày đáo hạn.",
+      "pham_vi_su_dung": "Đầu tư trái phiếu dài hạn, giữ đến ngày đáo hạn.",
+      "ket_cau": {
+        "no": "Mua trái phiếu",
+        "co": "Thu hồi trái phiếu"
+      },
+      "nguyen_tac_ke_toan": "Không đánh giá lại theo giá thị trường.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua trái phiếu doanh nghiệp nắm giữ đến ngày đáo hạn",
+          "dinh_khoan": "Nợ 1282 / Có 112"
+        },
+        {
+          "nghiep_vu": "Nhận tiền khi trái phiếu đến ngày đáo hạn",
+          "dinh_khoan": "Nợ 112 / Có 1282"
+        }
+      ]
+    },
+    {
+      "ma": "1283",
+      "ten": "Cho vay",
+      "cap": 2,
+      "ban_chat": "Các khoản cho vay nắm giữ đến ngày thu hồi.",
+      "pham_vi_su_dung": "Cho vay cá nhân, tổ chức có kỳ hạn.",
+      "ket_cau": {
+        "no": "Giải ngân cho vay",
+        "co": "Thu hồi cho vay"
+      },
+      "nguyen_tac_ke_toan": "Theo giá trị gốc khoản cho vay.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Cho đơn vị khác vay vốn có kỳ hạn",
+          "dinh_khoan": "Nợ 1283 / Có 112"
+        },
+        {
+          "nghiep_vu": "Thu hồi khoản cho vay khi đến hạn",
+          "dinh_khoan": "Nợ 112 / Có 1283"
+        }
+      ]
+    },
+    {
+      "ma": "1288",
+      "ten": "Các khoản đầu tư khác",
+      "cap": 2,
+      "ban_chat": "Các khoản đầu tư khác nắm giữ đến ngày đáo hạn.",
+      "pham_vi_su_dung": "Đầu tư không thuộc tiền gửi, trái phiếu hoặc cho vay.",
+      "ket_cau": {
+        "no": "Đầu tư phát sinh",
+        "co": "Thu hồi đầu tư"
+      },
+      "nguyen_tac_ke_toan": "Theo giá trị thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Đầu tư khác nắm giữ đến ngày đáo hạn",
+          "dinh_khoan": "Nợ 1288 / Có 112"
+        },
+        {
+          "nghiep_vu": "Thu hồi khoản đầu tư khác khi đáo hạn",
+          "dinh_khoan": "Nợ 112 / Có 1288"
+        }
+      ]
+    }
+  ]
+}

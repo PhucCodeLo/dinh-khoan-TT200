@@ -1,0 +1,28 @@
+{
+  "ma": "515",
+  "ten": "Doanh thu hoạt động tài chính",
+  "loai_tai_khoan": "Doanh thu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 78",
+  "ban_chat": "Phản ánh doanh thu từ hoạt động tài chính như lãi tiền gửi, cổ tức, chênh lệch tỷ giá.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi doanh thu phát sinh thực tế.",
+  "ket_cau": {
+    "no": "Giảm doanh thu",
+    "co": "Tăng doanh thu"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Nhận lãi tiền gửi ngân hàng",
+      "dinh_khoan": "Nợ 111, 112 / Có 515"
+    },
+    {
+      "nghiep_vu": "Nhận cổ tức từ công ty con",
+      "dinh_khoan": "Nợ 111 / Có 515"
+    },
+    {
+      "nghiep_vu": "Điều chỉnh chênh lệch tỷ giá tăng doanh thu",
+      "dinh_khoan": "Nợ 133 / Có 515"
+    }
+  ]
+}

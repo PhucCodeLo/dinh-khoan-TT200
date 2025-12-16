@@ -1,0 +1,20 @@
+{
+  "ma": "157",
+  "ten": "Hàng gửi đi bán",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 25",
+  "ban_chat": "Phản ánh giá trị hàng hóa, thành phẩm đã gửi cho khách hàng hoặc đại lý.",
+  "nguyen_tac_ke_toan": "Chưa ghi nhận doanh thu khi chưa xác định tiêu thụ.",
+  "ket_cau": {
+    "no": "Hàng gửi đi bán",
+    "co": "Hàng bán được hoặc thu hồi"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Gửi hàng cho đại lý",
+      "dinh_khoan": "Nợ 157 / Có 156, 155"
+    }
+  ]
+}

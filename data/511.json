@@ -1,0 +1,88 @@
+{
+  "ma": "511",
+  "ten": "Doanh thu bán hàng và cung cấp dịch vụ",
+  "loai_tai_khoan": "Doanh thu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 77",
+  "ban_chat": "Phản ánh doanh thu bán hàng hóa, thành phẩm và cung cấp dịch vụ trong kỳ.",
+  "nguyen_tac_ke_toan": "Ghi nhận doanh thu khi hàng hóa, dịch vụ đã chuyển giao cho khách hàng.",
+  "ket_cau": {
+    "no": "Giảm doanh thu",
+    "co": "Tăng doanh thu"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "5111",
+      "ten": "Doanh thu bán hàng hóa",
+      "cap": 2,
+      "ban_chat": "Doanh thu từ bán hàng hóa.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán hàng hóa cho khách",
+          "dinh_khoan": "Nợ 111, 112 / Có 5111"
+        }
+      ]
+    },
+    {
+      "ma": "5112",
+      "ten": "Doanh thu bán các thành phẩm",
+      "cap": 2,
+      "ban_chat": "Doanh thu từ bán thành phẩm sản xuất.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán thành phẩm nhập kho",
+          "dinh_khoan": "Nợ 111, 112 / Có 5112"
+        }
+      ]
+    },
+    {
+      "ma": "5113",
+      "ten": "Doanh thu cung cấp dịch vụ",
+      "cap": 2,
+      "ban_chat": "Doanh thu từ cung cấp dịch vụ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Cung cấp dịch vụ cho khách",
+          "dinh_khoan": "Nợ 111, 112 / Có 5113"
+        }
+      ]
+    },
+    {
+      "ma": "5114",
+      "ten": "Doanh thu trợ cấp, trợ giá",
+      "cap": 2,
+      "ban_chat": "Doanh thu từ trợ cấp, trợ giá nhận được.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận trợ cấp chính phủ",
+          "dinh_khoan": "Nợ 111 / Có 5114"
+        }
+      ]
+    },
+    {
+      "ma": "5117",
+      "ten": "Doanh thu kinh doanh bất động sản đầu tư",
+      "cap": 2,
+      "ban_chat": "Doanh thu từ bán bất động sản đầu tư.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán BĐS đầu tư",
+          "dinh_khoan": "Nợ 111, 112 / Có 5117"
+        }
+      ]
+    },
+    {
+      "ma": "5118",
+      "ten": "Doanh thu khác",
+      "cap": 2,
+      "ban_chat": "Các loại doanh thu khác ngoài bán hàng và dịch vụ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận doanh thu khác",
+          "dinh_khoan": "Nợ 111, 112 / Có 5118"
+        }
+      ]
+    }
+  ],
+  "vi_du_dinh_khoan": []
+}

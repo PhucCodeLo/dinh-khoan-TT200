@@ -1,0 +1,25 @@
+{
+  "ma": "335",
+  "ten": "Chi phí phải trả",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 53",
+  "ban_chat": "Phản ánh các chi phí phát sinh nhưng chưa thanh toán, bao gồm chi phí lương, nguyên liệu, dịch vụ.",
+  "pham_vi_su_dung": "Áp dụng cho các chi phí phải trả phát sinh trong kỳ kế toán, chưa thanh toán.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh chi phí và có chứng từ hợp pháp.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Thanh toán chi phí"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Phát sinh chi phí tiền lương tháng",
+      "dinh_khoan": "Nợ 6421 / Có 335"
+    },
+    {
+      "nghiep_vu": "Phát sinh chi phí mua nguyên vật liệu chưa thanh toán",
+      "dinh_khoan": "Nợ 621 / Có 335"
+    }
+  ],
+  "tai_khoan_con": []
+}

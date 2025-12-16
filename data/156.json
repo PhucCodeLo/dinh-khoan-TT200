@@ -1,0 +1,92 @@
+{
+  "ma": "156",
+  "ten": "Hàng hóa",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+  "ban_chat": "Phản ánh giá trị hàng hóa mua về để bán.",
+  "pham_vi_su_dung": "Áp dụng cho tất cả hàng hóa mua về để bán hoặc xuất kinh doanh.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết giá mua và chi phí thu mua. Ghi nhận khi hàng hóa nhập kho và xuất bán thực tế.",
+  "ket_cau": {
+    "no": "Nhập kho hàng hóa",
+    "co": "Xuất bán"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Nhập kho toàn bộ hàng hóa mua về",
+      "dinh_khoan": "Nợ 156 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Xuất bán hàng hóa cho khách hàng",
+      "dinh_khoan": "Nợ 111, 112 / Có 156"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1561",
+      "ten": "Giá mua hàng hóa",
+      "cap": 2,
+      "ban_chat": "Giá mua chưa bao gồm chi phí thu mua.",
+      "pham_vi_su_dung": "Theo dõi giá gốc mua hàng hóa riêng biệt.",
+      "ket_cau": {
+        "no": "Mua hàng",
+        "co": "Xuất kho"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn mua hàng.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua hàng hóa nhập kho",
+          "dinh_khoan": "Nợ 1561 / Có 111, 112"
+        },
+        {
+          "nghiep_vu": "Xuất bán hàng hóa",
+          "dinh_khoan": "Nợ 111, 112 / Có 1561"
+        }
+      ]
+    },
+    {
+      "ma": "1562",
+      "ten": "Chi phí thu mua hàng hóa",
+      "cap": 2,
+      "ban_chat": "Chi phí vận chuyển, bốc xếp phát sinh liên quan đến hàng hóa mua về.",
+      "pham_vi_su_dung": "Ghi nhận chi phí thực tế cho hàng hóa nhập kho.",
+      "ket_cau": {
+        "no": "Chi phí thu mua",
+        "co": "Phân bổ chi phí"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận chi phí thực tế phát sinh cho hàng hóa mua về.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thanh toán chi phí vận chuyển hàng nhập",
+          "dinh_khoan": "Nợ 1562 / Có 111, 112"
+        },
+        {
+          "nghiep_vu": "Phân bổ chi phí thu mua vào giá vốn hàng bán",
+          "dinh_khoan": "Nợ 632 / Có 1562"
+        }
+      ]
+    },
+    {
+      "ma": "1567",
+      "ten": "Hàng hóa bất động sản",
+      "cap": 2,
+      "ban_chat": "Hàng hóa là bất động sản, phản ánh dự án BĐS để bán.",
+      "pham_vi_su_dung": "Dự án BĐS hoàn thành, sẵn sàng bán.",
+      "ket_cau": {
+        "no": "Giá trị BĐS",
+        "co": "Bán BĐS"
+      },
+      "nguyen_tac_ke_toan": "Theo giá gốc dự án BĐS và chi phí liên quan.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhập kho BĐS",
+          "dinh_khoan": "Nợ 1567 / Có 111, 112, 241"
+        },
+        {
+          "nghiep_vu": "Bán BĐS cho khách hàng",
+          "dinh_khoan": "Nợ 111, 112 / Có 1567"
+        }
+      ]
+    }
+  ]
+}

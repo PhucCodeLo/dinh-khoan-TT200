@@ -1,0 +1,20 @@
+{
+  "ma": "154",
+  "ten": "Chi phí sản xuất, kinh doanh dở dang",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 27",
+  "ban_chat": "Phản ánh chi phí sản xuất, kinh doanh chưa hoàn thành tại thời điểm báo cáo.",
+  "nguyen_tac_ke_toan": "Tập hợp theo đối tượng chịu chi phí.",
+  "ket_cau": {
+    "no": "Chi phí sản xuất phát sinh",
+    "co": "Kết chuyển khi hoàn thành"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Tập hợp chi phí sản xuất",
+      "dinh_khoan": "Nợ 154 / Có 621, 622, 627"
+    }
+  ]
+}

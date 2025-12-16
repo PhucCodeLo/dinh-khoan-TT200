@@ -1,0 +1,123 @@
+{
+  "ma": "623",
+  "ten": "Chi phí sử dụng máy thi công",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 76",
+  "ban_chat": "Phản ánh chi phí sử dụng máy thi công, thiết bị trong sản xuất hoặc xây dựng.",
+  "nguyen_tac_ke_toan": "Theo chứng từ thực tế sử dụng máy, vật tư, nhân công phục vụ máy.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Hoàn nhập, giảm chi phí"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "6231",
+      "ten": "Chi phí nhân công",
+      "cap": 2,
+      "ban_chat": "Tiền lương công nhân vận hành máy thi công.",
+      "pham_vi_su_dung": "Công nhân vận hành máy",
+      "ket_cau": {
+        "no": "Trả lương nhân công",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo bảng lương và chứng từ trả lương.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trả lương công nhân vận hành máy",
+          "dinh_khoan": "Nợ 6231 / Có 3341"
+        }
+      ]
+    },
+    {
+      "ma": "6232",
+      "ten": "Chi phí nguyên, vật liệu",
+      "cap": 2,
+      "ban_chat": "Nguyên liệu, vật liệu dùng cho máy thi công.",
+      "pham_vi_su_dung": "Vật tư tiêu hao cho máy",
+      "ket_cau": {
+        "no": "Chi phí vật liệu",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo thực tế tiêu hao.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tiêu hao vật liệu cho máy thi công",
+          "dinh_khoan": "Nợ 6232 / Có 152, 153"
+        }
+      ]
+    },
+    {
+      "ma": "6233",
+      "ten": "Chi phí dụng cụ sản xuất",
+      "cap": 2,
+      "ban_chat": "Công cụ, dụng cụ dùng cho máy thi công.",
+      "pham_vi_su_dung": "Dụng cụ, thiết bị phụ trợ",
+      "ket_cau": {
+        "no": "Chi phí dụng cụ",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo thực tế sử dụng CCDC.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tiêu hao CCDC cho máy thi công",
+          "dinh_khoan": "Nợ 6233 / Có 153"
+        }
+      ]
+    },
+    {
+      "ma": "6234",
+      "ten": "Chi phí khấu hao máy thi công",
+      "cap": 2,
+      "ban_chat": "Khấu hao TSCĐ hữu hình phục vụ máy thi công.",
+      "pham_vi_su_dung": "Khấu hao thiết bị, máy móc",
+      "ket_cau": {
+        "no": "Chi phí khấu hao",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo phương pháp khấu hao tính theo TSCĐ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Khấu hao máy thi công tháng 12",
+          "dinh_khoan": "Nợ 6234 / Có 214"
+        }
+      ]
+    },
+    {
+      "ma": "6237",
+      "ten": "Chi phí dịch vụ mua ngoài",
+      "cap": 2,
+      "ban_chat": "Chi phí dịch vụ mua ngoài phục vụ máy thi công.",
+      "pham_vi_su_dung": "Dịch vụ mua ngoài",
+      "ket_cau": {
+        "no": "Chi phí dịch vụ",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn dịch vụ mua ngoài.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thanh toán dịch vụ mua ngoài cho máy thi công",
+          "dinh_khoan": "Nợ 6237 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "6238",
+      "ten": "Chi phí bằng tiền khác",
+      "cap": 2,
+      "ban_chat": "Chi phí bằng tiền mặt khác phục vụ máy thi công.",
+      "pham_vi_su_dung": "Chi phí tiền mặt",
+      "ket_cau": {
+        "no": "Chi phí phát sinh",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi tiền mặt khác cho máy thi công",
+          "dinh_khoan": "Nợ 6238 / Có 111"
+        }
+      ]
+    }
+  ]
+}

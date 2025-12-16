@@ -1,0 +1,20 @@
+{
+  "ma": "151",
+  "ten": "Hàng mua đang đi đường",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+  "ban_chat": "Phản ánh giá trị hàng hóa đã mua nhưng chưa về nhập kho.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi đã có quyền sở hữu.",
+  "ket_cau": {
+    "no": "Giá trị hàng mua",
+    "co": "Hàng về nhập kho"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Mua hàng chưa về kho",
+      "dinh_khoan": "Nợ 151 / Có 111, 112, 331"
+    }
+  ]
+}

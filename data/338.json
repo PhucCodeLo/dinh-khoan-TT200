@@ -1,0 +1,115 @@
+{
+  "ma": "338",
+  "ten": "Phải trả, phải nộp khác",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 56",
+  "ban_chat": "Phản ánh các khoản phải trả hoặc nộp ngoài các loại nợ đã phân loại.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản, có chứng từ hợp pháp.",
+  "ket_cau": {
+    "no": "Phát sinh khoản phải trả",
+    "co": "Thanh toán hoặc nộp"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3381",
+      "ten": "Tài sản thừa chờ giải quyết",
+      "cap": 2,
+      "ban_chat": "Phản ánh giá trị tài sản thừa chưa xác định.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Phát hiện tài sản thừa tiền mặt",
+          "dinh_khoan": "Nợ 3381 / Có 1111"
+        },
+        {
+          "nghiep_vu": "Phát hiện tài sản thừa hàng hóa",
+          "dinh_khoan": "Nợ 3381 / Có 156"
+        }
+      ]
+    },
+    {
+      "ma": "3382",
+      "ten": "Kinh phí công đoàn",
+      "cap": 2,
+      "ban_chat": "Kinh phí phải nộp công đoàn.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích nộp kinh phí công đoàn tháng",
+          "dinh_khoan": "Nợ 622 / Có 3382"
+        }
+      ]
+    },
+    {
+      "ma": "3383",
+      "ten": "Bảo hiểm xã hội",
+      "cap": 2,
+      "ban_chat": "Phải nộp BHXH cho người lao động.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích BHXH tháng 12",
+          "dinh_khoan": "Nợ 622 / Có 3383"
+        }
+      ]
+    },
+    {
+      "ma": "3384",
+      "ten": "Bảo hiểm y tế",
+      "cap": 2,
+      "ban_chat": "Phải nộp BHYT cho người lao động.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích BHYT tháng 12",
+          "dinh_khoan": "Nợ 622 / Có 3384"
+        }
+      ]
+    },
+    {
+      "ma": "3385",
+      "ten": "Phải trả về cổ phần hoá",
+      "cap": 2,
+      "ban_chat": "Khoản phải trả liên quan cổ phần hoá.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trả tiền cổ phần hoá cho nhà nước",
+          "dinh_khoan": "Nợ 3385 / Có 1111"
+        }
+      ]
+    },
+    {
+      "ma": "3386",
+      "ten": "Bảo hiểm thất nghiệp",
+      "cap": 2,
+      "ban_chat": "Phải nộp BHTN cho người lao động.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích BHTN tháng 12",
+          "dinh_khoan": "Nợ 622 / Có 3386"
+        }
+      ]
+    },
+    {
+      "ma": "3387",
+      "ten": "Doanh thu chưa thực hiện",
+      "cap": 2,
+      "ban_chat": "Doanh thu nhận trước chưa thực hiện nghĩa vụ cung cấp dịch vụ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận tiền đặt cọc của khách hàng",
+          "dinh_khoan": "Nợ 1111 / Có 3387"
+        }
+      ]
+    },
+    {
+      "ma": "3388",
+      "ten": "Phải trả, phải nộp khác",
+      "cap": 2,
+      "ban_chat": "Các khoản khác chưa phân loại.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích chi phí phát sinh khác chưa thanh toán",
+          "dinh_khoan": "Nợ 622 / Có 3388"
+        }
+      ]
+    }
+  ]
+}

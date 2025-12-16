@@ -1,0 +1,83 @@
+{
+  "ma": "229",
+  "ten": "Dự phòng tổn thất tài sản",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 40",
+  "ban_chat": "Phản ánh các khoản dự phòng giảm giá chứng khoán, hàng tồn kho, phải thu khó đòi…",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản dự phòng và đánh giá cuối kỳ.",
+  "ket_cau": {
+    "no": "Chi phí dự phòng",
+    "co": "Giảm dự phòng khi thực tế xảy ra"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "2291",
+      "ten": "Dự phòng giảm giá chứng khoán kinh doanh",
+      "cap": 2,
+      "ban_chat": "Dự phòng giảm giá chứng khoán ngắn hạn.",
+      "pham_vi_su_dung": "Chứng khoán kinh doanh tại thời điểm cuối kỳ.",
+      "ket_cau": {
+        "no": "Trích dự phòng",
+        "co": "Hồi phục dự phòng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích dự phòng giảm giá chứng khoán",
+          "dinh_khoan": "Nợ 635 / Có 2291"
+        }
+      ]
+    },
+    {
+      "ma": "2292",
+      "ten": "Dự phòng tổn thất đầu tư vào đơn vị khác",
+      "cap": 2,
+      "ban_chat": "Dự phòng giảm giá đầu tư vào đơn vị khác.",
+      "pham_vi_su_dung": "Đánh giá định kỳ các khoản đầu tư.",
+      "ket_cau": {
+        "no": "Trích dự phòng",
+        "co": "Hồi phục dự phòng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích dự phòng tổn thất đầu tư",
+          "dinh_khoan": "Nợ 635 / Có 2292"
+        }
+      ]
+    },
+    {
+      "ma": "2293",
+      "ten": "Dự phòng phải thu khó đòi",
+      "cap": 2,
+      "ban_chat": "Dự phòng các khoản phải thu không thu hồi được.",
+      "pham_vi_su_dung": "Khách hàng nợ xấu, khó thu hồi.",
+      "ket_cau": {
+        "no": "Trích dự phòng",
+        "co": "Hồi phục dự phòng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích dự phòng nợ xấu khách hàng",
+          "dinh_khoan": "Nợ 635 / Có 2293"
+        }
+      ]
+    },
+    {
+      "ma": "2294",
+      "ten": "Dự phòng giảm giá hàng tồn kho",
+      "cap": 2,
+      "ban_chat": "Dự phòng giảm giá nguyên vật liệu, hàng hóa, thành phẩm.",
+      "pham_vi_su_dung": "Hàng tồn kho cuối kỳ giảm giá.",
+      "ket_cau": {
+        "no": "Trích dự phòng",
+        "co": "Hồi phục dự phòng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích dự phòng giảm giá hàng tồn kho",
+          "dinh_khoan": "Nợ 632 / Có 2294"
+        }
+      ]
+    }
+  ]
+}

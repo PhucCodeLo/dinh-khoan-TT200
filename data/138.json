@@ -1,0 +1,91 @@
+{
+  "ma": "138",
+  "ten": "Phải thu khác",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 30",
+  "ban_chat": "Phản ánh các khoản phải thu không thuộc phải thu khách hàng hay nội bộ.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản phải thu.",
+  "ket_cau": {
+    "no": "Phải thu khác tăng",
+    "co": "Thu hồi hoặc xử lý phải thu"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Phát sinh khoản phải thu khác",
+      "dinh_khoan": "Nợ 138 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Thu hồi khoản phải thu khác",
+      "dinh_khoan": "Nợ 111, 112 / Có 138"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1381",
+      "ten": "Tài sản thiếu chờ xử lý",
+      "cap": 2,
+      "ban_chat": "Giá trị tài sản thiếu chưa xác định nguyên nhân.",
+      "pham_vi_su_dung": "Thiếu quỹ, thiếu hàng hóa.",
+      "ket_cau": {
+        "no": "Phát hiện thiếu",
+        "co": "Xử lý thiếu"
+      },
+      "nguyen_tac_ke_toan": "Theo kết quả kiểm kê và chứng từ nội bộ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Phát hiện thiếu tiền mặt",
+          "dinh_khoan": "Nợ 1381 / Có 111"
+        },
+        {
+          "nghiep_vu": "Xử lý tài sản thiếu",
+          "dinh_khoan": "Nợ 138 / Có 1381"
+        }
+      ]
+    },
+    {
+      "ma": "1385",
+      "ten": "Phải thu về cổ phần hóa",
+      "cap": 2,
+      "ban_chat": "Khoản phải thu liên quan đến quá trình cổ phần hóa.",
+      "pham_vi_su_dung": "Doanh nghiệp nhà nước cổ phần hóa.",
+      "ket_cau": {
+        "no": "Phải thu cổ phần hóa",
+        "co": "Thu tiền cổ phần hóa"
+      },
+      "nguyen_tac_ke_toan": "Theo quyết định cổ phần hóa và biên lai thu tiền.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Doanh nghiệp cổ phần hóa thu tiền cổ phần từ cổ đông",
+          "dinh_khoan": "Nợ 112 / Có 1385"
+        },
+        {
+          "nghiep_vu": "Xử lý các khoản cổ phần chưa thu",
+          "dinh_khoan": "Nợ 1385 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "1388",
+      "ten": "Phải thu khác",
+      "cap": 2,
+      "ban_chat": "Các khoản phải thu ngoài các khoản đã nêu.",
+      "pham_vi_su_dung": "Bồi thường, phạt, thu hộ.",
+      "ket_cau": {
+        "no": "Phải thu phát sinh",
+        "co": "Thu hồi phải thu"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ nội bộ và hóa đơn, biên lai liên quan.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thu hộ khách hàng",
+          "dinh_khoan": "Nợ 112 / Có 1388"
+        },
+        {
+          "nghiep_vu": "Nhận bồi thường thiệt hại",
+          "dinh_khoan": "Nợ 112 / Có 1388"
+        }
+      ]
+    }
+  ]
+}

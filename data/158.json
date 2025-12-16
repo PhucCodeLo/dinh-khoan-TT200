@@ -1,0 +1,28 @@
+{
+  "ma": "158",
+  "ten": "Hàng hóa kho bảo thuế",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC",
+  "ban_chat": "Phản ánh hàng hóa gửi kho bảo thuế.",
+  "nguyen_tac_ke_toan": "Theo dõi riêng theo quy định hải quan.",
+  "ket_cau": {
+    "no": "Nhập kho bảo thuế",
+    "co": "Xuất kho bảo thuế"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Nhập hàng vào kho bảo thuế",
+      "dinh_khoan": "Nợ 158 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Xuất hàng từ kho bảo thuế bán cho khách",
+      "dinh_khoan": "Nợ 111, 112 / Có 158"
+    },
+    {
+      "nghiep_vu": "Hủy hoặc điều chuyển hàng bảo thuế",
+      "dinh_khoan": "Nợ 632, 641 / Có 158"
+    }
+  ]
+}

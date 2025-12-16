@@ -1,0 +1,20 @@
+{
+  "ma": "152",
+  "ten": "Nguyên liệu, vật liệu",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+  "ban_chat": "Phản ánh giá trị hiện có và biến động của nguyên liệu, vật liệu trong kho.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; xuất kho theo phương pháp nhất quán.",
+  "ket_cau": {
+    "no": "Nhập kho vật liệu",
+    "co": "Xuất kho vật liệu"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Mua nguyên vật liệu nhập kho",
+      "dinh_khoan": "Nợ 152 / Có 111, 112, 331"
+    }
+  ]
+}

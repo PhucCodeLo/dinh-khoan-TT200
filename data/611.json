@@ -1,0 +1,51 @@
+{
+  "ma": "611",
+  "ten": "Mua hàng",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 73",
+  "ban_chat": "Phản ánh chi phí mua nguyên liệu, vật liệu, hàng hóa phục vụ sản xuất, kinh doanh.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn, chứng từ mua hàng.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Hoàn nhập, giảm chi phí"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "6111",
+      "ten": "Mua nguyên liệu, vật liệu",
+      "cap": 2,
+      "ban_chat": "Chi phí mua nguyên liệu, vật liệu phục vụ sản xuất.",
+      "pham_vi_su_dung": "Nguyên liệu, vật liệu sản xuất",
+      "ket_cau": {
+        "no": "Mua nguyên vật liệu",
+        "co": "Hoàn nhập, giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn mua hàng thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua vật liệu nhập kho",
+          "dinh_khoan": "Nợ 6111 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "6112",
+      "ten": "Mua hàng hóa",
+      "cap": 2,
+      "ban_chat": "Chi phí mua hàng hóa để bán.",
+      "pham_vi_su_dung": "Hàng hóa thương mại",
+      "ket_cau": {
+        "no": "Mua hàng hóa",
+        "co": "Hoàn nhập, giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn mua hàng thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua hàng hóa nhập kho",
+          "dinh_khoan": "Nợ 6112 / Có 111, 112"
+        }
+      ]
+    }
+  ]
+}

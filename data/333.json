@@ -1,0 +1,232 @@
+{
+  "ma": "333",
+  "ten": "Thuế và các khoản phải nộp Nhà nước",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 51",
+  "ban_chat": "Phản ánh các khoản thuế và phí phải nộp Nhà nước.",
+  "pham_vi_su_dung": "Áp dụng cho mọi khoản thuế, phí phát sinh theo quy định Nhà nước.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh theo luật thuế và các quy định hiện hành.",
+  "ket_cau": {
+    "no": "Nộp thuế hoặc phí",
+    "co": "Phát sinh nghĩa vụ thuế"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3331",
+      "ten": "Thuế giá trị gia tăng phải nộp",
+      "cap": 2,
+      "ban_chat": "Thuế GTGT phải nộp Nhà nước.",
+      "pham_vi_su_dung": "Áp dụng cho các hóa đơn đầu ra.",
+      "ket_cau": {
+        "no": "Khách hàng thanh toán thuế",
+        "co": "Phải nộp cho Nhà nước"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn bán hàng và quy định thuế GTGT.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán hàng chịu thuế GTGT 10%",
+          "dinh_khoan": "Nợ 111 / Có 511, 3331"
+        }
+      ],
+      "tai_khoan_con": [
+        {
+          "ma": "33311",
+          "ten": "Thuế GTGT đầu ra",
+          "cap": 3,
+          "ban_chat": "Thuế GTGT phát sinh từ hóa đơn đầu ra",
+          "pham_vi_su_dung": "Theo dõi chi tiết thuế GTGT đầu ra từng hóa đơn",
+          "ket_cau": {
+            "no": "Khách thanh toán",
+            "co": "Nộp NSNN"
+          },
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Xuất hóa đơn bán hàng",
+              "dinh_khoan": "Nợ 111 / Có 33311"
+            }
+          ]
+        },
+        {
+          "ma": "33312",
+          "ten": "Thuế GTGT hàng nhập khẩu",
+          "cap": 3,
+          "ban_chat": "Thuế GTGT áp dụng cho hàng nhập khẩu",
+          "pham_vi_su_dung": "Theo dõi thuế GTGT hàng nhập khẩu",
+          "ket_cau": {
+            "no": "Nhập hàng",
+            "co": "Nộp NSNN"
+          },
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Nhập khẩu hàng hóa",
+              "dinh_khoan": "Nợ 156 / Có 33312"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "3332",
+      "ten": "Thuế tiêu thụ đặc biệt",
+      "cap": 2,
+      "ban_chat": "Thuế TTĐB phải nộp Nhà nước.",
+      "pham_vi_su_dung": "Áp dụng cho các sản phẩm chịu thuế TTĐB.",
+      "ket_cau": {
+        "no": "Khách thanh toán",
+        "co": "Nộp NSNN"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn bán hàng và luật thuế TTĐB.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán xe ô tô chịu thuế TTĐB",
+          "dinh_khoan": "Nợ 111 / Có 3332"
+        }
+      ]
+    },
+    {
+      "ma": "3333",
+      "ten": "Thuế xuất, nhập khẩu",
+      "cap": 2,
+      "ban_chat": "Thuế XNK phải nộp theo quy định hải quan.",
+      "pham_vi_su_dung": "Áp dụng cho mọi hoạt động xuất nhập khẩu hàng hóa.",
+      "ket_cau": {
+        "no": "Nhập khẩu / xuất khẩu",
+        "co": "Nộp NSNN"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhập khẩu nguyên liệu",
+          "dinh_khoan": "Nợ 156 / Có 3333"
+        }
+      ]
+    },
+    {
+      "ma": "3334",
+      "ten": "Thuế thu nhập doanh nghiệp",
+      "cap": 2,
+      "ban_chat": "Thuế TNDN phải nộp trong kỳ.",
+      "pham_vi_su_dung": "Ghi nhận thuế TNDN phải nộp theo quyết toán.",
+      "ket_cau": {
+        "no": "Trích trước chi phí thuế",
+        "co": "Phải nộp NSNN"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Kết chuyển thuế TNDN năm",
+          "dinh_khoan": "Nợ 821 / Có 3334"
+        }
+      ]
+    },
+    {
+      "ma": "3335",
+      "ten": "Thuế thu nhập cá nhân",
+      "cap": 2,
+      "ban_chat": "Thuế TNCN khấu trừ người lao động.",
+      "pham_vi_su_dung": "Theo dõi TNCN phải nộp NSNN.",
+      "ket_cau": {
+        "no": "Khấu trừ lương",
+        "co": "Nộp NSNN"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Khấu trừ lương nhân viên",
+          "dinh_khoan": "Nợ 334 / Có 3335"
+        }
+      ]
+    },
+    {
+      "ma": "3336",
+      "ten": "Thuế tài nguyên",
+      "cap": 2,
+      "ban_chat": "Thuế tài nguyên phải nộp.",
+      "pham_vi_su_dung": "Theo dõi chi phí tài nguyên phải nộp cho Nhà nước.",
+      "ket_cau": {
+        "no": "Phát sinh tài nguyên",
+        "co": "Nộp NSNN"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Khai thác khoáng sản",
+          "dinh_khoan": "Nợ 622 / Có 3336"
+        }
+      ]
+    },
+    {
+      "ma": "3337",
+      "ten": "Thuế nhà đất, tiền thuê đất",
+      "cap": 2,
+      "ban_chat": "Thuế sử dụng đất phải nộp.",
+      "pham_vi_su_dung": "Áp dụng cho các khoản thuê đất và nhà đất.",
+      "ket_cau": {
+        "no": "Thanh toán chi phí đất",
+        "co": "Nộp NSNN"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trả tiền thuê đất hàng năm",
+          "dinh_khoan": "Nợ 811 / Có 3337"
+        }
+      ]
+    },
+    {
+      "ma": "3338",
+      "ten": "Thuế bảo vệ môi trường và các loại thuế khác",
+      "cap": 2,
+      "ban_chat": "Thuế BVMT và các loại thuế phát sinh khác.",
+      "pham_vi_su_dung": "Theo dõi các khoản thuế phát sinh ngoài danh mục chính.",
+      "ket_cau": {
+        "no": "Phát sinh",
+        "co": "Nộp NSNN"
+      },
+      "tai_khoan_con": [
+        {
+          "ma": "33381",
+          "ten": "Thuế bảo vệ môi trường",
+          "cap": 3,
+          "ban_chat": "Thuế môi trường",
+          "pham_vi_su_dung": "Theo dõi chi tiết thuế môi trường phát sinh",
+          "ket_cau": {
+            "no": "Sử dụng xăng dầu",
+            "co": "Nộp NSNN"
+          },
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Sử dụng xăng dầu",
+              "dinh_khoan": "Nợ 622 / Có 33381"
+            }
+          ]
+        },
+        {
+          "ma": "33382",
+          "ten": "Các loại thuế khác",
+          "cap": 3,
+          "ban_chat": "Thuế phát sinh khác ngoài danh mục",
+          "pham_vi_su_dung": "Theo dõi các loại thuế khác",
+          "ket_cau": {
+            "no": "Phát sinh",
+            "co": "Nộp NSNN"
+          },
+          "vi_du_dinh_khoan": []
+        }
+      ]
+    },
+    {
+      "ma": "3339",
+      "ten": "Phí, lệ phí và các khoản phải nộp khác",
+      "cap": 2,
+      "ban_chat": "Phản ánh các khoản phí, lệ phí phải nộp.",
+      "pham_vi_su_dung": "Theo dõi các loại phí, lệ phí phải nộp cho NSNN.",
+      "ket_cau": {
+        "no": "Phát sinh phí",
+        "co": "Nộp NSNN"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nộp phí môi trường",
+          "dinh_khoan": "Nợ 622 / Có 3339"
+        }
+      ]
+    }
+  ]
+}

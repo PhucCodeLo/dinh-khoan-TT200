@@ -1,0 +1,25 @@
+{
+  "ma": "221",
+  "ten": "Đầu tư vào công ty con",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 37",
+  "ban_chat": "Phản ánh giá trị vốn góp vào các công ty con.",
+  "pham_vi_su_dung": "Theo dõi toàn bộ khoản đầu tư vào các công ty con trực thuộc.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc vốn góp; đánh giá giảm giá trị nếu có tổn thất.",
+  "ket_cau": {
+    "no": "Góp vốn vào công ty con",
+    "co": "Thu hồi vốn, chuyển nhượng"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Góp vốn vào công ty con",
+      "dinh_khoan": "Nợ 221 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Thu hồi vốn góp từ công ty con",
+      "dinh_khoan": "Nợ 111, 112 / Có 221"
+    }
+  ]
+}

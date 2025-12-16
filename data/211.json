@@ -1,0 +1,134 @@
+{
+  "ma": "211",
+  "ten": "Tài sản cố định hữu hình",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 32",
+  "ban_chat": "Phản ánh giá trị nguyên giá tài sản cố định hữu hình có thời gian sử dụng >1 năm.",
+  "pham_vi_su_dung": "Theo dõi tất cả TSCĐ hữu hình phục vụ sản xuất, kinh doanh hoặc quản lý hành chính.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá trị thực tế mua, trừ khấu hao lũy kế khi thanh lý.",
+  "ket_cau": {
+    "no": "Mua/ghi tăng tài sản cố định",
+    "co": "Thanh lý, giảm tài sản cố định"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Mua tài sản cố định hữu hình",
+      "dinh_khoan": "Nợ 211 / Có 112"
+    },
+    {
+      "nghiep_vu": "Thanh lý tài sản cố định",
+      "dinh_khoan": "Nợ 112 / Có 211"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "2111",
+      "ten": "Nhà cửa, vật kiến trúc",
+      "cap": 2,
+      "ban_chat": "Nhà xưởng, công trình xây dựng phục vụ sản xuất.",
+      "pham_vi_su_dung": "Các công trình phục vụ sản xuất và kinh doanh.",
+      "ket_cau": {
+        "no": "Mua xây dựng",
+        "co": "Thanh lý, bán"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận nguyên giá công trình xây dựng và khấu hao lũy kế khi thanh lý.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua nhà xưởng",
+          "dinh_khoan": "Nợ 2111 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2112",
+      "ten": "Máy móc, thiết bị",
+      "cap": 2,
+      "ban_chat": "Máy móc phục vụ sản xuất dài hạn >1 năm.",
+      "pham_vi_su_dung": "Máy móc, thiết bị dùng trong sản xuất hoặc kinh doanh.",
+      "ket_cau": {
+        "no": "Mua máy móc",
+        "co": "Thanh lý, bán"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận nguyên giá theo hóa đơn mua máy móc, trừ khi thanh lý.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua máy móc sản xuất",
+          "dinh_khoan": "Nợ 2112 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2113",
+      "ten": "Phương tiện vận tải, truyền dẫn",
+      "cap": 2,
+      "ban_chat": "Xe, phương tiện vận tải và thiết bị truyền dẫn.",
+      "pham_vi_su_dung": "Dùng vận chuyển, truyền tải hàng hóa, dịch vụ.",
+      "ket_cau": {
+        "no": "Mua phương tiện",
+        "co": "Thanh lý, bán"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo giá mua thực tế và khấu hao khi thanh lý.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua xe tải phục vụ sản xuất",
+          "dinh_khoan": "Nợ 2113 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2114",
+      "ten": "Thiết bị, dụng cụ quản lý",
+      "cap": 2,
+      "ban_chat": "Thiết bị, công cụ phục vụ quản lý hành chính.",
+      "pham_vi_su_dung": "Máy tính, thiết bị văn phòng và quản lý.",
+      "ket_cau": {
+        "no": "Mua thiết bị quản lý",
+        "co": "Thanh lý"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo giá mua thực tế, khấu hao lũy kế khi thanh lý.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua máy tính văn phòng",
+          "dinh_khoan": "Nợ 2114 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2115",
+      "ten": "Cây lâu năm, súc vật làm việc và cho sản phẩm",
+      "cap": 2,
+      "ban_chat": "Tài sản cố định phục vụ sản xuất nông-lâm nghiệp.",
+      "pham_vi_su_dung": "Cây trồng lâu năm, súc vật lao động trong sản xuất.",
+      "ket_cau": {
+        "no": "Mua cây/súc vật",
+        "co": "Thanh lý"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo giá mua hoặc giá gốc cây/súc vật, trừ khấu hao khi thanh lý.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua cây lâu năm trồng sản xuất",
+          "dinh_khoan": "Nợ 2115 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2118",
+      "ten": "TSCĐ khác",
+      "cap": 2,
+      "ban_chat": "Các tài sản cố định hữu hình khác không thuộc các loại trên.",
+      "pham_vi_su_dung": "TSCĐ phụ trợ, dụng cụ dài hạn khác.",
+      "ket_cau": {
+        "no": "Mua TSCĐ khác",
+        "co": "Thanh lý, bán"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo nguyên giá thực tế, trừ khấu hao khi thanh lý.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua thiết bị phụ trợ",
+          "dinh_khoan": "Nợ 2118 / Có 112"
+        }
+      ]
+    }
+  ]
+}

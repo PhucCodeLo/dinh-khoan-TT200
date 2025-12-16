@@ -1,0 +1,24 @@
+{
+  "ma": "419",
+  "ten": "Cổ phiếu quỹ",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 71",
+  "ban_chat": "Phản ánh số cổ phiếu đã mua lại của chính doanh nghiệp.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá mua cổ phiếu quỹ.",
+  "ket_cau": {
+    "no": "Mua cổ phiếu quỹ",
+    "co": "Bán hoặc phát hành lại cổ phiếu quỹ"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Doanh nghiệp mua cổ phiếu quỹ",
+      "dinh_khoan": "Nợ 419 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Bán cổ phiếu quỹ",
+      "dinh_khoan": "Nợ 111, 112 / Có 419"
+    }
+  ]
+}

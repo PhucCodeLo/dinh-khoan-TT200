@@ -1,0 +1,25 @@
+{
+  "ma": "242",
+  "ten": "Chi phí trả trước",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 42",
+  "ban_chat": "Phản ánh các khoản chi phí đã trả trước nhưng chưa phát sinh.",
+  "pham_vi_su_dung": "Theo dõi các khoản chi phí trả trước như thuê, bảo hiểm, quảng cáo, dịch vụ dài hạn.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh thực tế mới phân bổ vào chi phí; theo dõi chi tiết theo hợp đồng và chứng từ thanh toán.",
+  "ket_cau": {
+    "no": "Trả trước chi phí",
+    "co": "Phân bổ chi phí theo kỳ"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Trả trước chi phí thuê văn phòng 12 tháng",
+      "dinh_khoan": "Nợ 242 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Phân bổ chi phí thuê văn phòng tháng 1",
+      "dinh_khoan": "Nợ 642 / Có 242"
+    }
+  ]
+}

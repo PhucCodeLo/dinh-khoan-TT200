@@ -1,0 +1,57 @@
+{
+  "ma": "821",
+  "ten": "Chi phí thuế thu nhập doanh nghiệp",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 86",
+  "ban_chat": "Phản ánh chi phí thuế TNDN doanh nghiệp phải nộp cho Nhà nước.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo quyết toán thuế thực tế và ước tính chi phí thuế TNDN.",
+  "ket_cau": {
+    "no": "Chi phí thuế phát sinh",
+    "co": "Hoàn nhập hoặc giảm chi phí"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "8211",
+      "ten": "Chi phí thuế TNDN hiện hành",
+      "cap": 2,
+      "ban_chat": "Chi phí thuế TNDN phát sinh trong kỳ theo thu nhập chịu thuế.",
+      "pham_vi_su_dung": "Chi trả thuế TNDN hiện hành",
+      "ket_cau": {
+        "no": "Chi phí thuế phát sinh",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo quyết toán thuế hiện hành.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Kê khai và nộp thuế TNDN hiện hành tháng 12",
+          "dinh_khoan": "Nợ 8211 / Có 3334"
+        }
+      ]
+    },
+    {
+      "ma": "8212",
+      "ten": "Chi phí thuế TNDN hoãn lại",
+      "cap": 2,
+      "ban_chat": "Chi phí thuế TNDN hoãn lại do chênh lệch tạm thời giữa lợi nhuận kế toán và thu nhập chịu thuế.",
+      "pham_vi_su_dung": "Thuế TNDN hoãn lại theo chuẩn mực kế toán.",
+      "ket_cau": {
+        "no": "Chi phí thuế hoãn lại phát sinh",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo chênh lệch tạm thời giữa giá trị kế toán và giá trị thuế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Ghi nhận chi phí thuế TNDN hoãn lại kỳ 12",
+          "dinh_khoan": "Nợ 8212 / Có 214, 213"
+        }
+      ]
+    }
+  ],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Kê khai và nộp tổng chi phí thuế TNDN kỳ 12",
+      "dinh_khoan": "Nợ 821 / Có 3334"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "ma": "213",
+  "ten": "Tài sản cố định vô hình",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 34",
+  "ban_chat": "Phản ánh giá trị tài sản cố định vô hình có thời gian sử dụng >1 năm.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc, trừ khấu hao lũy kế khi thanh lý.",
+  "ket_cau": {
+    "no": "Ghi tăng TSCĐ vô hình",
+    "co": "Thanh lý, giảm TSCĐ"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "2131",
+      "ten": "Quyền sử dụng đất",
+      "cap": 2,
+      "ban_chat": "Giấy tờ pháp lý về quyền sử dụng đất.",
+      "pham_vi_su_dung": "Đất thuê, quyền sử dụng đất lâu dài.",
+      "ket_cau": {
+        "no": "Mua quyền sử dụng đất",
+        "co": "Bán, chuyển nhượng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua quyền sử dụng đất",
+          "dinh_khoan": "Nợ 2131 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2132",
+      "ten": "Quyền phát hành",
+      "cap": 2,
+      "ban_chat": "Quyền phát hành ấn phẩm, chứng khoán…",
+      "pham_vi_su_dung": "Để phục vụ hoạt động kinh doanh.",
+      "ket_cau": {
+        "no": "Mua quyền phát hành",
+        "co": "Thanh lý, chuyển nhượng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua quyền phát hành ấn phẩm",
+          "dinh_khoan": "Nợ 2132 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2133",
+      "ten": "Bản quyền, bằng sáng chế",
+      "cap": 2,
+      "ban_chat": "Giá trị bản quyền, sáng chế sở hữu hoặc mua.",
+      "pham_vi_su_dung": "Phát triển sản phẩm, công nghệ.",
+      "ket_cau": {
+        "no": "Ghi nhận bản quyền",
+        "co": "Thanh lý, bán"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua bản quyền phần mềm",
+          "dinh_khoan": "Nợ 2133 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2134",
+      "ten": "Nhãn hiệu, tên thương mại",
+      "cap": 2,
+      "ban_chat": "Giá trị nhãn hiệu, thương hiệu công ty.",
+      "pham_vi_su_dung": "Sử dụng trong kinh doanh, marketing.",
+      "ket_cau": {
+        "no": "Mua nhãn hiệu",
+        "co": "Thanh lý, chuyển nhượng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua nhãn hiệu thương mại",
+          "dinh_khoan": "Nợ 2134 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2135",
+      "ten": "Chương trình phần mềm",
+      "cap": 2,
+      "ban_chat": "Phần mềm mua hoặc phát triển nội bộ.",
+      "pham_vi_su_dung": "Hỗ trợ quản lý, sản xuất, bán hàng.",
+      "ket_cau": {
+        "no": "Mua hoặc phát triển phần mềm",
+        "co": "Thanh lý phần mềm"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua phần mềm quản lý",
+          "dinh_khoan": "Nợ 2135 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2136",
+      "ten": "Giấy phép và giấy phép nhượng quyền",
+      "cap": 2,
+      "ban_chat": "Giấy phép hoạt động hoặc nhượng quyền.",
+      "pham_vi_su_dung": "Để vận hành kinh doanh.",
+      "ket_cau": {
+        "no": "Mua giấy phép",
+        "co": "Thanh lý, hết hạn"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua giấy phép nhượng quyền",
+          "dinh_khoan": "Nợ 2136 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2138",
+      "ten": "TSCĐ vô hình khác",
+      "cap": 2,
+      "ban_chat": "Các tài sản cố định vô hình khác.",
+      "pham_vi_su_dung": "Các trường hợp đặc thù chưa phân loại.",
+      "ket_cau": {
+        "no": "Ghi tăng",
+        "co": "Thanh lý, giảm"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua TSCĐ vô hình khác",
+          "dinh_khoan": "Nợ 2138 / Có 112"
+        }
+      ]
+    }
+  ]
+}

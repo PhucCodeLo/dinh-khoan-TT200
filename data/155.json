@@ -1,0 +1,69 @@
+{
+  "ma": "155",
+  "ten": "Thành phẩm",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+  "ban_chat": "Phản ánh giá trị thành phẩm đã hoàn thành nhập kho.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá thành sản xuất.",
+  "ket_cau": {
+    "no": "Nhập kho thành phẩm",
+    "co": "Xuất bán hoặc sử dụng"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Nhập kho toàn bộ thành phẩm sản xuất",
+      "dinh_khoan": "Nợ 155 / Có 154"
+    },
+    {
+      "nghiep_vu": "Xuất bán thành phẩm cho khách hàng",
+      "dinh_khoan": "Nợ 111, 112 / Có 155"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1551",
+      "ten": "Thành phẩm nhập kho",
+      "cap": 2,
+      "ban_chat": "Thành phẩm sản xuất hoàn thành.",
+      "pham_vi_su_dung": "Sản phẩm sản xuất trong nước.",
+      "ket_cau": {
+        "no": "Nhập kho",
+        "co": "Xuất kho"
+      },
+      "nguyen_tac_ke_toan": "Theo phiếu nhập kho và giá thành sản xuất.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhập kho thành phẩm sản xuất",
+          "dinh_khoan": "Nợ 1551 / Có 154"
+        },
+        {
+          "nghiep_vu": "Xuất kho thành phẩm bán hàng",
+          "dinh_khoan": "Nợ 111, 112 / Có 1551"
+        }
+      ]
+    },
+    {
+      "ma": "1557",
+      "ten": "Thành phẩm bất động sản",
+      "cap": 2,
+      "ban_chat": "Thành phẩm là bất động sản.",
+      "pham_vi_su_dung": "Dự án BĐS hoàn thành.",
+      "ket_cau": {
+        "no": "Hoàn thành BĐS",
+        "co": "Bán BĐS"
+      },
+      "nguyen_tac_ke_toan": "Theo hợp đồng, biên bản nghiệm thu và giá thành dự án.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Hoàn thành dự án BĐS",
+          "dinh_khoan": "Nợ 1557 / Có 154, 241"
+        },
+        {
+          "nghiep_vu": "Bán BĐS cho khách hàng",
+          "dinh_khoan": "Nợ 111, 112 / Có 1557"
+        }
+      ]
+    }
+  ]
+}

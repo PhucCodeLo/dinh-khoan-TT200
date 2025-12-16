@@ -1,0 +1,29 @@
+{
+  "ma": "217",
+  "ten": "Bất động sản đầu tư",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 36",
+  "ban_chat": "Phản ánh giá trị BĐS nắm giữ nhằm mục đích cho thuê hoặc đầu tư sinh lợi.",
+  "pham_vi_su_dung": "Theo dõi toàn bộ BĐS đầu tư, bao gồm đất, nhà, công trình xây dựng đầu tư sinh lời.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; đánh giá lại theo giá trị hợp lý khi cần thiết.",
+  "ket_cau": {
+    "no": "Mua, phát sinh BĐS đầu tư",
+    "co": "Bán, thanh lý BĐS đầu tư"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Mua BĐS đầu tư",
+      "dinh_khoan": "Nợ 217 / Có 112"
+    },
+    {
+      "nghiep_vu": "Bán BĐS đầu tư",
+      "dinh_khoan": "Nợ 112 / Có 217"
+    },
+    {
+      "nghiep_vu": "Đánh giá lại BĐS theo giá trị hợp lý",
+      "dinh_khoan": "Nợ 217 / Có 413"
+    }
+  ]
+}

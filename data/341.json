@@ -1,0 +1,47 @@
+{
+  "ma": "341",
+  "ten": "Vay và nợ thuê tài chính",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 57",
+  "ban_chat": "Phản ánh các khoản vay, nợ thuê tài chính ngắn hạn và dài hạn.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản vay, nợ thuê tài chính, căn cứ hợp đồng vay.",
+  "ket_cau": {
+    "no": "Vay phát sinh",
+    "co": "Trả nợ vay"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3411",
+      "ten": "Các khoản đi vay",
+      "cap": 2,
+      "ban_chat": "Phản ánh các khoản vay của doanh nghiệp từ ngân hàng, tổ chức tín dụng.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Vay ngân hàng ngắn hạn",
+          "dinh_khoan": "Nợ 111 / Có 3411"
+        },
+        {
+          "nghiep_vu": "Trả nợ gốc vay",
+          "dinh_khoan": "Nợ 3411 / Có 111"
+        }
+      ]
+    },
+    {
+      "ma": "3412",
+      "ten": "Nợ thuê tài chính",
+      "cap": 2,
+      "ban_chat": "Phản ánh các khoản nợ thuê tài chính (leasing) tài sản cố định.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thuê tài chính máy móc",
+          "dinh_khoan": "Nợ 2112 / Có 3412"
+        },
+        {
+          "nghiep_vu": "Trả nợ thuê tài chính",
+          "dinh_khoan": "Nợ 3412 / Có 111"
+        }
+      ]
+    }
+  ]
+}

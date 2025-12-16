@@ -1,0 +1,49 @@
+{
+  "ma": "212",
+  "ten": "Tài sản cố định thuê tài chính",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 33",
+  "ban_chat": "Phản ánh giá trị TSCĐ thuê tài chính, bao gồm hữu hình và vô hình.",
+  "nguyen_tac_ke_toan": "Ghi nhận nguyên giá tài sản thuê tài chính và phân bổ dần.",
+  "ket_cau": {
+    "no": "Ghi nhận tài sản thuê tài chính",
+    "co": "Thanh toán hoặc kết thúc hợp đồng thuê"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "2121",
+      "ten": "TSCĐ hữu hình thuê tài chính",
+      "cap": 2,
+      "ban_chat": "Tài sản hữu hình thuê tài chính.",
+      "pham_vi_su_dung": "Máy móc, thiết bị, phương tiện vận tải theo hợp đồng thuê tài chính.",
+      "ket_cau": {
+        "no": "Ghi nhận TSCĐ hữu hình",
+        "co": "Thanh toán, kết thúc hợp đồng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận tài sản hữu hình thuê tài chính",
+          "dinh_khoan": "Nợ 2121 / Có 331"
+        }
+      ]
+    },
+    {
+      "ma": "2122",
+      "ten": "TSCĐ vô hình thuê tài chính",
+      "cap": 2,
+      "ban_chat": "Tài sản vô hình thuê tài chính.",
+      "pham_vi_su_dung": "Phần mềm, giấy phép, bằng sáng chế thuê tài chính.",
+      "ket_cau": {
+        "no": "Ghi nhận TSCĐ vô hình",
+        "co": "Thanh toán, kết thúc hợp đồng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận phần mềm thuê tài chính",
+          "dinh_khoan": "Nợ 2122 / Có 331"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ma": "336",
+  "ten": "Phải trả nội bộ",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 54",
+  "ban_chat": "Phản ánh các khoản phải trả giữa các đơn vị nội bộ trong cùng doanh nghiệp.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết theo từng đơn vị nội bộ, không dùng cho bên ngoài.",
+  "ket_cau": {
+    "no": "Phải trả nội bộ tăng",
+    "co": "Thu hồi hoặc bù trừ"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3361",
+      "ten": "Phải trả nội bộ về vốn kinh doanh",
+      "cap": 2,
+      "ban_chat": "Phản ánh khoản phải trả giữa các đơn vị về vốn kinh doanh.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Đơn vị A nhận vốn từ công ty mẹ",
+          "dinh_khoan": "Nợ 111 / Có 3361"
+        }
+      ]
+    },
+    {
+      "ma": "3362",
+      "ten": "Phải trả nội bộ về chênh lệch tỷ giá",
+      "cap": 2,
+      "ban_chat": "Khoản phải trả nội bộ phát sinh do chênh lệch tỷ giá ngoại tệ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Đơn vị B phải trả chênh lệch tỷ giá",
+          "dinh_khoan": "Nợ 3362 / Có 1122"
+        }
+      ]
+    },
+    {
+      "ma": "3363",
+      "ten": "Phải trả nội bộ về chi phí đi vay đủ điều kiện được vốn hóa",
+      "cap": 2,
+      "ban_chat": "Phản ánh chi phí lãi vay vốn hóa nội bộ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi phí lãi vay phân bổ nội bộ",
+          "dinh_khoan": "Nợ 3363 / Có 112, 111"
+        }
+      ]
+    },
+    {
+      "ma": "3368",
+      "ten": "Phải trả nội bộ khác",
+      "cap": 2,
+      "ban_chat": "Các khoản phải trả nội bộ khác chưa phân loại.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi nội bộ chưa phân loại",
+          "dinh_khoan": "Nợ 3368 / Có 112"
+        }
+      ]
+    }
+  ]
+}

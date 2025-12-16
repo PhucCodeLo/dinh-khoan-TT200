@@ -1,0 +1,49 @@
+{
+  "ma": "161",
+  "ten": "Chi sự nghiệp",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC",
+  "ban_chat": "Phản ánh các khoản chi phục vụ nhiệm vụ sự nghiệp theo dự toán ngân sách.",
+  "nguyen_tac_ke_toan": "Ghi nhận chi khi có hồ sơ chứng từ hợp lệ.",
+  "ket_cau": {
+    "no": "Chi sự nghiệp tăng",
+    "co": "Hoàn trả hoặc điều chỉnh"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "1611",
+      "ten": "Chi sự nghiệp năm trước",
+      "cap": 2,
+      "ban_chat": "Chi sự nghiệp phát sinh từ năm trước chuyển sang.",
+      "pham_vi_su_dung": "Chi tiêu từ nguồn ngân sách năm trước.",
+      "ket_cau": {
+        "no": "Chi sử dụng",
+        "co": "Hoàn trả hoặc điều chỉnh"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi sự nghiệp còn lại từ năm trước",
+          "dinh_khoan": "Nợ 1611 / Có 112, 111"
+        }
+      ]
+    },
+    {
+      "ma": "1612",
+      "ten": "Chi sự nghiệp năm nay",
+      "cap": 2,
+      "ban_chat": "Chi sự nghiệp theo dự toán năm nay.",
+      "pham_vi_su_dung": "Chi tiêu từ nguồn ngân sách năm hiện hành.",
+      "ket_cau": {
+        "no": "Chi sử dụng",
+        "co": "Hoàn trả hoặc điều chỉnh"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi sự nghiệp theo dự toán năm nay",
+          "dinh_khoan": "Nợ 1612 / Có 112, 111"
+        }
+      ]
+    }
+  ]
+}

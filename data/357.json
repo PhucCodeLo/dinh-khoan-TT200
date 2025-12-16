@@ -1,0 +1,24 @@
+{
+  "ma": "357",
+  "ten": "Quỹ bình ổn giá",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 64",
+  "ban_chat": "Phản ánh quỹ dùng để bình ổn giá hàng hóa dịch vụ.",
+  "nguyen_tac_ke_toan": "Theo quy định doanh nghiệp và pháp luật về bình ổn giá.",
+  "ket_cau": {
+    "no": "Trích lập quỹ",
+    "co": "Chi sử dụng quỹ"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Trích lập quỹ bình ổn giá",
+      "dinh_khoan": "Nợ 811 / Có 357"
+    },
+    {
+      "nghiep_vu": "Chi bình ổn giá",
+      "dinh_khoan": "Nợ 357 / Có 111, 112"
+    }
+  ]
+}

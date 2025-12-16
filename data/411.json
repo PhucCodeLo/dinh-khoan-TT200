@@ -1,0 +1,93 @@
+{
+  "ma": "411",
+  "ten": "Vốn đầu tư của chủ sở hữu",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 65",
+  "ban_chat": "Phản ánh vốn góp của chủ sở hữu trong doanh nghiệp.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo số vốn thực tế góp hoặc cam kết góp.",
+  "ket_cau": {
+    "no": "Giảm vốn",
+    "co": "Tăng vốn"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "4111",
+      "ten": "Vốn góp của chủ sở hữu",
+      "cap": 2,
+      "ban_chat": "Gồm các loại cổ phần, vốn góp trực tiếp.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận vốn góp từ cổ đông",
+          "dinh_khoan": "Nợ 111, 112 / Có 4111"
+        },
+        {
+          "nghiep_vu": "Hoàn trả vốn góp",
+          "dinh_khoan": "Nợ 4111 / Có 111, 112"
+        }
+      ],
+      "tai_khoan_con": [
+        {
+          "ma": "41111",
+          "ten": "Cổ phiếu phổ thông có quyền biểu quyết",
+          "cap": 3,
+          "ban_chat": "Cổ phần phổ thông cho phép tham gia biểu quyết",
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Phát hành cổ phiếu phổ thông",
+              "dinh_khoan": "Nợ 111, 112 / Có 41111"
+            }
+          ]
+        },
+        {
+          "ma": "41112",
+          "ten": "Cổ phiếu ưu đãi",
+          "cap": 3,
+          "ban_chat": "Cổ phần ưu đãi về lợi tức hoặc tài sản",
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Phát hành cổ phiếu ưu đãi",
+              "dinh_khoan": "Nợ 111, 112 / Có 41112"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "4112",
+      "ten": "Thặng dư vốn cổ phần",
+      "cap": 2,
+      "ban_chat": "Chênh lệch giữa giá phát hành và mệnh giá cổ phần.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Phát hành cổ phiếu trên mệnh giá",
+          "dinh_khoan": "Nợ 111, 112 / Có 4112"
+        }
+      ]
+    },
+    {
+      "ma": "4113",
+      "ten": "Quyền chọn chuyển đổi trái phiếu",
+      "cap": 2,
+      "ban_chat": "Vốn thu được từ quyền chuyển đổi trái phiếu thành cổ phần.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trái phiếu chuyển đổi được chuyển thành cổ phần",
+          "dinh_khoan": "Nợ 3432 / Có 4113"
+        }
+      ]
+    },
+    {
+      "ma": "4118",
+      "ten": "Vốn khác",
+      "cap": 2,
+      "ban_chat": "Các loại vốn khác chưa phân loại.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Góp vốn khác",
+          "dinh_khoan": "Nợ 111, 112 / Có 4118"
+        }
+      ]
+    }
+  ]
+}

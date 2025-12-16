@@ -1,0 +1,69 @@
+{
+  "ma": "521",
+  "ten": "Các khoản giảm trừ doanh thu",
+  "loai_tai_khoan": "Doanh thu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 23",
+  "ban_chat": "Phản ánh các khoản giảm trừ trực tiếp vào doanh thu bán hàng và cung cấp dịch vụ.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản giảm trừ phát sinh.",
+  "ket_cau": {
+    "no": "Các khoản giảm trừ phát sinh",
+    "co": "Giảm trừ được bù trừ hoặc kết chuyển"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "5211",
+      "ten": "Chiết khấu thương mại",
+      "cap": 2,
+      "ban_chat": "Chiết khấu trực tiếp giảm giá cho khách hàng.",
+      "pham_vi_su_dung": "Áp dụng khi bán hàng kèm chiết khấu thương mại.",
+      "ket_cau": {
+        "no": "Chiết khấu phát sinh",
+        "co": "Kết chuyển hoặc điều chỉnh doanh thu"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn, chứng từ giảm trừ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán hàng hóa áp dụng chiết khấu 5%",
+          "dinh_khoan": "Nợ 5211 / Có 5111"
+        }
+      ]
+    },
+    {
+      "ma": "5212",
+      "ten": "Hàng bán bị trả lại",
+      "cap": 2,
+      "ban_chat": "Ghi nhận giá trị hàng hóa khách hàng trả lại.",
+      "pham_vi_su_dung": "Theo dõi hàng bán bị trả lại trong kỳ.",
+      "ket_cau": {
+        "no": "Hàng trả lại phát sinh",
+        "co": "Kết chuyển hoặc điều chỉnh doanh thu"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn trả lại, chứng từ nhập kho.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Khách hàng trả lại hàng hóa",
+          "dinh_khoan": "Nợ 5212 / Có 5111"
+        }
+      ]
+    },
+    {
+      "ma": "5213",
+      "ten": "Giảm giá hàng bán",
+      "cap": 2,
+      "ban_chat": "Các khoản giảm giá khác ngoài chiết khấu thương mại.",
+      "pham_vi_su_dung": "Giảm giá khuyến mại, giảm giá đặc biệt.",
+      "ket_cau": {
+        "no": "Giảm giá phát sinh",
+        "co": "Kết chuyển hoặc điều chỉnh doanh thu"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn hoặc chứng từ giảm giá.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Giảm giá bán hàng dịp khuyến mãi",
+          "dinh_khoan": "Nợ 5213 / Có 5111"
+        }
+      ]
+    }
+  ]
+}

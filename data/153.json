@@ -1,0 +1,113 @@
+{
+  "ma": "153",
+  "ten": "Công cụ, dụng cụ",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+  "ban_chat": "Phản ánh giá trị hiện có và tình hình biến động của công cụ, dụng cụ sử dụng cho hoạt động sản xuất, kinh doanh.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; khi xuất dùng được phân bổ dần vào chi phí.",
+  "ket_cau": {
+    "no": "Nhập kho công cụ, dụng cụ",
+    "co": "Xuất dùng hoặc thanh lý"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Mua CCDC nhập kho",
+      "dinh_khoan": "Nợ 153 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Xuất CCDC dùng vào sản xuất",
+      "dinh_khoan": "Nợ 621, 627 / Có 153"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1531",
+      "ten": "Công cụ, dụng cụ",
+      "cap": 2,
+      "ban_chat": "Các công cụ, dụng cụ thông thường.",
+      "pham_vi_su_dung": "Dụng cụ sản xuất, quản lý.",
+      "ket_cau": {
+        "no": "Nhập kho CCDC",
+        "co": "Xuất dùng"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn mua và phiếu xuất CCDC.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua CCDC nhập kho",
+          "dinh_khoan": "Nợ 1531 / Có 111, 112"
+        },
+        {
+          "nghiep_vu": "Xuất CCDC cho sản xuất",
+          "dinh_khoan": "Nợ 621, 627 / Có 1531"
+        }
+      ]
+    },
+    {
+      "ma": "1532",
+      "ten": "Bao bì luân chuyển",
+      "cap": 2,
+      "ban_chat": "Bao bì sử dụng nhiều lần.",
+      "pham_vi_su_dung": "Bao bì cho thuê, quay vòng.",
+      "ket_cau": {
+        "no": "Nhập bao bì",
+        "co": "Xuất dùng hoặc thu hồi"
+      },
+      "nguyen_tac_ke_toan": "Theo phiếu nhập/ xuất bao bì luân chuyển.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhập bao bì luân chuyển",
+          "dinh_khoan": "Nợ 1532 / Có 111, 112"
+        },
+        {
+          "nghiep_vu": "Xuất bao bì luân chuyển cho khách hàng",
+          "dinh_khoan": "Nợ 156 / Có 1532"
+        }
+      ]
+    },
+    {
+      "ma": "1533",
+      "ten": "Đồ dùng cho thuê",
+      "cap": 2,
+      "ban_chat": "Công cụ, dụng cụ dùng để cho thuê.",
+      "pham_vi_su_dung": "Cho thuê ngắn hạn.",
+      "ket_cau": {
+        "no": "Mua đồ dùng cho thuê",
+        "co": "Thanh lý"
+      },
+      "nguyen_tac_ke_toan": "Theo phiếu nhập/ xuất và hợp đồng cho thuê.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua đồ dùng cho thuê nhập kho",
+          "dinh_khoan": "Nợ 1533 / Có 111, 112"
+        },
+        {
+          "nghiep_vu": "Thanh lý đồ dùng cho thuê hết hạn",
+          "dinh_khoan": "Nợ 641 / Có 1533"
+        }
+      ]
+    },
+    {
+      "ma": "1534",
+      "ten": "Thiết bị, phụ tùng thay thế",
+      "cap": 2,
+      "ban_chat": "Phụ tùng, thiết bị dùng để thay thế.",
+      "pham_vi_su_dung": "Bảo trì máy móc.",
+      "ket_cau": {
+        "no": "Nhập phụ tùng",
+        "co": "Xuất thay thế"
+      },
+      "nguyen_tac_ke_toan": "Theo phiếu nhập xuất phụ tùng và thực tế sử dụng.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhập phụ tùng thay thế",
+          "dinh_khoan": "Nợ 1534 / Có 111, 112"
+        },
+        {
+          "nghiep_vu": "Xuất phụ tùng thay thế cho máy móc",
+          "dinh_khoan": "Nợ 627 / Có 1534"
+        }
+      ]
+    }
+  ]
+}

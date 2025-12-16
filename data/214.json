@@ -1,0 +1,83 @@
+{
+  "ma": "214",
+  "ten": "Hao mòn tài sản cố định",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 35",
+  "ban_chat": "Phản ánh hao mòn lũy kế của tài sản cố định hữu hình, thuê tài chính và vô hình.",
+  "nguyen_tac_ke_toan": "Hao mòn tính theo phương pháp đường thẳng, số thực tế sử dụng.",
+  "ket_cau": {
+    "no": "Chi phí hao mòn",
+    "co": "Hao mòn lũy kế"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "2141",
+      "ten": "Hao mòn TSCĐ hữu hình",
+      "cap": 2,
+      "ban_chat": "Hao mòn lũy kế TSCĐ hữu hình.",
+      "pham_vi_su_dung": "TSCĐ hữu hình thuộc 211.",
+      "ket_cau": {
+        "no": "Ghi chi phí hao mòn",
+        "co": "Hao mòn lũy kế"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tính hao mòn máy móc",
+          "dinh_khoan": "Nợ 627 / Có 2141"
+        }
+      ]
+    },
+    {
+      "ma": "2142",
+      "ten": "Hao mòn TSCĐ thuê tài chính",
+      "cap": 2,
+      "ban_chat": "Hao mòn TSCĐ thuê tài chính.",
+      "pham_vi_su_dung": "TSCĐ thuộc 212.",
+      "ket_cau": {
+        "no": "Ghi chi phí hao mòn",
+        "co": "Hao mòn lũy kế"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tính hao mòn TSCĐ thuê tài chính",
+          "dinh_khoan": "Nợ 627 / Có 2142"
+        }
+      ]
+    },
+    {
+      "ma": "2143",
+      "ten": "Hao mòn TSCĐ vô hình",
+      "cap": 2,
+      "ban_chat": "Hao mòn TSCĐ vô hình thuộc 213.",
+      "pham_vi_su_dung": "TSCĐ vô hình theo 213.",
+      "ket_cau": {
+        "no": "Ghi chi phí hao mòn",
+        "co": "Hao mòn lũy kế"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tính hao mòn phần mềm",
+          "dinh_khoan": "Nợ 627 / Có 2143"
+        }
+      ]
+    },
+    {
+      "ma": "2147",
+      "ten": "Hao mòn bất động sản đầu tư",
+      "cap": 2,
+      "ban_chat": "Hao mòn lũy kế BĐS đầu tư.",
+      "pham_vi_su_dung": "BĐS cho thuê hoặc đầu tư.",
+      "ket_cau": {
+        "no": "Ghi chi phí hao mòn",
+        "co": "Hao mòn lũy kế"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tính hao mòn BĐS đầu tư",
+          "dinh_khoan": "Nợ 627 / Có 2147"
+        }
+      ]
+    }
+  ]
+}

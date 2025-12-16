@@ -1,0 +1,25 @@
+{
+  "ma": "243",
+  "ten": "Tài sản thuế thu nhập hoãn lại",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 43",
+  "ban_chat": "Phản ánh các khoản thuế TNDN hoãn lại do chênh lệch tạm thời giữa kế toán và thuế.",
+  "pham_vi_su_dung": "Theo dõi các khoản thuế TNDN hoãn lại phát sinh từ chênh lệch giữa giá trị tài sản, chi phí kế toán và giá trị tính thuế.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh chênh lệch tạm thời và theo dõi đến khi hoàn nhập.",
+  "ket_cau": {
+    "no": "Tăng tài sản thuế hoãn lại",
+    "co": "Giảm khi hoàn nhập"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Ghi nhận thuế TNDN hoãn lại do chi phí được hạch toán trước khi trừ thuế",
+      "dinh_khoan": "Nợ 243 / Có 8212"
+    },
+    {
+      "nghiep_vu": "Hoàn nhập thuế TNDN hoãn lại khi chi phí hết giá trị",
+      "dinh_khoan": "Nợ 8212 / Có 243"
+    }
+  ]
+}

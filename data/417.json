@@ -1,0 +1,24 @@
+{
+  "ma": "417",
+  "ten": "Quỹ hỗ trợ sắp xếp doanh nghiệp",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 69",
+  "ban_chat": "Quỹ dùng để hỗ trợ sắp xếp, cơ cấu lại doanh nghiệp.",
+  "nguyen_tac_ke_toan": "Trích lập theo quyết định của chủ sở hữu hoặc cơ quan quản lý.",
+  "ket_cau": {
+    "no": "Sử dụng quỹ",
+    "co": "Trích lập quỹ"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Trích lập quỹ hỗ trợ sắp xếp doanh nghiệp",
+      "dinh_khoan": "Nợ 811 / Có 417"
+    },
+    {
+      "nghiep_vu": "Chi hỗ trợ sắp xếp doanh nghiệp",
+      "dinh_khoan": "Nợ 417 / Có 111, 112"
+    }
+  ]
+}

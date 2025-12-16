@@ -1,0 +1,25 @@
+{
+  "ma": "337",
+  "ten": "Thanh toán theo tiến độ kế hoạch hợp đồng xây dựng",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 55",
+  "ban_chat": "Phản ánh các khoản phải trả theo tiến độ các hợp đồng xây dựng, chưa thanh toán cho nhà thầu.",
+  "pham_vi_su_dung": "Áp dụng cho các hợp đồng xây dựng và công trình chưa thanh toán.",
+  "nguyen_tac_ke_toan": "Theo hợp đồng và tiến độ nghiệm thu công trình.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Thanh toán cho nhà thầu"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Ghi nhận chi phí xây dựng theo tiến độ nghiệm thu",
+      "dinh_khoan": "Nợ 622 / Có 337"
+    },
+    {
+      "nghiep_vu": "Thanh toán cho nhà thầu sau nghiệm thu",
+      "dinh_khoan": "Nợ 337 / Có 111"
+    }
+  ],
+  "tai_khoan_con": []
+}

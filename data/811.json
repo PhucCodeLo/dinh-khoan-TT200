@@ -1,0 +1,24 @@
+{
+  "ma": "811",
+  "ten": "Chi phí khác",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 85",
+  "ban_chat": "Phản ánh các khoản chi phí phát sinh không thuộc chi phí SXKD, tài chính hay bán hàng.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi chi phí phát sinh thực tế và có chứng từ hợp pháp.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Hoàn nhập hoặc giảm chi phí"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Chi phí phạt vi phạm hợp đồng",
+      "dinh_khoan": "Nợ 811 / Có 111"
+    },
+    {
+      "nghiep_vu": "Chi phí tổ chức từ thiện, hỗ trợ xã hội",
+      "dinh_khoan": "Nợ 811 / Có 111, 112"
+    }
+  ]
+}

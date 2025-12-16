@@ -1,0 +1,73 @@
+{
+  "ma": "111",
+  "ten": "Tiền mặt",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+  "ban_chat": "Phản ánh giá trị hiện có và tình hình biến động của tiền mặt tại quỹ doanh nghiệp.",
+  "nguyen_tac_ke_toan": "Mọi khoản thu, chi tiền mặt phải có chứng từ hợp pháp và được phản ánh kịp thời, đầy đủ.",
+  "ket_cau": {
+    "no": "Các khoản thu tiền mặt",
+    "co": "Các khoản chi tiền mặt"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "1111",
+      "ten": "Tiền Việt Nam",
+      "cap": 2,
+      "ban_chat": "Phản ánh tiền mặt bằng đồng Việt Nam tại quỹ.",
+      "pham_vi_su_dung": "Dùng để ghi nhận mọi khoản thu, chi bằng tiền mặt VND.",
+      "ket_cau": {
+        "no": "Thu tiền mặt VND",
+        "co": "Chi tiền mặt VND"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo mệnh giá thực tế thu, chi.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thu tiền bán hàng bằng tiền mặt",
+          "dinh_khoan": "Nợ 1111 / Có 511, 3331"
+        },
+        {
+          "nghiep_vu": "Chi tiền mặt mua văn phòng phẩm",
+          "dinh_khoan": "Nợ 642 / Có 1111"
+        }
+      ]
+    },
+    {
+      "ma": "1112",
+      "ten": "Ngoại tệ",
+      "cap": 2,
+      "ban_chat": "Phản ánh tiền mặt bằng ngoại tệ tại quỹ.",
+      "pham_vi_su_dung": "Dùng khi doanh nghiệp có thu, chi tiền mặt ngoại tệ.",
+      "ket_cau": {
+        "no": "Thu ngoại tệ",
+        "co": "Chi ngoại tệ"
+      },
+      "nguyen_tac_ke_toan": "Quy đổi ra VND theo tỷ giá giao dịch thực tế tại thời điểm phát sinh.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thu tiền mặt 1.000 USD",
+          "dinh_khoan": "Nợ 1112 / Có 511"
+        }
+      ]
+    },
+    {
+      "ma": "1113",
+      "ten": "Vàng tiền tệ",
+      "cap": 2,
+      "ban_chat": "Phản ánh giá trị vàng được sử dụng như tiền tệ.",
+      "pham_vi_su_dung": "Chỉ sử dụng khi vàng được coi là phương tiện thanh toán.",
+      "ket_cau": {
+        "no": "Nhập vàng tiền tệ",
+        "co": "Xuất vàng tiền tệ"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo giá thực tế tại thời điểm phát sinh.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhập vàng tiền tệ vào quỹ",
+          "dinh_khoan": "Nợ 1113 / Có 411"
+        }
+      ]
+    }
+  ]
+}

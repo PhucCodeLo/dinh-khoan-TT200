@@ -1,0 +1,24 @@
+{
+  "ma": "441",
+  "ten": "Nguồn vốn đầu tư xây dựng cơ bản",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 73",
+  "ban_chat": "Phản ánh nguồn vốn phục vụ đầu tư xây dựng cơ bản.",
+  "nguyen_tac_ke_toan": "Theo quyết định cấp vốn và ghi nhận thực tế đầu tư.",
+  "ket_cau": {
+    "no": "Sử dụng vốn đầu tư",
+    "co": "Cấp vốn xây dựng"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Nhận cấp vốn đầu tư xây dựng",
+      "dinh_khoan": "Nợ 111, 112 / Có 441"
+    },
+    {
+      "nghiep_vu": "Chi cho dự án xây dựng cơ bản",
+      "dinh_khoan": "Nợ 241 / Có 441"
+    }
+  ]
+}

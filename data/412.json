@@ -1,0 +1,24 @@
+{
+  "ma": "412",
+  "ten": "Chênh lệch đánh giá lại tài sản",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 66",
+  "ban_chat": "Phản ánh chênh lệch đánh giá lại tài sản cố định, đầu tư tài chính.",
+  "nguyen_tac_ke_toan": "Được ghi nhận khi đánh giá lại theo giá trị hợp lý.",
+  "ket_cau": {
+    "no": "Giảm giá trị",
+    "co": "Tăng giá trị"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Đánh giá lại TSCĐ tăng giá trị",
+      "dinh_khoan": "Nợ 214 / Có 412"
+    },
+    {
+      "nghiep_vu": "Đánh giá lại TSCĐ giảm giá trị",
+      "dinh_khoan": "Nợ 412 / Có 214"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "ma": "711",
+  "ten": "Thu nhập khác",
+  "loai_tai_khoan": "Doanh thu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 83",
+  "ban_chat": "Phản ánh các khoản thu nhập không thuộc doanh thu bán hàng, cung cấp dịch vụ hay hoạt động tài chính.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi thu nhập phát sinh thực tế và có chứng từ hợp pháp.",
+  "ket_cau": {
+    "no": "Giảm thu nhập",
+    "co": "Tăng thu nhập"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "7111",
+      "ten": "Thu nhập từ hoạt động bán phế liệu, hàng tồn không dùng",
+      "cap": 2,
+      "ban_chat": "Thu nhập từ việc bán các phế liệu hoặc hàng tồn kho không sử dụng được.",
+      "pham_vi_su_dung": "Bán phế liệu, hàng tồn kho loại bỏ",
+      "ket_cau": {
+        "no": "Giảm thu nhập",
+        "co": "Thu nhập phát sinh"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ bán phế liệu/hàng tồn.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán phế liệu sắt thép",
+          "dinh_khoan": "Nợ 111, 112 / Có 7111"
+        }
+      ]
+    },
+    {
+      "ma": "7112",
+      "ten": "Thu nhập từ thanh lý TSCĐ",
+      "cap": 2,
+      "ban_chat": "Thu nhập phát sinh từ việc thanh lý tài sản cố định.",
+      "pham_vi_su_dung": "Thanh lý TSCĐ",
+      "ket_cau": {
+        "no": "Giảm thu nhập",
+        "co": "Thu nhập thanh lý"
+      },
+      "nguyen_tac_ke_toan": "Theo biên bản thanh lý và chứng từ thu tiền.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thanh lý xe ô tô công ty",
+          "dinh_khoan": "Nợ 111 / Có 7112"
+        }
+      ]
+    },
+    {
+      "ma": "7113",
+      "ten": "Thu nhập từ các khoản hỗ trợ, bồi thường",
+      "cap": 2,
+      "ban_chat": "Bao gồm các khoản bồi thường, hỗ trợ nhận được từ bên thứ ba.",
+      "pham_vi_su_dung": "Bồi thường thiệt hại, hỗ trợ từ đối tác, chính phủ",
+      "ket_cau": {
+        "no": "Giảm thu nhập",
+        "co": "Thu nhập phát sinh"
+      },
+      "nguyen_tac_ke_toan": "Theo hợp đồng, biên bản xác nhận thu nhập.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận bồi thường bảo hiểm cháy nổ",
+          "dinh_khoan": "Nợ 111 / Có 7113"
+        }
+      ]
+    },
+    {
+      "ma": "7118",
+      "ten": "Thu nhập khác",
+      "cap": 2,
+      "ban_chat": "Các khoản thu nhập phát sinh khác không thuộc các loại trên.",
+      "pham_vi_su_dung": "Thu nhập bất thường",
+      "ket_cau": {
+        "no": "Giảm thu nhập",
+        "co": "Thu nhập khác"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ hợp pháp.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận tiền phạt vi phạm hợp đồng",
+          "dinh_khoan": "Nợ 111 / Có 7118"
+        }
+      ]
+    }
+  ]
+}

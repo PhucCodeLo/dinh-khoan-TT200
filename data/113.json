@@ -1,0 +1,65 @@
+{
+  "ma": "113",
+  "ten": "Tiền đang chuyển",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 26",
+  "ban_chat": "Phản ánh các khoản tiền đã chi hoặc đã thu nhưng chưa nhận được giấy báo của ngân hàng.",
+  "nguyen_tac_ke_toan": "Chỉ sử dụng trong thời gian chờ xác nhận từ ngân hàng.",
+  "ket_cau": {
+    "no": "Tiền đang chuyển tăng",
+    "co": "Tiền đang chuyển giảm"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Chuyển tiền từ tiền mặt vào ngân hàng nhưng chưa nhận được giấy báo Có",
+      "dinh_khoan": "Nợ 113 / Có 111"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1131",
+      "ten": "Tiền Việt Nam",
+      "cap": 2,
+      "ban_chat": "Tiền VND đang trong quá trình chuyển.",
+      "pham_vi_su_dung": "Chuyển khoản cuối ngày, chưa báo Có.",
+      "ket_cau": {
+        "no": "Phát sinh chuyển tiền",
+        "co": "Tiền đã vào tài khoản"
+      },
+      "nguyen_tac_ke_toan": "Khi có báo Có, kết chuyển sang 112.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chuyển tiền mặt VND vào ngân hàng cuối ngày",
+          "dinh_khoan": "Nợ 1131 / Có 1111"
+        },
+        {
+          "nghiep_vu": "Ngân hàng báo Có tiền đã chuyển",
+          "dinh_khoan": "Nợ 1121 / Có 1131"
+        }
+      ]
+    },
+    {
+      "ma": "1132",
+      "ten": "Ngoại tệ",
+      "cap": 2,
+      "ban_chat": "Ngoại tệ đang trong quá trình chuyển.",
+      "pham_vi_su_dung": "Chuyển ngoại tệ qua ngân hàng chưa nhận được giấy báo.",
+      "ket_cau": {
+        "no": "Phát sinh chuyển ngoại tệ",
+        "co": "Ngoại tệ đã vào tài khoản"
+      },
+      "nguyen_tac_ke_toan": "Quy đổi theo tỷ giá giao dịch thực tế; xử lý chênh lệch tỷ giá nếu có.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chuyển ngoại tệ từ tiền mặt gửi vào ngân hàng",
+          "dinh_khoan": "Nợ 1132 / Có 1112"
+        },
+        {
+          "nghiep_vu": "Ngân hàng báo Có ngoại tệ đã chuyển",
+          "dinh_khoan": "Nợ 1122 / Có 1132"
+        }
+      ]
+    }
+  ]
+}

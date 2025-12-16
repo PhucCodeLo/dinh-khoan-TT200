@@ -1,0 +1,141 @@
+{
+  "ma": "641",
+  "ten": "Chi phí bán hàng",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 80",
+  "ban_chat": "Phản ánh chi phí phát sinh phục vụ bán hàng.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo chứng từ thực tế phát sinh.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Hoàn nhập, giảm chi phí"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "6411",
+      "ten": "Chi phí nhân viên",
+      "cap": 2,
+      "ban_chat": "Tiền lương, phụ cấp nhân viên bán hàng.",
+      "pham_vi_su_dung": "Nhân viên bán hàng, tiếp thị",
+      "ket_cau": {
+        "no": "Trả lương nhân viên",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo bảng lương và chứng từ trả lương.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trả lương nhân viên bán hàng",
+          "dinh_khoan": "Nợ 6411 / Có 3341"
+        }
+      ]
+    },
+    {
+      "ma": "6412",
+      "ten": "Chi phí nguyên vật liệu, bao bì",
+      "cap": 2,
+      "ban_chat": "Nguyên vật liệu, bao bì phục vụ đóng gói, bán hàng.",
+      "pham_vi_su_dung": "Vật liệu đóng gói",
+      "ket_cau": {
+        "no": "Chi phí vật liệu",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn, chứng từ tiêu hao.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tiêu hao bao bì đóng gói",
+          "dinh_khoan": "Nợ 6412 / Có 152, 153"
+        }
+      ]
+    },
+    {
+      "ma": "6413",
+      "ten": "Chi phí dụng cụ, đồ dùng",
+      "cap": 2,
+      "ban_chat": "Công cụ, đồ dùng phục vụ bán hàng.",
+      "pham_vi_su_dung": "Dụng cụ bán hàng",
+      "ket_cau": {
+        "no": "Chi phí dụng cụ",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tiêu hao dụng cụ bán hàng",
+          "dinh_khoan": "Nợ 6413 / Có 153"
+        }
+      ]
+    },
+    {
+      "ma": "6414",
+      "ten": "Chi phí khấu hao TSCĐ",
+      "cap": 2,
+      "ban_chat": "Khấu hao TSCĐ phục vụ bán hàng.",
+      "pham_vi_su_dung": "Khấu hao máy móc, cửa hàng",
+      "ket_cau": {
+        "no": "Chi phí khấu hao",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo phương pháp khấu hao.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Khấu hao cửa hàng bán hàng tháng 12",
+          "dinh_khoan": "Nợ 6414 / Có 214"
+        }
+      ]
+    },
+    {
+      "ma": "6415",
+      "ten": "Chi phí bảo hành",
+      "cap": 2,
+      "ban_chat": "Chi phí bảo hành sản phẩm sau bán.",
+      "pham_vi_su_dung": "Bảo hành sản phẩm",
+      "ket_cau": {
+        "no": "Chi phí phát sinh",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo thực tế chi phí bảo hành.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi phí bảo hành sản phẩm tháng 12",
+          "dinh_khoan": "Nợ 6415 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "6417",
+      "ten": "Chi phí dịch vụ mua ngoài",
+      "cap": 2,
+      "ban_chat": "Chi phí dịch vụ bên ngoài phục vụ bán hàng.",
+      "pham_vi_su_dung": "Dịch vụ vận chuyển, marketing",
+      "ket_cau": {
+        "no": "Chi phí dịch vụ",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn dịch vụ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thanh toán dịch vụ marketing",
+          "dinh_khoan": "Nợ 6417 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "6418",
+      "ten": "Chi phí bằng tiền khác",
+      "cap": 2,
+      "ban_chat": "Chi phí tiền mặt khác phục vụ bán hàng.",
+      "pham_vi_su_dung": "Chi phí tiền mặt",
+      "ket_cau": {
+        "no": "Chi phí phát sinh",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi tiền mặt khác cho bán hàng",
+          "dinh_khoan": "Nợ 6418 / Có 111"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "ma": "343",
+  "ten": "Trái phiếu phát hành",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 58",
+  "ban_chat": "Phản ánh các khoản phát hành trái phiếu doanh nghiệp, Chính phủ.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết từng loại trái phiếu và mệnh giá, chiết khấu, phụ trội.",
+  "ket_cau": {
+    "no": "Phát hành trái phiếu",
+    "co": "Trả nợ trái phiếu"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3431",
+      "ten": "Trái phiếu thường",
+      "cap": 2,
+      "ban_chat": "Trái phiếu doanh nghiệp hoặc Chính phủ thường.",
+      "tai_khoan_con": [
+        {
+          "ma": "34311",
+          "ten": "Mệnh giá",
+          "cap": 3,
+          "ban_chat": "Giá trị mệnh giá trái phiếu phát hành.",
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Phát hành trái phiếu mệnh giá 1 tỷ",
+              "dinh_khoan": "Nợ 111 / Có 34311"
+            }
+          ]
+        },
+        {
+          "ma": "34312",
+          "ten": "Chiết khấu trái phiếu",
+          "cap": 3,
+          "ban_chat": "Chiết khấu phát hành trái phiếu nếu có.",
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Phát hành trái phiếu chiết khấu 5%",
+              "dinh_khoan": "Nợ 111 / Có 34312"
+            }
+          ]
+        },
+        {
+          "ma": "34313",
+          "ten": "Phụ trội trái phiếu",
+          "cap": 3,
+          "ban_chat": "Khoản phụ trội nhận thêm từ trái phiếu phát hành.",
+          "vi_du_dinh_khoan": [
+            {
+              "nghiep_vu": "Phát hành trái phiếu phụ trội 2%",
+              "dinh_khoan": "Nợ 111 / Có 34313"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "3432",
+      "ten": "Trái phiếu chuyển đổi",
+      "cap": 2,
+      "ban_chat": "Trái phiếu cho phép chuyển đổi thành cổ phiếu.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Phát hành trái phiếu chuyển đổi",
+          "dinh_khoan": "Nợ 111 / Có 3432"
+        }
+      ]
+    }
+  ]
+}

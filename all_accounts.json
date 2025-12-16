@@ -1,0 +1,4454 @@
+[
+  {
+    "ma": "111",
+    "ten": "Tiền mặt",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+    "ban_chat": "Phản ánh giá trị hiện có và tình hình biến động của tiền mặt tại quỹ doanh nghiệp.",
+    "nguyen_tac_ke_toan": "Mọi khoản thu, chi tiền mặt phải có chứng từ hợp pháp và được phản ánh kịp thời, đầy đủ.",
+    "ket_cau": {
+      "no": "Các khoản thu tiền mặt",
+      "co": "Các khoản chi tiền mặt"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "1111",
+        "ten": "Tiền Việt Nam",
+        "cap": 2,
+        "ban_chat": "Phản ánh tiền mặt bằng đồng Việt Nam tại quỹ.",
+        "pham_vi_su_dung": "Dùng để ghi nhận mọi khoản thu, chi bằng tiền mặt VND.",
+        "ket_cau": {
+          "no": "Thu tiền mặt VND",
+          "co": "Chi tiền mặt VND"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo mệnh giá thực tế thu, chi.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thu tiền bán hàng bằng tiền mặt",
+            "dinh_khoan": "Nợ 1111 / Có 511, 3331"
+          },
+          {
+            "nghiep_vu": "Chi tiền mặt mua văn phòng phẩm",
+            "dinh_khoan": "Nợ 642 / Có 1111"
+          }
+        ]
+      },
+      {
+        "ma": "1112",
+        "ten": "Ngoại tệ",
+        "cap": 2,
+        "ban_chat": "Phản ánh tiền mặt bằng ngoại tệ tại quỹ.",
+        "pham_vi_su_dung": "Dùng khi doanh nghiệp có thu, chi tiền mặt ngoại tệ.",
+        "ket_cau": {
+          "no": "Thu ngoại tệ",
+          "co": "Chi ngoại tệ"
+        },
+        "nguyen_tac_ke_toan": "Quy đổi ra VND theo tỷ giá giao dịch thực tế tại thời điểm phát sinh.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thu tiền mặt 1.000 USD",
+            "dinh_khoan": "Nợ 1112 / Có 511"
+          }
+        ]
+      },
+      {
+        "ma": "1113",
+        "ten": "Vàng tiền tệ",
+        "cap": 2,
+        "ban_chat": "Phản ánh giá trị vàng được sử dụng như tiền tệ.",
+        "pham_vi_su_dung": "Chỉ sử dụng khi vàng được coi là phương tiện thanh toán.",
+        "ket_cau": {
+          "no": "Nhập vàng tiền tệ",
+          "co": "Xuất vàng tiền tệ"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo giá thực tế tại thời điểm phát sinh.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhập vàng tiền tệ vào quỹ",
+            "dinh_khoan": "Nợ 1113 / Có 411"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "112",
+    "ten": "Tiền gửi Ngân hàng",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 25",
+    "ban_chat": "Phản ánh số tiền hiện có và tình hình biến động tiền gửi tại ngân hàng.",
+    "nguyen_tac_ke_toan": "Ghi nhận căn cứ vào giấy báo Có, báo Nợ và sao kê ngân hàng.",
+    "ket_cau": {
+      "no": "Tiền gửi tăng",
+      "co": "Tiền gửi giảm"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Doanh nghiệp nộp tiền mặt vào ngân hàng",
+        "dinh_khoan": "Nợ 112 / Có 111"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1121",
+        "ten": "Tiền Việt Nam",
+        "cap": 2,
+        "ban_chat": "Tiền gửi ngân hàng bằng VND.",
+        "pham_vi_su_dung": "Dùng cho giao dịch không dùng tiền mặt bằng VND.",
+        "ket_cau": {
+          "no": "Nộp tiền, thu tiền qua ngân hàng",
+          "co": "Chi tiền, chuyển khoản"
+        },
+        "nguyen_tac_ke_toan": "Theo số thực tế trên sao kê.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khách hàng chuyển khoản thanh toán",
+            "dinh_khoan": "Nợ 1121 / Có 131"
+          }
+        ]
+      },
+      {
+        "ma": "1122",
+        "ten": "Ngoại tệ",
+        "cap": 2,
+        "ban_chat": "Tiền gửi ngân hàng bằng ngoại tệ.",
+        "pham_vi_su_dung": "Dùng cho giao dịch ngoại tệ qua ngân hàng.",
+        "ket_cau": {
+          "no": "Thu ngoại tệ",
+          "co": "Chi ngoại tệ"
+        },
+        "nguyen_tac_ke_toan": "Quy đổi theo tỷ giá giao dịch thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận tiền USD qua ngân hàng từ khách hàng",
+            "dinh_khoan": "Nợ 1122 / Có 131"
+          }
+        ]
+      },
+      {
+        "ma": "1123",
+        "ten": "Vàng tiền tệ",
+        "cap": 2,
+        "ban_chat": "Vàng tiền tệ gửi tại ngân hàng.",
+        "pham_vi_su_dung": "Doanh nghiệp gửi vàng tại ngân hàng để bảo quản hoặc thanh toán.",
+        "ket_cau": {
+          "no": "Gửi vàng vào ngân hàng",
+          "co": "Rút vàng ra"
+        },
+        "nguyen_tac_ke_toan": "Theo giá thực tế tại thời điểm phát sinh.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Doanh nghiệp gửi vàng tiền tệ vào ngân hàng",
+            "dinh_khoan": "Nợ 1123 / Có 1113"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "113",
+    "ten": "Tiền đang chuyển",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 26",
+    "ban_chat": "Phản ánh các khoản tiền đã chi hoặc đã thu nhưng chưa nhận được giấy báo của ngân hàng.",
+    "nguyen_tac_ke_toan": "Chỉ sử dụng trong thời gian chờ xác nhận từ ngân hàng.",
+    "ket_cau": {
+      "no": "Tiền đang chuyển tăng",
+      "co": "Tiền đang chuyển giảm"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Chuyển tiền từ tiền mặt vào ngân hàng nhưng chưa nhận được giấy báo Có",
+        "dinh_khoan": "Nợ 113 / Có 111"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1131",
+        "ten": "Tiền Việt Nam",
+        "cap": 2,
+        "ban_chat": "Tiền VND đang trong quá trình chuyển.",
+        "pham_vi_su_dung": "Chuyển khoản cuối ngày, chưa báo Có.",
+        "ket_cau": {
+          "no": "Phát sinh chuyển tiền",
+          "co": "Tiền đã vào tài khoản"
+        },
+        "nguyen_tac_ke_toan": "Khi có báo Có, kết chuyển sang 112.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chuyển tiền mặt VND vào ngân hàng cuối ngày",
+            "dinh_khoan": "Nợ 1131 / Có 1111"
+          },
+          {
+            "nghiep_vu": "Ngân hàng báo Có tiền đã chuyển",
+            "dinh_khoan": "Nợ 1121 / Có 1131"
+          }
+        ]
+      },
+      {
+        "ma": "1132",
+        "ten": "Ngoại tệ",
+        "cap": 2,
+        "ban_chat": "Ngoại tệ đang trong quá trình chuyển.",
+        "pham_vi_su_dung": "Chuyển ngoại tệ qua ngân hàng chưa nhận được giấy báo.",
+        "ket_cau": {
+          "no": "Phát sinh chuyển ngoại tệ",
+          "co": "Ngoại tệ đã vào tài khoản"
+        },
+        "nguyen_tac_ke_toan": "Quy đổi theo tỷ giá giao dịch thực tế; xử lý chênh lệch tỷ giá nếu có.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chuyển ngoại tệ từ tiền mặt gửi vào ngân hàng",
+            "dinh_khoan": "Nợ 1132 / Có 1112"
+          },
+          {
+            "nghiep_vu": "Ngân hàng báo Có ngoại tệ đã chuyển",
+            "dinh_khoan": "Nợ 1122 / Có 1132"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "121",
+    "ten": "Chứng khoán kinh doanh",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 27",
+    "ban_chat": "Phản ánh giá trị và tình hình biến động của các loại chứng khoán doanh nghiệp nắm giữ nhằm mục đích kinh doanh.",
+    "nguyen_tac_ke_toan": "Chứng khoán kinh doanh được ghi nhận theo giá gốc; cuối kỳ được đánh giá lại theo giá trị hợp lý.",
+    "ket_cau": {
+      "no": "Giá mua chứng khoán kinh doanh",
+      "co": "Giá bán hoặc giá trị chứng khoán kinh doanh đã thanh lý"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Doanh nghiệp mua chứng khoán để kinh doanh bằng tiền gửi ngân hàng",
+        "dinh_khoan": "Nợ 121 / Có 112"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1211",
+        "ten": "Cổ phiếu",
+        "cap": 2,
+        "ban_chat": "Phản ánh giá trị cổ phiếu mua với mục đích kinh doanh.",
+        "pham_vi_su_dung": "Cổ phiếu nắm giữ ngắn hạn để bán kiếm lời.",
+        "ket_cau": {
+          "no": "Mua cổ phiếu",
+          "co": "Bán cổ phiếu"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo giá mua thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua cổ phiếu niêm yết để kinh doanh",
+            "dinh_khoan": "Nợ 1211 / Có 112"
+          },
+          {
+            "nghiep_vu": "Bán cổ phiếu kinh doanh thu tiền về ngân hàng",
+            "dinh_khoan": "Nợ 112 / Có 1211"
+          }
+        ]
+      },
+      {
+        "ma": "1212",
+        "ten": "Trái phiếu",
+        "cap": 2,
+        "ban_chat": "Phản ánh giá trị trái phiếu mua nhằm mục đích kinh doanh.",
+        "pham_vi_su_dung": "Trái phiếu nắm giữ ngắn hạn.",
+        "ket_cau": {
+          "no": "Mua trái phiếu",
+          "co": "Bán trái phiếu"
+        },
+        "nguyen_tac_ke_toan": "Theo giá gốc, đánh giá lại cuối kỳ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua trái phiếu doanh nghiệp để kinh doanh",
+            "dinh_khoan": "Nợ 1212 / Có 112"
+          },
+          {
+            "nghiep_vu": "Bán trái phiếu kinh doanh",
+            "dinh_khoan": "Nợ 112 / Có 1212"
+          }
+        ]
+      },
+      {
+        "ma": "1218",
+        "ten": "Chứng khoán và công cụ tài chính khác",
+        "cap": 2,
+        "ban_chat": "Các công cụ tài chính khác dùng cho mục đích kinh doanh.",
+        "pham_vi_su_dung": "Chứng chỉ quỹ, hợp đồng phái sinh, công cụ tài chính khác.",
+        "ket_cau": {
+          "no": "Mua công cụ tài chính",
+          "co": "Bán hoặc thanh lý"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo giá trị hợp lý hoặc giá gốc theo quy định.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua chứng chỉ quỹ để kinh doanh",
+            "dinh_khoan": "Nợ 1218 / Có 112"
+          },
+          {
+            "nghiep_vu": "Bán chứng chỉ quỹ kinh doanh",
+            "dinh_khoan": "Nợ 112 / Có 1218"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "128",
+    "ten": "Đầu tư nắm giữ đến ngày đáo hạn",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 28",
+    "ban_chat": "Phản ánh các khoản đầu tư mà doanh nghiệp có ý định và khả năng nắm giữ đến ngày đáo hạn.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; không đánh giá lại theo giá trị thị trường.",
+    "ket_cau": {
+      "no": "Giá trị đầu tư phát sinh",
+      "co": "Thu hồi hoặc thanh lý khoản đầu tư"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Doanh nghiệp đầu tư nắm giữ đến ngày đáo hạn bằng tiền gửi ngân hàng",
+        "dinh_khoan": "Nợ 128 / Có 112"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1281",
+        "ten": "Tiền gửi có kỳ hạn",
+        "cap": 2,
+        "ban_chat": "Tiền gửi ngân hàng có kỳ hạn xác định.",
+        "pham_vi_su_dung": "Tiền gửi tiết kiệm, tiền gửi có kỳ hạn.",
+        "ket_cau": {
+          "no": "Gửi tiền có kỳ hạn",
+          "co": "Rút tiền gửi"
+        },
+        "nguyen_tac_ke_toan": "Theo giá trị thực tế gửi.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Gửi tiền có kỳ hạn 6 tháng tại ngân hàng",
+            "dinh_khoan": "Nợ 1281 / Có 112"
+          },
+          {
+            "nghiep_vu": "Đáo hạn rút tiền gửi có kỳ hạn",
+            "dinh_khoan": "Nợ 112 / Có 1281"
+          }
+        ]
+      },
+      {
+        "ma": "1282",
+        "ten": "Trái phiếu",
+        "cap": 2,
+        "ban_chat": "Trái phiếu nắm giữ đến ngày đáo hạn.",
+        "pham_vi_su_dung": "Đầu tư trái phiếu dài hạn, giữ đến ngày đáo hạn.",
+        "ket_cau": {
+          "no": "Mua trái phiếu",
+          "co": "Thu hồi trái phiếu"
+        },
+        "nguyen_tac_ke_toan": "Không đánh giá lại theo giá thị trường.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua trái phiếu doanh nghiệp nắm giữ đến ngày đáo hạn",
+            "dinh_khoan": "Nợ 1282 / Có 112"
+          },
+          {
+            "nghiep_vu": "Nhận tiền khi trái phiếu đến ngày đáo hạn",
+            "dinh_khoan": "Nợ 112 / Có 1282"
+          }
+        ]
+      },
+      {
+        "ma": "1283",
+        "ten": "Cho vay",
+        "cap": 2,
+        "ban_chat": "Các khoản cho vay nắm giữ đến ngày thu hồi.",
+        "pham_vi_su_dung": "Cho vay cá nhân, tổ chức có kỳ hạn.",
+        "ket_cau": {
+          "no": "Giải ngân cho vay",
+          "co": "Thu hồi cho vay"
+        },
+        "nguyen_tac_ke_toan": "Theo giá trị gốc khoản cho vay.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Cho đơn vị khác vay vốn có kỳ hạn",
+            "dinh_khoan": "Nợ 1283 / Có 112"
+          },
+          {
+            "nghiep_vu": "Thu hồi khoản cho vay khi đến hạn",
+            "dinh_khoan": "Nợ 112 / Có 1283"
+          }
+        ]
+      },
+      {
+        "ma": "1288",
+        "ten": "Các khoản đầu tư khác",
+        "cap": 2,
+        "ban_chat": "Các khoản đầu tư khác nắm giữ đến ngày đáo hạn.",
+        "pham_vi_su_dung": "Đầu tư không thuộc tiền gửi, trái phiếu hoặc cho vay.",
+        "ket_cau": {
+          "no": "Đầu tư phát sinh",
+          "co": "Thu hồi đầu tư"
+        },
+        "nguyen_tac_ke_toan": "Theo giá trị thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Đầu tư khác nắm giữ đến ngày đáo hạn",
+            "dinh_khoan": "Nợ 1288 / Có 112"
+          },
+          {
+            "nghiep_vu": "Thu hồi khoản đầu tư khác khi đáo hạn",
+            "dinh_khoan": "Nợ 112 / Có 1288"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "131",
+    "ten": "Phải thu của khách hàng",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 29",
+    "ban_chat": "Phản ánh số tiền khách hàng còn nợ doanh nghiệp sau khi bán hàng hóa, cung cấp dịch vụ.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn bán hàng, hợp đồng, chứng từ liên quan.",
+    "ket_cau": {
+      "no": "Phát sinh doanh thu bán hàng chưa thu tiền",
+      "co": "Khách hàng thanh toán, giảm nợ"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Bán hàng hóa chịu thanh toán sau",
+        "dinh_khoan": "Nợ 131 / Có 511"
+      },
+      {
+        "nghiep_vu": "Khách hàng thanh toán tiền hàng",
+        "dinh_khoan": "Nợ 112 / Có 131"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1311",
+        "ten": "Phải thu khách hàng nội địa",
+        "cap": 2,
+        "ban_chat": "Các khoản phải thu từ khách hàng trong nước.",
+        "pham_vi_su_dung": "Bán hàng hóa, cung cấp dịch vụ nội địa chưa thu tiền.",
+        "ket_cau": {
+          "no": "Bán hàng chịu thanh toán",
+          "co": "Khách hàng trả tiền"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn bán hàng nội địa.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán hàng nội địa chịu thanh toán",
+            "dinh_khoan": "Nợ 1311 / Có 511"
+          },
+          {
+            "nghiep_vu": "Khách hàng nội địa thanh toán",
+            "dinh_khoan": "Nợ 112 / Có 1311"
+          }
+        ]
+      },
+      {
+        "ma": "1312",
+        "ten": "Phải thu khách hàng nước ngoài",
+        "cap": 2,
+        "ban_chat": "Các khoản phải thu từ khách hàng nước ngoài.",
+        "pham_vi_su_dung": "Bán hàng xuất khẩu, dịch vụ cung cấp cho khách nước ngoài chưa thu tiền.",
+        "ket_cau": {
+          "no": "Bán hàng xuất khẩu",
+          "co": "Khách hàng thanh toán"
+        },
+        "nguyen_tac_ke_toan": "Theo hợp đồng xuất khẩu và hóa đơn.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán hàng hóa xuất khẩu chịu thanh toán",
+            "dinh_khoan": "Nợ 1312 / Có 511"
+          },
+          {
+            "nghiep_vu": "Khách hàng nước ngoài thanh toán",
+            "dinh_khoan": "Nợ 112 / Có 1312"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "133",
+    "ten": "Thuế GTGT được khấu trừ",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 32",
+    "ban_chat": "Phản ánh số thuế GTGT đầu vào được khấu trừ.",
+    "nguyen_tac_ke_toan": "Chỉ ghi nhận thuế GTGT được khấu trừ hợp pháp.",
+    "ket_cau": {
+      "no": "Thuế GTGT đầu vào được khấu trừ",
+      "co": "Thuế GTGT đã khấu trừ hoặc không được khấu trừ"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "1331",
+        "ten": "Thuế GTGT được khấu trừ của hàng hóa, dịch vụ",
+        "cap": 2,
+        "ban_chat": "Thuế GTGT đầu vào của hàng hóa, dịch vụ.",
+        "pham_vi_su_dung": "Mua hàng hóa, dịch vụ chịu thuế GTGT.",
+        "ket_cau": {
+          "no": "Thuế GTGT đầu vào",
+          "co": "Thuế GTGT đã khấu trừ"
+        },
+        "nguyen_tac_ke_toan": "Căn cứ hóa đơn GTGT hợp pháp.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua hàng hóa chịu thuế GTGT",
+            "dinh_khoan": "Nợ 1331 / Có 111, 112, 331"
+          }
+        ]
+      },
+      {
+        "ma": "1332",
+        "ten": "Thuế GTGT được khấu trừ của TSCĐ",
+        "cap": 2,
+        "ban_chat": "Thuế GTGT đầu vào của tài sản cố định.",
+        "pham_vi_su_dung": "Mua sắm TSCĐ chịu thuế GTGT.",
+        "ket_cau": {
+          "no": "Thuế GTGT đầu vào của TSCĐ",
+          "co": "Thuế GTGT đã khấu trừ"
+        },
+        "nguyen_tac_ke_toan": "Khấu trừ theo quy định thuế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua TSCĐ chịu thuế GTGT",
+            "dinh_khoan": "Nợ 1332 / Có 111, 112, 331"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "136",
+    "ten": "Phải thu nội bộ",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 31",
+    "ban_chat": "Phản ánh các khoản phải thu giữa đơn vị kế toán với các đơn vị nội bộ trong cùng một doanh nghiệp.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết theo từng đơn vị nội bộ; không dùng cho giao dịch với bên ngoài.",
+    "ket_cau": {
+      "no": "Phải thu nội bộ tăng",
+      "co": "Thu hồi hoặc bù trừ phải thu nội bộ"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Giao vốn nội bộ cho đơn vị trực thuộc",
+        "dinh_khoan": "Nợ 136 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Đơn vị trực thuộc thanh toán bù trừ",
+        "dinh_khoan": "Nợ 111, 112 / Có 136"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1361",
+        "ten": "Vốn kinh doanh ở các đơn vị trực thuộc",
+        "cap": 2,
+        "ban_chat": "Vốn kinh doanh giao cho các đơn vị trực thuộc hạch toán phụ thuộc.",
+        "pham_vi_su_dung": "Giao vốn nội bộ.",
+        "ket_cau": {
+          "no": "Giao vốn cho đơn vị trực thuộc",
+          "co": "Thu hồi vốn"
+        },
+        "nguyen_tac_ke_toan": "Theo giấy giao vốn và quyết định điều chuyển nội bộ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Giao vốn cho chi nhánh",
+            "dinh_khoan": "Nợ 1361 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Chi nhánh hoàn trả vốn",
+            "dinh_khoan": "Nợ 111, 112 / Có 1361"
+          }
+        ]
+      },
+      {
+        "ma": "1362",
+        "ten": "Phải thu nội bộ về chênh lệch tỷ giá",
+        "cap": 2,
+        "ban_chat": "Khoản phải thu nội bộ phát sinh do chênh lệch tỷ giá.",
+        "pham_vi_su_dung": "Điều chuyển nội bộ có yếu tố ngoại tệ.",
+        "ket_cau": {
+          "no": "Chênh lệch tỷ giá phải thu",
+          "co": "Thanh toán chênh lệch"
+        },
+        "nguyen_tac_ke_toan": "Theo tỷ giá thực tế của giao dịch nội bộ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chênh lệch tỷ giá phát sinh khi chuyển tiền nội bộ bằng ngoại tệ",
+            "dinh_khoan": "Nợ 1362 / Có 1122"
+          },
+          {
+            "nghiep_vu": "Thu hồi chênh lệch tỷ giá nội bộ",
+            "dinh_khoan": "Nợ 1122 / Có 1362"
+          }
+        ]
+      },
+      {
+        "ma": "1363",
+        "ten": "Phải thu nội bộ về chi phí đi vay được vốn hóa",
+        "cap": 2,
+        "ban_chat": "Chi phí lãi vay đủ điều kiện vốn hóa phân bổ nội bộ.",
+        "pham_vi_su_dung": "Vốn hóa chi phí vay cho đơn vị nội bộ.",
+        "ket_cau": {
+          "no": "Chi phí vay được vốn hóa",
+          "co": "Quyết toán chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo quyết toán chi phí vay nội bộ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Phân bổ chi phí vay nội bộ được vốn hóa",
+            "dinh_khoan": "Nợ 1363 / Có 241, 627"
+          },
+          {
+            "nghiep_vu": "Quyết toán chi phí vay nội bộ",
+            "dinh_khoan": "Nợ 241, 627 / Có 1363"
+          }
+        ]
+      },
+      {
+        "ma": "1368",
+        "ten": "Phải thu nội bộ khác",
+        "cap": 2,
+        "ban_chat": "Các khoản phải thu nội bộ khác.",
+        "pham_vi_su_dung": "Khoản thu nội bộ không thuộc các loại trên.",
+        "ket_cau": {
+          "no": "Phải thu nội bộ khác",
+          "co": "Thu hồi hoặc bù trừ"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ nội bộ liên quan.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Phát sinh khoản phải thu nội bộ khác",
+            "dinh_khoan": "Nợ 1368 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Thu hồi khoản phải thu nội bộ khác",
+            "dinh_khoan": "Nợ 111, 112 / Có 1368"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "138",
+    "ten": "Phải thu khác",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 30",
+    "ban_chat": "Phản ánh các khoản phải thu không thuộc phải thu khách hàng hay nội bộ.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản phải thu.",
+    "ket_cau": {
+      "no": "Phải thu khác tăng",
+      "co": "Thu hồi hoặc xử lý phải thu"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Phát sinh khoản phải thu khác",
+        "dinh_khoan": "Nợ 138 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Thu hồi khoản phải thu khác",
+        "dinh_khoan": "Nợ 111, 112 / Có 138"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1381",
+        "ten": "Tài sản thiếu chờ xử lý",
+        "cap": 2,
+        "ban_chat": "Giá trị tài sản thiếu chưa xác định nguyên nhân.",
+        "pham_vi_su_dung": "Thiếu quỹ, thiếu hàng hóa.",
+        "ket_cau": {
+          "no": "Phát hiện thiếu",
+          "co": "Xử lý thiếu"
+        },
+        "nguyen_tac_ke_toan": "Theo kết quả kiểm kê và chứng từ nội bộ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Phát hiện thiếu tiền mặt",
+            "dinh_khoan": "Nợ 1381 / Có 111"
+          },
+          {
+            "nghiep_vu": "Xử lý tài sản thiếu",
+            "dinh_khoan": "Nợ 138 / Có 1381"
+          }
+        ]
+      },
+      {
+        "ma": "1385",
+        "ten": "Phải thu về cổ phần hóa",
+        "cap": 2,
+        "ban_chat": "Khoản phải thu liên quan đến quá trình cổ phần hóa.",
+        "pham_vi_su_dung": "Doanh nghiệp nhà nước cổ phần hóa.",
+        "ket_cau": {
+          "no": "Phải thu cổ phần hóa",
+          "co": "Thu tiền cổ phần hóa"
+        },
+        "nguyen_tac_ke_toan": "Theo quyết định cổ phần hóa và biên lai thu tiền.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Doanh nghiệp cổ phần hóa thu tiền cổ phần từ cổ đông",
+            "dinh_khoan": "Nợ 112 / Có 1385"
+          },
+          {
+            "nghiep_vu": "Xử lý các khoản cổ phần chưa thu",
+            "dinh_khoan": "Nợ 1385 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "1388",
+        "ten": "Phải thu khác",
+        "cap": 2,
+        "ban_chat": "Các khoản phải thu ngoài các khoản đã nêu.",
+        "pham_vi_su_dung": "Bồi thường, phạt, thu hộ.",
+        "ket_cau": {
+          "no": "Phải thu phát sinh",
+          "co": "Thu hồi phải thu"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ nội bộ và hóa đơn, biên lai liên quan.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thu hộ khách hàng",
+            "dinh_khoan": "Nợ 112 / Có 1388"
+          },
+          {
+            "nghiep_vu": "Nhận bồi thường thiệt hại",
+            "dinh_khoan": "Nợ 112 / Có 1388"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "141",
+    "ten": "Tạm ứng",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 31",
+    "ban_chat": "Phản ánh các khoản tiền hoặc vật tư đã tạm ứng cho người lao động.",
+    "nguyen_tac_ke_toan": "Phải thanh toán dứt điểm trước khi tạm ứng tiếp.",
+    "ket_cau": {
+      "no": "Tạm ứng",
+      "co": "Thanh toán tạm ứng"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Tạm ứng tiền cho nhân viên",
+        "dinh_khoan": "Nợ 141 / Có 111"
+      }
+    ]
+  },
+  {
+    "ma": "151",
+    "ten": "Hàng mua đang đi đường",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+    "ban_chat": "Phản ánh giá trị hàng hóa đã mua nhưng chưa về nhập kho.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi đã có quyền sở hữu.",
+    "ket_cau": {
+      "no": "Giá trị hàng mua",
+      "co": "Hàng về nhập kho"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Mua hàng chưa về kho",
+        "dinh_khoan": "Nợ 151 / Có 111, 112, 331"
+      }
+    ]
+  },
+  {
+    "ma": "152",
+    "ten": "Nguyên liệu, vật liệu",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+    "ban_chat": "Phản ánh giá trị hiện có và biến động của nguyên liệu, vật liệu trong kho.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; xuất kho theo phương pháp nhất quán.",
+    "ket_cau": {
+      "no": "Nhập kho vật liệu",
+      "co": "Xuất kho vật liệu"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Mua nguyên vật liệu nhập kho",
+        "dinh_khoan": "Nợ 152 / Có 111, 112, 331"
+      }
+    ]
+  },
+  {
+    "ma": "153",
+    "ten": "Công cụ, dụng cụ",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+    "ban_chat": "Phản ánh giá trị hiện có và tình hình biến động của công cụ, dụng cụ sử dụng cho hoạt động sản xuất, kinh doanh.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; khi xuất dùng được phân bổ dần vào chi phí.",
+    "ket_cau": {
+      "no": "Nhập kho công cụ, dụng cụ",
+      "co": "Xuất dùng hoặc thanh lý"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Mua CCDC nhập kho",
+        "dinh_khoan": "Nợ 153 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Xuất CCDC dùng vào sản xuất",
+        "dinh_khoan": "Nợ 621, 627 / Có 153"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1531",
+        "ten": "Công cụ, dụng cụ",
+        "cap": 2,
+        "ban_chat": "Các công cụ, dụng cụ thông thường.",
+        "pham_vi_su_dung": "Dụng cụ sản xuất, quản lý.",
+        "ket_cau": {
+          "no": "Nhập kho CCDC",
+          "co": "Xuất dùng"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn mua và phiếu xuất CCDC.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua CCDC nhập kho",
+            "dinh_khoan": "Nợ 1531 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Xuất CCDC cho sản xuất",
+            "dinh_khoan": "Nợ 621, 627 / Có 1531"
+          }
+        ]
+      },
+      {
+        "ma": "1532",
+        "ten": "Bao bì luân chuyển",
+        "cap": 2,
+        "ban_chat": "Bao bì sử dụng nhiều lần.",
+        "pham_vi_su_dung": "Bao bì cho thuê, quay vòng.",
+        "ket_cau": {
+          "no": "Nhập bao bì",
+          "co": "Xuất dùng hoặc thu hồi"
+        },
+        "nguyen_tac_ke_toan": "Theo phiếu nhập/ xuất bao bì luân chuyển.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhập bao bì luân chuyển",
+            "dinh_khoan": "Nợ 1532 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Xuất bao bì luân chuyển cho khách hàng",
+            "dinh_khoan": "Nợ 156 / Có 1532"
+          }
+        ]
+      },
+      {
+        "ma": "1533",
+        "ten": "Đồ dùng cho thuê",
+        "cap": 2,
+        "ban_chat": "Công cụ, dụng cụ dùng để cho thuê.",
+        "pham_vi_su_dung": "Cho thuê ngắn hạn.",
+        "ket_cau": {
+          "no": "Mua đồ dùng cho thuê",
+          "co": "Thanh lý"
+        },
+        "nguyen_tac_ke_toan": "Theo phiếu nhập/ xuất và hợp đồng cho thuê.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua đồ dùng cho thuê nhập kho",
+            "dinh_khoan": "Nợ 1533 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Thanh lý đồ dùng cho thuê hết hạn",
+            "dinh_khoan": "Nợ 641 / Có 1533"
+          }
+        ]
+      },
+      {
+        "ma": "1534",
+        "ten": "Thiết bị, phụ tùng thay thế",
+        "cap": 2,
+        "ban_chat": "Phụ tùng, thiết bị dùng để thay thế.",
+        "pham_vi_su_dung": "Bảo trì máy móc.",
+        "ket_cau": {
+          "no": "Nhập phụ tùng",
+          "co": "Xuất thay thế"
+        },
+        "nguyen_tac_ke_toan": "Theo phiếu nhập xuất phụ tùng và thực tế sử dụng.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhập phụ tùng thay thế",
+            "dinh_khoan": "Nợ 1534 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Xuất phụ tùng thay thế cho máy móc",
+            "dinh_khoan": "Nợ 627 / Có 1534"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "154",
+    "ten": "Chi phí sản xuất, kinh doanh dở dang",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 27",
+    "ban_chat": "Phản ánh chi phí sản xuất, kinh doanh chưa hoàn thành tại thời điểm báo cáo.",
+    "nguyen_tac_ke_toan": "Tập hợp theo đối tượng chịu chi phí.",
+    "ket_cau": {
+      "no": "Chi phí sản xuất phát sinh",
+      "co": "Kết chuyển khi hoàn thành"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Tập hợp chi phí sản xuất",
+        "dinh_khoan": "Nợ 154 / Có 621, 622, 627"
+      }
+    ]
+  },
+  {
+    "ma": "155",
+    "ten": "Thành phẩm",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+    "ban_chat": "Phản ánh giá trị thành phẩm đã hoàn thành nhập kho.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá thành sản xuất.",
+    "ket_cau": {
+      "no": "Nhập kho thành phẩm",
+      "co": "Xuất bán hoặc sử dụng"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Nhập kho toàn bộ thành phẩm sản xuất",
+        "dinh_khoan": "Nợ 155 / Có 154"
+      },
+      {
+        "nghiep_vu": "Xuất bán thành phẩm cho khách hàng",
+        "dinh_khoan": "Nợ 111, 112 / Có 155"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1551",
+        "ten": "Thành phẩm nhập kho",
+        "cap": 2,
+        "ban_chat": "Thành phẩm sản xuất hoàn thành.",
+        "pham_vi_su_dung": "Sản phẩm sản xuất trong nước.",
+        "ket_cau": {
+          "no": "Nhập kho",
+          "co": "Xuất kho"
+        },
+        "nguyen_tac_ke_toan": "Theo phiếu nhập kho và giá thành sản xuất.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhập kho thành phẩm sản xuất",
+            "dinh_khoan": "Nợ 1551 / Có 154"
+          },
+          {
+            "nghiep_vu": "Xuất kho thành phẩm bán hàng",
+            "dinh_khoan": "Nợ 111, 112 / Có 1551"
+          }
+        ]
+      },
+      {
+        "ma": "1557",
+        "ten": "Thành phẩm bất động sản",
+        "cap": 2,
+        "ban_chat": "Thành phẩm là bất động sản.",
+        "pham_vi_su_dung": "Dự án BĐS hoàn thành.",
+        "ket_cau": {
+          "no": "Hoàn thành BĐS",
+          "co": "Bán BĐS"
+        },
+        "nguyen_tac_ke_toan": "Theo hợp đồng, biên bản nghiệm thu và giá thành dự án.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Hoàn thành dự án BĐS",
+            "dinh_khoan": "Nợ 1557 / Có 154, 241"
+          },
+          {
+            "nghiep_vu": "Bán BĐS cho khách hàng",
+            "dinh_khoan": "Nợ 111, 112 / Có 1557"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "156",
+    "ten": "Hàng hóa",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 24",
+    "ban_chat": "Phản ánh giá trị hàng hóa mua về để bán.",
+    "pham_vi_su_dung": "Áp dụng cho tất cả hàng hóa mua về để bán hoặc xuất kinh doanh.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết giá mua và chi phí thu mua. Ghi nhận khi hàng hóa nhập kho và xuất bán thực tế.",
+    "ket_cau": {
+      "no": "Nhập kho hàng hóa",
+      "co": "Xuất bán"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Nhập kho toàn bộ hàng hóa mua về",
+        "dinh_khoan": "Nợ 156 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Xuất bán hàng hóa cho khách hàng",
+        "dinh_khoan": "Nợ 111, 112 / Có 156"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "1561",
+        "ten": "Giá mua hàng hóa",
+        "cap": 2,
+        "ban_chat": "Giá mua chưa bao gồm chi phí thu mua.",
+        "pham_vi_su_dung": "Theo dõi giá gốc mua hàng hóa riêng biệt.",
+        "ket_cau": {
+          "no": "Mua hàng",
+          "co": "Xuất kho"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn mua hàng.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua hàng hóa nhập kho",
+            "dinh_khoan": "Nợ 1561 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Xuất bán hàng hóa",
+            "dinh_khoan": "Nợ 111, 112 / Có 1561"
+          }
+        ]
+      },
+      {
+        "ma": "1562",
+        "ten": "Chi phí thu mua hàng hóa",
+        "cap": 2,
+        "ban_chat": "Chi phí vận chuyển, bốc xếp phát sinh liên quan đến hàng hóa mua về.",
+        "pham_vi_su_dung": "Ghi nhận chi phí thực tế cho hàng hóa nhập kho.",
+        "ket_cau": {
+          "no": "Chi phí thu mua",
+          "co": "Phân bổ chi phí"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận chi phí thực tế phát sinh cho hàng hóa mua về.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thanh toán chi phí vận chuyển hàng nhập",
+            "dinh_khoan": "Nợ 1562 / Có 111, 112"
+          },
+          {
+            "nghiep_vu": "Phân bổ chi phí thu mua vào giá vốn hàng bán",
+            "dinh_khoan": "Nợ 632 / Có 1562"
+          }
+        ]
+      },
+      {
+        "ma": "1567",
+        "ten": "Hàng hóa bất động sản",
+        "cap": 2,
+        "ban_chat": "Hàng hóa là bất động sản, phản ánh dự án BĐS để bán.",
+        "pham_vi_su_dung": "Dự án BĐS hoàn thành, sẵn sàng bán.",
+        "ket_cau": {
+          "no": "Giá trị BĐS",
+          "co": "Bán BĐS"
+        },
+        "nguyen_tac_ke_toan": "Theo giá gốc dự án BĐS và chi phí liên quan.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhập kho BĐS",
+            "dinh_khoan": "Nợ 1567 / Có 111, 112, 241"
+          },
+          {
+            "nghiep_vu": "Bán BĐS cho khách hàng",
+            "dinh_khoan": "Nợ 111, 112 / Có 1567"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "157",
+    "ten": "Hàng gửi đi bán",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 25",
+    "ban_chat": "Phản ánh giá trị hàng hóa, thành phẩm đã gửi cho khách hàng hoặc đại lý.",
+    "nguyen_tac_ke_toan": "Chưa ghi nhận doanh thu khi chưa xác định tiêu thụ.",
+    "ket_cau": {
+      "no": "Hàng gửi đi bán",
+      "co": "Hàng bán được hoặc thu hồi"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Gửi hàng cho đại lý",
+        "dinh_khoan": "Nợ 157 / Có 156, 155"
+      }
+    ]
+  },
+  {
+    "ma": "158",
+    "ten": "Hàng hóa kho bảo thuế",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC",
+    "ban_chat": "Phản ánh hàng hóa gửi kho bảo thuế.",
+    "nguyen_tac_ke_toan": "Theo dõi riêng theo quy định hải quan.",
+    "ket_cau": {
+      "no": "Nhập kho bảo thuế",
+      "co": "Xuất kho bảo thuế"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Nhập hàng vào kho bảo thuế",
+        "dinh_khoan": "Nợ 158 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Xuất hàng từ kho bảo thuế bán cho khách",
+        "dinh_khoan": "Nợ 111, 112 / Có 158"
+      },
+      {
+        "nghiep_vu": "Hủy hoặc điều chuyển hàng bảo thuế",
+        "dinh_khoan": "Nợ 632, 641 / Có 158"
+      }
+    ]
+  },
+  {
+    "ma": "161",
+    "ten": "Chi sự nghiệp",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC",
+    "ban_chat": "Phản ánh các khoản chi phục vụ nhiệm vụ sự nghiệp theo dự toán ngân sách.",
+    "nguyen_tac_ke_toan": "Ghi nhận chi khi có hồ sơ chứng từ hợp lệ.",
+    "ket_cau": {
+      "no": "Chi sự nghiệp tăng",
+      "co": "Hoàn trả hoặc điều chỉnh"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "1611",
+        "ten": "Chi sự nghiệp năm trước",
+        "cap": 2,
+        "ban_chat": "Chi sự nghiệp phát sinh từ năm trước chuyển sang.",
+        "pham_vi_su_dung": "Chi tiêu từ nguồn ngân sách năm trước.",
+        "ket_cau": {
+          "no": "Chi sử dụng",
+          "co": "Hoàn trả hoặc điều chỉnh"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi sự nghiệp còn lại từ năm trước",
+            "dinh_khoan": "Nợ 1611 / Có 112, 111"
+          }
+        ]
+      },
+      {
+        "ma": "1612",
+        "ten": "Chi sự nghiệp năm nay",
+        "cap": 2,
+        "ban_chat": "Chi sự nghiệp theo dự toán năm nay.",
+        "pham_vi_su_dung": "Chi tiêu từ nguồn ngân sách năm hiện hành.",
+        "ket_cau": {
+          "no": "Chi sử dụng",
+          "co": "Hoàn trả hoặc điều chỉnh"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi sự nghiệp theo dự toán năm nay",
+            "dinh_khoan": "Nợ 1612 / Có 112, 111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "171",
+    "ten": "Giao dịch mua bán lại trái phiếu chính phủ",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 29",
+    "ban_chat": "Phản ánh các giao dịch mua bán lại trái phiếu chính phủ nhằm mục đích ngắn hạn.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá giao dịch thực tế và lãi phát sinh.",
+    "ket_cau": {
+      "no": "Mua trái phiếu",
+      "co": "Bán trái phiếu"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Mua trái phiếu chính phủ",
+        "dinh_khoan": "Nợ 171 / Có 112"
+      },
+      {
+        "nghiep_vu": "Bán trái phiếu chính phủ",
+        "dinh_khoan": "Nợ 112 / Có 171"
+      }
+    ]
+  },
+  {
+    "ma": "211",
+    "ten": "Tài sản cố định hữu hình",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 32",
+    "ban_chat": "Phản ánh giá trị nguyên giá tài sản cố định hữu hình có thời gian sử dụng >1 năm.",
+    "pham_vi_su_dung": "Theo dõi tất cả TSCĐ hữu hình phục vụ sản xuất, kinh doanh hoặc quản lý hành chính.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá trị thực tế mua, trừ khấu hao lũy kế khi thanh lý.",
+    "ket_cau": {
+      "no": "Mua/ghi tăng tài sản cố định",
+      "co": "Thanh lý, giảm tài sản cố định"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Mua tài sản cố định hữu hình",
+        "dinh_khoan": "Nợ 211 / Có 112"
+      },
+      {
+        "nghiep_vu": "Thanh lý tài sản cố định",
+        "dinh_khoan": "Nợ 112 / Có 211"
+      }
+    ],
+    "tai_khoan_con": [
+      {
+        "ma": "2111",
+        "ten": "Nhà cửa, vật kiến trúc",
+        "cap": 2,
+        "ban_chat": "Nhà xưởng, công trình xây dựng phục vụ sản xuất.",
+        "pham_vi_su_dung": "Các công trình phục vụ sản xuất và kinh doanh.",
+        "ket_cau": {
+          "no": "Mua xây dựng",
+          "co": "Thanh lý, bán"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận nguyên giá công trình xây dựng và khấu hao lũy kế khi thanh lý.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua nhà xưởng",
+            "dinh_khoan": "Nợ 2111 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2112",
+        "ten": "Máy móc, thiết bị",
+        "cap": 2,
+        "ban_chat": "Máy móc phục vụ sản xuất dài hạn >1 năm.",
+        "pham_vi_su_dung": "Máy móc, thiết bị dùng trong sản xuất hoặc kinh doanh.",
+        "ket_cau": {
+          "no": "Mua máy móc",
+          "co": "Thanh lý, bán"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận nguyên giá theo hóa đơn mua máy móc, trừ khi thanh lý.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua máy móc sản xuất",
+            "dinh_khoan": "Nợ 2112 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2113",
+        "ten": "Phương tiện vận tải, truyền dẫn",
+        "cap": 2,
+        "ban_chat": "Xe, phương tiện vận tải và thiết bị truyền dẫn.",
+        "pham_vi_su_dung": "Dùng vận chuyển, truyền tải hàng hóa, dịch vụ.",
+        "ket_cau": {
+          "no": "Mua phương tiện",
+          "co": "Thanh lý, bán"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo giá mua thực tế và khấu hao khi thanh lý.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua xe tải phục vụ sản xuất",
+            "dinh_khoan": "Nợ 2113 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2114",
+        "ten": "Thiết bị, dụng cụ quản lý",
+        "cap": 2,
+        "ban_chat": "Thiết bị, công cụ phục vụ quản lý hành chính.",
+        "pham_vi_su_dung": "Máy tính, thiết bị văn phòng và quản lý.",
+        "ket_cau": {
+          "no": "Mua thiết bị quản lý",
+          "co": "Thanh lý"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo giá mua thực tế, khấu hao lũy kế khi thanh lý.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua máy tính văn phòng",
+            "dinh_khoan": "Nợ 2114 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2115",
+        "ten": "Cây lâu năm, súc vật làm việc và cho sản phẩm",
+        "cap": 2,
+        "ban_chat": "Tài sản cố định phục vụ sản xuất nông-lâm nghiệp.",
+        "pham_vi_su_dung": "Cây trồng lâu năm, súc vật lao động trong sản xuất.",
+        "ket_cau": {
+          "no": "Mua cây/súc vật",
+          "co": "Thanh lý"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo giá mua hoặc giá gốc cây/súc vật, trừ khấu hao khi thanh lý.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua cây lâu năm trồng sản xuất",
+            "dinh_khoan": "Nợ 2115 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2118",
+        "ten": "TSCĐ khác",
+        "cap": 2,
+        "ban_chat": "Các tài sản cố định hữu hình khác không thuộc các loại trên.",
+        "pham_vi_su_dung": "TSCĐ phụ trợ, dụng cụ dài hạn khác.",
+        "ket_cau": {
+          "no": "Mua TSCĐ khác",
+          "co": "Thanh lý, bán"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo nguyên giá thực tế, trừ khấu hao khi thanh lý.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua thiết bị phụ trợ",
+            "dinh_khoan": "Nợ 2118 / Có 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "212",
+    "ten": "Tài sản cố định thuê tài chính",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 33",
+    "ban_chat": "Phản ánh giá trị TSCĐ thuê tài chính, bao gồm hữu hình và vô hình.",
+    "nguyen_tac_ke_toan": "Ghi nhận nguyên giá tài sản thuê tài chính và phân bổ dần.",
+    "ket_cau": {
+      "no": "Ghi nhận tài sản thuê tài chính",
+      "co": "Thanh toán hoặc kết thúc hợp đồng thuê"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "2121",
+        "ten": "TSCĐ hữu hình thuê tài chính",
+        "cap": 2,
+        "ban_chat": "Tài sản hữu hình thuê tài chính.",
+        "pham_vi_su_dung": "Máy móc, thiết bị, phương tiện vận tải theo hợp đồng thuê tài chính.",
+        "ket_cau": {
+          "no": "Ghi nhận TSCĐ hữu hình",
+          "co": "Thanh toán, kết thúc hợp đồng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận tài sản hữu hình thuê tài chính",
+            "dinh_khoan": "Nợ 2121 / Có 331"
+          }
+        ]
+      },
+      {
+        "ma": "2122",
+        "ten": "TSCĐ vô hình thuê tài chính",
+        "cap": 2,
+        "ban_chat": "Tài sản vô hình thuê tài chính.",
+        "pham_vi_su_dung": "Phần mềm, giấy phép, bằng sáng chế thuê tài chính.",
+        "ket_cau": {
+          "no": "Ghi nhận TSCĐ vô hình",
+          "co": "Thanh toán, kết thúc hợp đồng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận phần mềm thuê tài chính",
+            "dinh_khoan": "Nợ 2122 / Có 331"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "213",
+    "ten": "Tài sản cố định vô hình",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 34",
+    "ban_chat": "Phản ánh giá trị tài sản cố định vô hình có thời gian sử dụng >1 năm.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc, trừ khấu hao lũy kế khi thanh lý.",
+    "ket_cau": {
+      "no": "Ghi tăng TSCĐ vô hình",
+      "co": "Thanh lý, giảm TSCĐ"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "2131",
+        "ten": "Quyền sử dụng đất",
+        "cap": 2,
+        "ban_chat": "Giấy tờ pháp lý về quyền sử dụng đất.",
+        "pham_vi_su_dung": "Đất thuê, quyền sử dụng đất lâu dài.",
+        "ket_cau": {
+          "no": "Mua quyền sử dụng đất",
+          "co": "Bán, chuyển nhượng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua quyền sử dụng đất",
+            "dinh_khoan": "Nợ 2131 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2132",
+        "ten": "Quyền phát hành",
+        "cap": 2,
+        "ban_chat": "Quyền phát hành ấn phẩm, chứng khoán…",
+        "pham_vi_su_dung": "Để phục vụ hoạt động kinh doanh.",
+        "ket_cau": {
+          "no": "Mua quyền phát hành",
+          "co": "Thanh lý, chuyển nhượng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua quyền phát hành ấn phẩm",
+            "dinh_khoan": "Nợ 2132 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2133",
+        "ten": "Bản quyền, bằng sáng chế",
+        "cap": 2,
+        "ban_chat": "Giá trị bản quyền, sáng chế sở hữu hoặc mua.",
+        "pham_vi_su_dung": "Phát triển sản phẩm, công nghệ.",
+        "ket_cau": {
+          "no": "Ghi nhận bản quyền",
+          "co": "Thanh lý, bán"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua bản quyền phần mềm",
+            "dinh_khoan": "Nợ 2133 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2134",
+        "ten": "Nhãn hiệu, tên thương mại",
+        "cap": 2,
+        "ban_chat": "Giá trị nhãn hiệu, thương hiệu công ty.",
+        "pham_vi_su_dung": "Sử dụng trong kinh doanh, marketing.",
+        "ket_cau": {
+          "no": "Mua nhãn hiệu",
+          "co": "Thanh lý, chuyển nhượng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua nhãn hiệu thương mại",
+            "dinh_khoan": "Nợ 2134 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2135",
+        "ten": "Chương trình phần mềm",
+        "cap": 2,
+        "ban_chat": "Phần mềm mua hoặc phát triển nội bộ.",
+        "pham_vi_su_dung": "Hỗ trợ quản lý, sản xuất, bán hàng.",
+        "ket_cau": {
+          "no": "Mua hoặc phát triển phần mềm",
+          "co": "Thanh lý phần mềm"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua phần mềm quản lý",
+            "dinh_khoan": "Nợ 2135 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2136",
+        "ten": "Giấy phép và giấy phép nhượng quyền",
+        "cap": 2,
+        "ban_chat": "Giấy phép hoạt động hoặc nhượng quyền.",
+        "pham_vi_su_dung": "Để vận hành kinh doanh.",
+        "ket_cau": {
+          "no": "Mua giấy phép",
+          "co": "Thanh lý, hết hạn"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua giấy phép nhượng quyền",
+            "dinh_khoan": "Nợ 2136 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2138",
+        "ten": "TSCĐ vô hình khác",
+        "cap": 2,
+        "ban_chat": "Các tài sản cố định vô hình khác.",
+        "pham_vi_su_dung": "Các trường hợp đặc thù chưa phân loại.",
+        "ket_cau": {
+          "no": "Ghi tăng",
+          "co": "Thanh lý, giảm"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua TSCĐ vô hình khác",
+            "dinh_khoan": "Nợ 2138 / Có 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "214",
+    "ten": "Hao mòn tài sản cố định",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 35",
+    "ban_chat": "Phản ánh hao mòn lũy kế của tài sản cố định hữu hình, thuê tài chính và vô hình.",
+    "nguyen_tac_ke_toan": "Hao mòn tính theo phương pháp đường thẳng, số thực tế sử dụng.",
+    "ket_cau": {
+      "no": "Chi phí hao mòn",
+      "co": "Hao mòn lũy kế"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "2141",
+        "ten": "Hao mòn TSCĐ hữu hình",
+        "cap": 2,
+        "ban_chat": "Hao mòn lũy kế TSCĐ hữu hình.",
+        "pham_vi_su_dung": "TSCĐ hữu hình thuộc 211.",
+        "ket_cau": {
+          "no": "Ghi chi phí hao mòn",
+          "co": "Hao mòn lũy kế"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tính hao mòn máy móc",
+            "dinh_khoan": "Nợ 627 / Có 2141"
+          }
+        ]
+      },
+      {
+        "ma": "2142",
+        "ten": "Hao mòn TSCĐ thuê tài chính",
+        "cap": 2,
+        "ban_chat": "Hao mòn TSCĐ thuê tài chính.",
+        "pham_vi_su_dung": "TSCĐ thuộc 212.",
+        "ket_cau": {
+          "no": "Ghi chi phí hao mòn",
+          "co": "Hao mòn lũy kế"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tính hao mòn TSCĐ thuê tài chính",
+            "dinh_khoan": "Nợ 627 / Có 2142"
+          }
+        ]
+      },
+      {
+        "ma": "2143",
+        "ten": "Hao mòn TSCĐ vô hình",
+        "cap": 2,
+        "ban_chat": "Hao mòn TSCĐ vô hình thuộc 213.",
+        "pham_vi_su_dung": "TSCĐ vô hình theo 213.",
+        "ket_cau": {
+          "no": "Ghi chi phí hao mòn",
+          "co": "Hao mòn lũy kế"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tính hao mòn phần mềm",
+            "dinh_khoan": "Nợ 627 / Có 2143"
+          }
+        ]
+      },
+      {
+        "ma": "2147",
+        "ten": "Hao mòn bất động sản đầu tư",
+        "cap": 2,
+        "ban_chat": "Hao mòn lũy kế BĐS đầu tư.",
+        "pham_vi_su_dung": "BĐS cho thuê hoặc đầu tư.",
+        "ket_cau": {
+          "no": "Ghi chi phí hao mòn",
+          "co": "Hao mòn lũy kế"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tính hao mòn BĐS đầu tư",
+            "dinh_khoan": "Nợ 627 / Có 2147"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "217",
+    "ten": "Bất động sản đầu tư",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 36",
+    "ban_chat": "Phản ánh giá trị BĐS nắm giữ nhằm mục đích cho thuê hoặc đầu tư sinh lợi.",
+    "pham_vi_su_dung": "Theo dõi toàn bộ BĐS đầu tư, bao gồm đất, nhà, công trình xây dựng đầu tư sinh lời.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; đánh giá lại theo giá trị hợp lý khi cần thiết.",
+    "ket_cau": {
+      "no": "Mua, phát sinh BĐS đầu tư",
+      "co": "Bán, thanh lý BĐS đầu tư"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Mua BĐS đầu tư",
+        "dinh_khoan": "Nợ 217 / Có 112"
+      },
+      {
+        "nghiep_vu": "Bán BĐS đầu tư",
+        "dinh_khoan": "Nợ 112 / Có 217"
+      },
+      {
+        "nghiep_vu": "Đánh giá lại BĐS theo giá trị hợp lý",
+        "dinh_khoan": "Nợ 217 / Có 413"
+      }
+    ]
+  },
+  {
+    "ma": "221",
+    "ten": "Đầu tư vào công ty con",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 37",
+    "ban_chat": "Phản ánh giá trị vốn góp vào các công ty con.",
+    "pham_vi_su_dung": "Theo dõi toàn bộ khoản đầu tư vào các công ty con trực thuộc.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc vốn góp; đánh giá giảm giá trị nếu có tổn thất.",
+    "ket_cau": {
+      "no": "Góp vốn vào công ty con",
+      "co": "Thu hồi vốn, chuyển nhượng"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Góp vốn vào công ty con",
+        "dinh_khoan": "Nợ 221 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Thu hồi vốn góp từ công ty con",
+        "dinh_khoan": "Nợ 111, 112 / Có 221"
+      }
+    ]
+  },
+  {
+    "ma": "222",
+    "ten": "Đầu tư vào công ty liên doanh, liên kết",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 38",
+    "ban_chat": "Phản ánh giá trị đầu tư vào các công ty liên doanh, liên kết.",
+    "pham_vi_su_dung": "Theo dõi toàn bộ khoản đầu tư vào các công ty liên doanh và liên kết.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc và điều chỉnh theo phương pháp vốn chủ sở hữu; đánh giá giảm giá trị nếu có tổn thất.",
+    "ket_cau": {
+      "no": "Đầu tư phát sinh",
+      "co": "Thu hồi hoặc chuyển nhượng"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Góp vốn vào công ty liên doanh",
+        "dinh_khoan": "Nợ 222 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Thu hồi vốn góp từ công ty liên doanh",
+        "dinh_khoan": "Nợ 111, 112 / Có 222"
+      }
+    ]
+  },
+  {
+    "ma": "228",
+    "ten": "Đầu tư khác",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 39",
+    "ban_chat": "Các khoản đầu tư không thuộc 221, 222 hoặc 217.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; đánh giá lại nếu cần.",
+    "ket_cau": {
+      "no": "Đầu tư phát sinh",
+      "co": "Thu hồi, bán"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "2281",
+        "ten": "Đầu tư góp vốn vào đơn vị khác",
+        "cap": 2,
+        "ban_chat": "Góp vốn vào đơn vị không kiểm soát.",
+        "pham_vi_su_dung": "Đầu tư dài hạn nhằm sinh lợi.",
+        "ket_cau": {
+          "no": "Góp vốn",
+          "co": "Thu hồi vốn, chia lợi nhuận"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Góp vốn vào công ty khác",
+            "dinh_khoan": "Nợ 2281 / Có 112"
+          }
+        ]
+      },
+      {
+        "ma": "2288",
+        "ten": "Đầu tư khác",
+        "cap": 2,
+        "ban_chat": "Các khoản đầu tư không thuộc danh mục khác.",
+        "pham_vi_su_dung": "Đầu tư ngắn hoặc dài hạn.",
+        "ket_cau": {
+          "no": "Mua đầu tư khác",
+          "co": "Bán hoặc thu hồi đầu tư"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua trái phiếu doanh nghiệp",
+            "dinh_khoan": "Nợ 2288 / Có 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "229",
+    "ten": "Dự phòng tổn thất tài sản",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 40",
+    "ban_chat": "Phản ánh các khoản dự phòng giảm giá chứng khoán, hàng tồn kho, phải thu khó đòi…",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản dự phòng và đánh giá cuối kỳ.",
+    "ket_cau": {
+      "no": "Chi phí dự phòng",
+      "co": "Giảm dự phòng khi thực tế xảy ra"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "2291",
+        "ten": "Dự phòng giảm giá chứng khoán kinh doanh",
+        "cap": 2,
+        "ban_chat": "Dự phòng giảm giá chứng khoán ngắn hạn.",
+        "pham_vi_su_dung": "Chứng khoán kinh doanh tại thời điểm cuối kỳ.",
+        "ket_cau": {
+          "no": "Trích dự phòng",
+          "co": "Hồi phục dự phòng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích dự phòng giảm giá chứng khoán",
+            "dinh_khoan": "Nợ 635 / Có 2291"
+          }
+        ]
+      },
+      {
+        "ma": "2292",
+        "ten": "Dự phòng tổn thất đầu tư vào đơn vị khác",
+        "cap": 2,
+        "ban_chat": "Dự phòng giảm giá đầu tư vào đơn vị khác.",
+        "pham_vi_su_dung": "Đánh giá định kỳ các khoản đầu tư.",
+        "ket_cau": {
+          "no": "Trích dự phòng",
+          "co": "Hồi phục dự phòng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích dự phòng tổn thất đầu tư",
+            "dinh_khoan": "Nợ 635 / Có 2292"
+          }
+        ]
+      },
+      {
+        "ma": "2293",
+        "ten": "Dự phòng phải thu khó đòi",
+        "cap": 2,
+        "ban_chat": "Dự phòng các khoản phải thu không thu hồi được.",
+        "pham_vi_su_dung": "Khách hàng nợ xấu, khó thu hồi.",
+        "ket_cau": {
+          "no": "Trích dự phòng",
+          "co": "Hồi phục dự phòng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích dự phòng nợ xấu khách hàng",
+            "dinh_khoan": "Nợ 635 / Có 2293"
+          }
+        ]
+      },
+      {
+        "ma": "2294",
+        "ten": "Dự phòng giảm giá hàng tồn kho",
+        "cap": 2,
+        "ban_chat": "Dự phòng giảm giá nguyên vật liệu, hàng hóa, thành phẩm.",
+        "pham_vi_su_dung": "Hàng tồn kho cuối kỳ giảm giá.",
+        "ket_cau": {
+          "no": "Trích dự phòng",
+          "co": "Hồi phục dự phòng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích dự phòng giảm giá hàng tồn kho",
+            "dinh_khoan": "Nợ 632 / Có 2294"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "241",
+    "ten": "Xây dựng cơ bản dở dang",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 41",
+    "ban_chat": "Phản ánh giá trị chi phí đầu tư xây dựng cơ bản chưa hoàn thành đưa vào sử dụng.",
+    "nguyen_tac_ke_toan": "Ghi nhận chi phí thực tế phát sinh theo tiến độ xây dựng.",
+    "ket_cau": {
+      "no": "Chi phí xây dựng phát sinh",
+      "co": "Hoàn thành đưa vào sử dụng hoặc thanh lý"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "2411",
+        "ten": "Mua sắm TSCĐ",
+        "cap": 2,
+        "ban_chat": "Chi phí mua sắm TSCĐ cho công trình xây dựng.",
+        "pham_vi_su_dung": "Nhập vật tư, máy móc phục vụ xây dựng.",
+        "ket_cau": {
+          "no": "Mua sắm TSCĐ",
+          "co": "Sử dụng hoặc chuyển sang 211, 212"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua máy móc xây dựng",
+            "dinh_khoan": "Nợ 2411 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "2412",
+        "ten": "Xây dựng cơ bản",
+        "cap": 2,
+        "ban_chat": "Chi phí xây dựng công trình.",
+        "pham_vi_su_dung": "Chi phí nhân công, vật liệu, thuê ngoài xây dựng.",
+        "ket_cau": {
+          "no": "Chi phí xây dựng phát sinh",
+          "co": "Hoàn thành đưa vào sử dụng"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thanh toán chi phí xây dựng",
+            "dinh_khoan": "Nợ 2412 / Có 111, 112, 331"
+          }
+        ]
+      },
+      {
+        "ma": "2413",
+        "ten": "Sửa chữa lớn TSCĐ",
+        "cap": 2,
+        "ban_chat": "Chi phí sửa chữa lớn tài sản cố định trong quá trình xây dựng cơ bản.",
+        "pham_vi_su_dung": "Chi phí nâng cấp, cải tạo công trình.",
+        "ket_cau": {
+          "no": "Chi phí sửa chữa",
+          "co": "Hoàn thành đưa vào TSCĐ"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi phí sửa chữa lớn công trình",
+            "dinh_khoan": "Nợ 2413 / Có 111, 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "242",
+    "ten": "Chi phí trả trước",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 42",
+    "ban_chat": "Phản ánh các khoản chi phí đã trả trước nhưng chưa phát sinh.",
+    "pham_vi_su_dung": "Theo dõi các khoản chi phí trả trước như thuê, bảo hiểm, quảng cáo, dịch vụ dài hạn.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh thực tế mới phân bổ vào chi phí; theo dõi chi tiết theo hợp đồng và chứng từ thanh toán.",
+    "ket_cau": {
+      "no": "Trả trước chi phí",
+      "co": "Phân bổ chi phí theo kỳ"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trả trước chi phí thuê văn phòng 12 tháng",
+        "dinh_khoan": "Nợ 242 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Phân bổ chi phí thuê văn phòng tháng 1",
+        "dinh_khoan": "Nợ 642 / Có 242"
+      }
+    ]
+  },
+  {
+    "ma": "243",
+    "ten": "Tài sản thuế thu nhập hoãn lại",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 43",
+    "ban_chat": "Phản ánh các khoản thuế TNDN hoãn lại do chênh lệch tạm thời giữa kế toán và thuế.",
+    "pham_vi_su_dung": "Theo dõi các khoản thuế TNDN hoãn lại phát sinh từ chênh lệch giữa giá trị tài sản, chi phí kế toán và giá trị tính thuế.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh chênh lệch tạm thời và theo dõi đến khi hoàn nhập.",
+    "ket_cau": {
+      "no": "Tăng tài sản thuế hoãn lại",
+      "co": "Giảm khi hoàn nhập"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Ghi nhận thuế TNDN hoãn lại do chi phí được hạch toán trước khi trừ thuế",
+        "dinh_khoan": "Nợ 243 / Có 8212"
+      },
+      {
+        "nghiep_vu": "Hoàn nhập thuế TNDN hoãn lại khi chi phí hết giá trị",
+        "dinh_khoan": "Nợ 8212 / Có 243"
+      }
+    ]
+  },
+  {
+    "ma": "244",
+    "ten": "Cầm cố, thế chấp, ký quỹ, ký cược",
+    "loai_tai_khoan": "Tài sản",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 44",
+    "ban_chat": "Phản ánh giá trị tài sản doanh nghiệp dùng làm cầm cố, thế chấp, ký quỹ hoặc ký cược.",
+    "pham_vi_su_dung": "Theo dõi tài sản doanh nghiệp đang cầm cố, thế chấp hoặc ký quỹ, ký cược với bên thứ ba.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết từng giao dịch, khi hoàn trả sẽ hạch toán giảm.",
+    "ket_cau": {
+      "no": "Giao tài sản cầm cố, ký quỹ",
+      "co": "Nhận lại tài sản hoặc hoàn trả tiền"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Giao tiền ký quỹ cho đối tác",
+        "dinh_khoan": "Nợ 244 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Nhận lại tài sản cầm cố",
+        "dinh_khoan": "Nợ 111 / Có 244"
+      }
+    ]
+  },
+  {
+    "ma": "331",
+    "ten": "Phải trả cho người bán",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 50",
+    "ban_chat": "Phản ánh các khoản nợ phải trả cho nhà cung cấp hàng hóa, dịch vụ.",
+    "pham_vi_su_dung": "Theo dõi các khoản phải trả cho nhà cung cấp, bao gồm hàng hóa, dịch vụ, chi phí phát sinh.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi nhận hóa đơn hoặc chứng từ hợp pháp.",
+    "ket_cau": {
+      "no": "Thanh toán cho người bán",
+      "co": "Phát sinh nợ phải trả"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Nhận hóa đơn mua hàng hóa",
+        "dinh_khoan": "Nợ 156 / Có 331"
+      },
+      {
+        "nghiep_vu": "Thanh toán tiền cho nhà cung cấp",
+        "dinh_khoan": "Nợ 331 / Có 111, 112"
+      }
+    ]
+  },
+  {
+    "ma": "333",
+    "ten": "Thuế và các khoản phải nộp Nhà nước",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 51",
+    "ban_chat": "Phản ánh các khoản thuế và phí phải nộp Nhà nước.",
+    "pham_vi_su_dung": "Áp dụng cho mọi khoản thuế, phí phát sinh theo quy định Nhà nước.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh theo luật thuế và các quy định hiện hành.",
+    "ket_cau": {
+      "no": "Nộp thuế hoặc phí",
+      "co": "Phát sinh nghĩa vụ thuế"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3331",
+        "ten": "Thuế giá trị gia tăng phải nộp",
+        "cap": 2,
+        "ban_chat": "Thuế GTGT phải nộp Nhà nước.",
+        "pham_vi_su_dung": "Áp dụng cho các hóa đơn đầu ra.",
+        "ket_cau": {
+          "no": "Khách hàng thanh toán thuế",
+          "co": "Phải nộp cho Nhà nước"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn bán hàng và quy định thuế GTGT.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán hàng chịu thuế GTGT 10%",
+            "dinh_khoan": "Nợ 111 / Có 511, 3331"
+          }
+        ],
+        "tai_khoan_con": [
+          {
+            "ma": "33311",
+            "ten": "Thuế GTGT đầu ra",
+            "cap": 3,
+            "ban_chat": "Thuế GTGT phát sinh từ hóa đơn đầu ra",
+            "pham_vi_su_dung": "Theo dõi chi tiết thuế GTGT đầu ra từng hóa đơn",
+            "ket_cau": {
+              "no": "Khách thanh toán",
+              "co": "Nộp NSNN"
+            },
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Xuất hóa đơn bán hàng",
+                "dinh_khoan": "Nợ 111 / Có 33311"
+              }
+            ]
+          },
+          {
+            "ma": "33312",
+            "ten": "Thuế GTGT hàng nhập khẩu",
+            "cap": 3,
+            "ban_chat": "Thuế GTGT áp dụng cho hàng nhập khẩu",
+            "pham_vi_su_dung": "Theo dõi thuế GTGT hàng nhập khẩu",
+            "ket_cau": {
+              "no": "Nhập hàng",
+              "co": "Nộp NSNN"
+            },
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Nhập khẩu hàng hóa",
+                "dinh_khoan": "Nợ 156 / Có 33312"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ma": "3332",
+        "ten": "Thuế tiêu thụ đặc biệt",
+        "cap": 2,
+        "ban_chat": "Thuế TTĐB phải nộp Nhà nước.",
+        "pham_vi_su_dung": "Áp dụng cho các sản phẩm chịu thuế TTĐB.",
+        "ket_cau": {
+          "no": "Khách thanh toán",
+          "co": "Nộp NSNN"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn bán hàng và luật thuế TTĐB.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán xe ô tô chịu thuế TTĐB",
+            "dinh_khoan": "Nợ 111 / Có 3332"
+          }
+        ]
+      },
+      {
+        "ma": "3333",
+        "ten": "Thuế xuất, nhập khẩu",
+        "cap": 2,
+        "ban_chat": "Thuế XNK phải nộp theo quy định hải quan.",
+        "pham_vi_su_dung": "Áp dụng cho mọi hoạt động xuất nhập khẩu hàng hóa.",
+        "ket_cau": {
+          "no": "Nhập khẩu / xuất khẩu",
+          "co": "Nộp NSNN"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhập khẩu nguyên liệu",
+            "dinh_khoan": "Nợ 156 / Có 3333"
+          }
+        ]
+      },
+      {
+        "ma": "3334",
+        "ten": "Thuế thu nhập doanh nghiệp",
+        "cap": 2,
+        "ban_chat": "Thuế TNDN phải nộp trong kỳ.",
+        "pham_vi_su_dung": "Ghi nhận thuế TNDN phải nộp theo quyết toán.",
+        "ket_cau": {
+          "no": "Trích trước chi phí thuế",
+          "co": "Phải nộp NSNN"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Kết chuyển thuế TNDN năm",
+            "dinh_khoan": "Nợ 821 / Có 3334"
+          }
+        ]
+      },
+      {
+        "ma": "3335",
+        "ten": "Thuế thu nhập cá nhân",
+        "cap": 2,
+        "ban_chat": "Thuế TNCN khấu trừ người lao động.",
+        "pham_vi_su_dung": "Theo dõi TNCN phải nộp NSNN.",
+        "ket_cau": {
+          "no": "Khấu trừ lương",
+          "co": "Nộp NSNN"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khấu trừ lương nhân viên",
+            "dinh_khoan": "Nợ 334 / Có 3335"
+          }
+        ]
+      },
+      {
+        "ma": "3336",
+        "ten": "Thuế tài nguyên",
+        "cap": 2,
+        "ban_chat": "Thuế tài nguyên phải nộp.",
+        "pham_vi_su_dung": "Theo dõi chi phí tài nguyên phải nộp cho Nhà nước.",
+        "ket_cau": {
+          "no": "Phát sinh tài nguyên",
+          "co": "Nộp NSNN"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khai thác khoáng sản",
+            "dinh_khoan": "Nợ 622 / Có 3336"
+          }
+        ]
+      },
+      {
+        "ma": "3337",
+        "ten": "Thuế nhà đất, tiền thuê đất",
+        "cap": 2,
+        "ban_chat": "Thuế sử dụng đất phải nộp.",
+        "pham_vi_su_dung": "Áp dụng cho các khoản thuê đất và nhà đất.",
+        "ket_cau": {
+          "no": "Thanh toán chi phí đất",
+          "co": "Nộp NSNN"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trả tiền thuê đất hàng năm",
+            "dinh_khoan": "Nợ 811 / Có 3337"
+          }
+        ]
+      },
+      {
+        "ma": "3338",
+        "ten": "Thuế bảo vệ môi trường và các loại thuế khác",
+        "cap": 2,
+        "ban_chat": "Thuế BVMT và các loại thuế phát sinh khác.",
+        "pham_vi_su_dung": "Theo dõi các khoản thuế phát sinh ngoài danh mục chính.",
+        "ket_cau": {
+          "no": "Phát sinh",
+          "co": "Nộp NSNN"
+        },
+        "tai_khoan_con": [
+          {
+            "ma": "33381",
+            "ten": "Thuế bảo vệ môi trường",
+            "cap": 3,
+            "ban_chat": "Thuế môi trường",
+            "pham_vi_su_dung": "Theo dõi chi tiết thuế môi trường phát sinh",
+            "ket_cau": {
+              "no": "Sử dụng xăng dầu",
+              "co": "Nộp NSNN"
+            },
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Sử dụng xăng dầu",
+                "dinh_khoan": "Nợ 622 / Có 33381"
+              }
+            ]
+          },
+          {
+            "ma": "33382",
+            "ten": "Các loại thuế khác",
+            "cap": 3,
+            "ban_chat": "Thuế phát sinh khác ngoài danh mục",
+            "pham_vi_su_dung": "Theo dõi các loại thuế khác",
+            "ket_cau": {
+              "no": "Phát sinh",
+              "co": "Nộp NSNN"
+            },
+            "vi_du_dinh_khoan": []
+          }
+        ]
+      },
+      {
+        "ma": "3339",
+        "ten": "Phí, lệ phí và các khoản phải nộp khác",
+        "cap": 2,
+        "ban_chat": "Phản ánh các khoản phí, lệ phí phải nộp.",
+        "pham_vi_su_dung": "Theo dõi các loại phí, lệ phí phải nộp cho NSNN.",
+        "ket_cau": {
+          "no": "Phát sinh phí",
+          "co": "Nộp NSNN"
+        },
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nộp phí môi trường",
+            "dinh_khoan": "Nợ 622 / Có 3339"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "334",
+    "ten": "Phải trả người lao động",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 52",
+    "ban_chat": "Phản ánh các khoản phải trả cho người lao động, bao gồm lương, thưởng, BHXH.",
+    "nguyen_tac_ke_toan": "Theo lương thực tế và hợp đồng lao động.",
+    "ket_cau": {
+      "no": "Chi phí lương phát sinh",
+      "co": "Thanh toán cho nhân viên"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3341",
+        "ten": "Phải trả công nhân viên",
+        "cap": 2,
+        "ban_chat": "Lương, thưởng phải trả cho nhân viên.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trả lương nhân viên tháng 12",
+            "dinh_khoan": "Nợ 622 / Có 3341"
+          }
+        ]
+      },
+      {
+        "ma": "3348",
+        "ten": "Phải trả người lao động khác",
+        "cap": 2,
+        "ban_chat": "Các khoản khác phải trả người lao động, như tạm ứng, trợ cấp.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi trợ cấp cho nhân viên",
+            "dinh_khoan": "Nợ 622 / Có 3348"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "335",
+    "ten": "Chi phí phải trả",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 53",
+    "ban_chat": "Phản ánh các chi phí phát sinh nhưng chưa thanh toán, bao gồm chi phí lương, nguyên liệu, dịch vụ.",
+    "pham_vi_su_dung": "Áp dụng cho các chi phí phải trả phát sinh trong kỳ kế toán, chưa thanh toán.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh chi phí và có chứng từ hợp pháp.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Thanh toán chi phí"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Phát sinh chi phí tiền lương tháng",
+        "dinh_khoan": "Nợ 6421 / Có 335"
+      },
+      {
+        "nghiep_vu": "Phát sinh chi phí mua nguyên vật liệu chưa thanh toán",
+        "dinh_khoan": "Nợ 621 / Có 335"
+      }
+    ],
+    "tai_khoan_con": []
+  },
+  {
+    "ma": "336",
+    "ten": "Phải trả nội bộ",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 54",
+    "ban_chat": "Phản ánh các khoản phải trả giữa các đơn vị nội bộ trong cùng doanh nghiệp.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết theo từng đơn vị nội bộ, không dùng cho bên ngoài.",
+    "ket_cau": {
+      "no": "Phải trả nội bộ tăng",
+      "co": "Thu hồi hoặc bù trừ"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3361",
+        "ten": "Phải trả nội bộ về vốn kinh doanh",
+        "cap": 2,
+        "ban_chat": "Phản ánh khoản phải trả giữa các đơn vị về vốn kinh doanh.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Đơn vị A nhận vốn từ công ty mẹ",
+            "dinh_khoan": "Nợ 111 / Có 3361"
+          }
+        ]
+      },
+      {
+        "ma": "3362",
+        "ten": "Phải trả nội bộ về chênh lệch tỷ giá",
+        "cap": 2,
+        "ban_chat": "Khoản phải trả nội bộ phát sinh do chênh lệch tỷ giá ngoại tệ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Đơn vị B phải trả chênh lệch tỷ giá",
+            "dinh_khoan": "Nợ 3362 / Có 1122"
+          }
+        ]
+      },
+      {
+        "ma": "3363",
+        "ten": "Phải trả nội bộ về chi phí đi vay đủ điều kiện được vốn hóa",
+        "cap": 2,
+        "ban_chat": "Phản ánh chi phí lãi vay vốn hóa nội bộ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi phí lãi vay phân bổ nội bộ",
+            "dinh_khoan": "Nợ 3363 / Có 112, 111"
+          }
+        ]
+      },
+      {
+        "ma": "3368",
+        "ten": "Phải trả nội bộ khác",
+        "cap": 2,
+        "ban_chat": "Các khoản phải trả nội bộ khác chưa phân loại.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi nội bộ chưa phân loại",
+            "dinh_khoan": "Nợ 3368 / Có 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "337",
+    "ten": "Thanh toán theo tiến độ kế hoạch hợp đồng xây dựng",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 55",
+    "ban_chat": "Phản ánh các khoản phải trả theo tiến độ các hợp đồng xây dựng, chưa thanh toán cho nhà thầu.",
+    "pham_vi_su_dung": "Áp dụng cho các hợp đồng xây dựng và công trình chưa thanh toán.",
+    "nguyen_tac_ke_toan": "Theo hợp đồng và tiến độ nghiệm thu công trình.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Thanh toán cho nhà thầu"
+    },
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Ghi nhận chi phí xây dựng theo tiến độ nghiệm thu",
+        "dinh_khoan": "Nợ 622 / Có 337"
+      },
+      {
+        "nghiep_vu": "Thanh toán cho nhà thầu sau nghiệm thu",
+        "dinh_khoan": "Nợ 337 / Có 111"
+      }
+    ],
+    "tai_khoan_con": []
+  },
+  {
+    "ma": "338",
+    "ten": "Phải trả, phải nộp khác",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 56",
+    "ban_chat": "Phản ánh các khoản phải trả hoặc nộp ngoài các loại nợ đã phân loại.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản, có chứng từ hợp pháp.",
+    "ket_cau": {
+      "no": "Phát sinh khoản phải trả",
+      "co": "Thanh toán hoặc nộp"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3381",
+        "ten": "Tài sản thừa chờ giải quyết",
+        "cap": 2,
+        "ban_chat": "Phản ánh giá trị tài sản thừa chưa xác định.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Phát hiện tài sản thừa tiền mặt",
+            "dinh_khoan": "Nợ 3381 / Có 1111"
+          },
+          {
+            "nghiep_vu": "Phát hiện tài sản thừa hàng hóa",
+            "dinh_khoan": "Nợ 3381 / Có 156"
+          }
+        ]
+      },
+      {
+        "ma": "3382",
+        "ten": "Kinh phí công đoàn",
+        "cap": 2,
+        "ban_chat": "Kinh phí phải nộp công đoàn.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích nộp kinh phí công đoàn tháng",
+            "dinh_khoan": "Nợ 622 / Có 3382"
+          }
+        ]
+      },
+      {
+        "ma": "3383",
+        "ten": "Bảo hiểm xã hội",
+        "cap": 2,
+        "ban_chat": "Phải nộp BHXH cho người lao động.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích BHXH tháng 12",
+            "dinh_khoan": "Nợ 622 / Có 3383"
+          }
+        ]
+      },
+      {
+        "ma": "3384",
+        "ten": "Bảo hiểm y tế",
+        "cap": 2,
+        "ban_chat": "Phải nộp BHYT cho người lao động.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích BHYT tháng 12",
+            "dinh_khoan": "Nợ 622 / Có 3384"
+          }
+        ]
+      },
+      {
+        "ma": "3385",
+        "ten": "Phải trả về cổ phần hoá",
+        "cap": 2,
+        "ban_chat": "Khoản phải trả liên quan cổ phần hoá.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trả tiền cổ phần hoá cho nhà nước",
+            "dinh_khoan": "Nợ 3385 / Có 1111"
+          }
+        ]
+      },
+      {
+        "ma": "3386",
+        "ten": "Bảo hiểm thất nghiệp",
+        "cap": 2,
+        "ban_chat": "Phải nộp BHTN cho người lao động.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích BHTN tháng 12",
+            "dinh_khoan": "Nợ 622 / Có 3386"
+          }
+        ]
+      },
+      {
+        "ma": "3387",
+        "ten": "Doanh thu chưa thực hiện",
+        "cap": 2,
+        "ban_chat": "Doanh thu nhận trước chưa thực hiện nghĩa vụ cung cấp dịch vụ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận tiền đặt cọc của khách hàng",
+            "dinh_khoan": "Nợ 1111 / Có 3387"
+          }
+        ]
+      },
+      {
+        "ma": "3388",
+        "ten": "Phải trả, phải nộp khác",
+        "cap": 2,
+        "ban_chat": "Các khoản khác chưa phân loại.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích chi phí phát sinh khác chưa thanh toán",
+            "dinh_khoan": "Nợ 622 / Có 3388"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "341",
+    "ten": "Vay và nợ thuê tài chính",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 57",
+    "ban_chat": "Phản ánh các khoản vay, nợ thuê tài chính ngắn hạn và dài hạn.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản vay, nợ thuê tài chính, căn cứ hợp đồng vay.",
+    "ket_cau": {
+      "no": "Vay phát sinh",
+      "co": "Trả nợ vay"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3411",
+        "ten": "Các khoản đi vay",
+        "cap": 2,
+        "ban_chat": "Phản ánh các khoản vay của doanh nghiệp từ ngân hàng, tổ chức tín dụng.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Vay ngân hàng ngắn hạn",
+            "dinh_khoan": "Nợ 111 / Có 3411"
+          },
+          {
+            "nghiep_vu": "Trả nợ gốc vay",
+            "dinh_khoan": "Nợ 3411 / Có 111"
+          }
+        ]
+      },
+      {
+        "ma": "3412",
+        "ten": "Nợ thuê tài chính",
+        "cap": 2,
+        "ban_chat": "Phản ánh các khoản nợ thuê tài chính (leasing) tài sản cố định.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thuê tài chính máy móc",
+            "dinh_khoan": "Nợ 2112 / Có 3412"
+          },
+          {
+            "nghiep_vu": "Trả nợ thuê tài chính",
+            "dinh_khoan": "Nợ 3412 / Có 111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "343",
+    "ten": "Trái phiếu phát hành",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 58",
+    "ban_chat": "Phản ánh các khoản phát hành trái phiếu doanh nghiệp, Chính phủ.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết từng loại trái phiếu và mệnh giá, chiết khấu, phụ trội.",
+    "ket_cau": {
+      "no": "Phát hành trái phiếu",
+      "co": "Trả nợ trái phiếu"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3431",
+        "ten": "Trái phiếu thường",
+        "cap": 2,
+        "ban_chat": "Trái phiếu doanh nghiệp hoặc Chính phủ thường.",
+        "tai_khoan_con": [
+          {
+            "ma": "34311",
+            "ten": "Mệnh giá",
+            "cap": 3,
+            "ban_chat": "Giá trị mệnh giá trái phiếu phát hành.",
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Phát hành trái phiếu mệnh giá 1 tỷ",
+                "dinh_khoan": "Nợ 111 / Có 34311"
+              }
+            ]
+          },
+          {
+            "ma": "34312",
+            "ten": "Chiết khấu trái phiếu",
+            "cap": 3,
+            "ban_chat": "Chiết khấu phát hành trái phiếu nếu có.",
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Phát hành trái phiếu chiết khấu 5%",
+                "dinh_khoan": "Nợ 111 / Có 34312"
+              }
+            ]
+          },
+          {
+            "ma": "34313",
+            "ten": "Phụ trội trái phiếu",
+            "cap": 3,
+            "ban_chat": "Khoản phụ trội nhận thêm từ trái phiếu phát hành.",
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Phát hành trái phiếu phụ trội 2%",
+                "dinh_khoan": "Nợ 111 / Có 34313"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ma": "3432",
+        "ten": "Trái phiếu chuyển đổi",
+        "cap": 2,
+        "ban_chat": "Trái phiếu cho phép chuyển đổi thành cổ phiếu.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Phát hành trái phiếu chuyển đổi",
+            "dinh_khoan": "Nợ 111 / Có 3432"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "344",
+    "ten": "Nhận ký quỹ, ký cược",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 59",
+    "ban_chat": "Phản ánh tiền nhận ký quỹ, ký cược của khách hàng hoặc đối tác.",
+    "nguyen_tac_ke_toan": "Theo hợp đồng ký quỹ, ký cược.",
+    "ket_cau": {
+      "no": "Nhận ký quỹ, ký cược",
+      "co": "Hoàn trả ký quỹ, ký cược"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Nhận ký quỹ khách hàng",
+        "dinh_khoan": "Nợ 111 / Có 344"
+      },
+      {
+        "nghiep_vu": "Hoàn trả ký quỹ khách hàng",
+        "dinh_khoan": "Nợ 344 / Có 111"
+      }
+    ]
+  },
+  {
+    "ma": "347",
+    "ten": "Thuế thu nhập hoãn lại phải trả",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 60",
+    "ban_chat": "Phản ánh số thuế TNDN hoãn lại phải trả.",
+    "nguyen_tac_ke_toan": "Theo số liệu quyết toán thuế, phân loại ngắn hạn hoặc dài hạn.",
+    "ket_cau": {
+      "no": "Phát sinh thuế TNDN hoãn lại",
+      "co": "Trích nộp thuế"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Tính thuế TNDN hoãn lại phải trả",
+        "dinh_khoan": "Nợ 821 / Có 347"
+      }
+    ]
+  },
+  {
+    "ma": "352",
+    "ten": "Dự phòng phải trả",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 61",
+    "ban_chat": "Phản ánh các khoản dự phòng phải trả cho nghĩa vụ tương lai phát sinh từ hoạt động hiện tại.",
+    "nguyen_tac_ke_toan": "Ghi nhận dự phòng khi có căn cứ hợp lý; đánh giá lại cuối kỳ.",
+    "ket_cau": {
+      "no": "Dự phòng phát sinh",
+      "co": "Giải ngân, chi trả dự phòng"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3521",
+        "ten": "Dự phòng bảo hành sản phẩm hàng hóa",
+        "cap": 2,
+        "ban_chat": "Dự phòng chi phí bảo hành sản phẩm, hàng hóa bán ra.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập dự phòng bảo hành",
+            "dinh_khoan": "Nợ 627 / Có 3521"
+          },
+          {
+            "nghiep_vu": "Chi trả bảo hành",
+            "dinh_khoan": "Nợ 3521 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "3522",
+        "ten": "Dự phòng bảo hành công trình xây dựng",
+        "cap": 2,
+        "ban_chat": "Dự phòng chi phí bảo hành công trình đã bàn giao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập dự phòng bảo hành công trình",
+            "dinh_khoan": "Nợ 627 / Có 3522"
+          },
+          {
+            "nghiep_vu": "Chi trả bảo hành công trình",
+            "dinh_khoan": "Nợ 3522 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "3523",
+        "ten": "Dự phòng tái cơ cấu doanh nghiệp",
+        "cap": 2,
+        "ban_chat": "Dự phòng chi phí tái cơ cấu doanh nghiệp.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập dự phòng tái cơ cấu",
+            "dinh_khoan": "Nợ 811 / Có 3523"
+          },
+          {
+            "nghiep_vu": "Chi trả chi phí tái cơ cấu",
+            "dinh_khoan": "Nợ 3523 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "3524",
+        "ten": "Dự phòng phải trả khác",
+        "cap": 2,
+        "ban_chat": "Các khoản dự phòng khác chưa phân loại.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập dự phòng khác",
+            "dinh_khoan": "Nợ 811 / Có 3524"
+          },
+          {
+            "nghiep_vu": "Chi trả dự phòng khác",
+            "dinh_khoan": "Nợ 3524 / Có 111, 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "353",
+    "ten": "Quỹ khen thưởng phúc lợi",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 62",
+    "ban_chat": "Phản ánh các quỹ khen thưởng, phúc lợi của doanh nghiệp cho người lao động.",
+    "nguyen_tac_ke_toan": "Theo quy chế quỹ và quyết định của doanh nghiệp.",
+    "ket_cau": {
+      "no": "Trích lập quỹ",
+      "co": "Chi sử dụng quỹ"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3531",
+        "ten": "Quỹ khen thưởng",
+        "cap": 2,
+        "ban_chat": "Quỹ khen thưởng cho cán bộ, nhân viên.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích quỹ khen thưởng",
+            "dinh_khoan": "Nợ 811 / Có 3531"
+          },
+          {
+            "nghiep_vu": "Chi thưởng cho nhân viên",
+            "dinh_khoan": "Nợ 3531 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "3532",
+        "ten": "Quỹ phúc lợi",
+        "cap": 2,
+        "ban_chat": "Quỹ phục vụ phúc lợi cho nhân viên.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập quỹ phúc lợi",
+            "dinh_khoan": "Nợ 811 / Có 3532"
+          },
+          {
+            "nghiep_vu": "Chi phúc lợi cho nhân viên",
+            "dinh_khoan": "Nợ 3532 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "3533",
+        "ten": "Quỹ phúc lợi đã hình thành TSCĐ",
+        "cap": 2,
+        "ban_chat": "Quỹ phúc lợi dùng để hình thành TSCĐ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Sử dụng quỹ phúc lợi hình thành TSCĐ",
+            "dinh_khoan": "Nợ 211 / Có 3533"
+          }
+        ]
+      },
+      {
+        "ma": "3534",
+        "ten": "Quỹ thưởng ban quản lý điều hành công ty",
+        "cap": 2,
+        "ban_chat": "Quỹ thưởng cho ban quản lý điều hành.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập quỹ thưởng ban quản lý",
+            "dinh_khoan": "Nợ 811 / Có 3534"
+          },
+          {
+            "nghiep_vu": "Chi thưởng ban quản lý",
+            "dinh_khoan": "Nợ 3534 / Có 111, 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "356",
+    "ten": "Quỹ phát triển khoa học và công nghệ",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 63",
+    "ban_chat": "Phản ánh quỹ phát triển khoa học, công nghệ phục vụ nghiên cứu và phát triển.",
+    "nguyen_tac_ke_toan": "Trích lập theo quyết định doanh nghiệp và quy định pháp luật.",
+    "ket_cau": {
+      "no": "Trích lập quỹ",
+      "co": "Chi sử dụng quỹ"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "3561",
+        "ten": "Quỹ phát triển khoa học và công nghệ",
+        "cap": 2,
+        "ban_chat": "Quỹ dùng cho nghiên cứu phát triển chung.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập quỹ phát triển KHCN",
+            "dinh_khoan": "Nợ 811 / Có 3561"
+          },
+          {
+            "nghiep_vu": "Chi nghiên cứu phát triển",
+            "dinh_khoan": "Nợ 3561 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "3562",
+        "ten": "Quỹ phát triển khoa học và công nghệ đã hình thành TSCĐ",
+        "cap": 2,
+        "ban_chat": "Quỹ dùng để hình thành TSCĐ nghiên cứu phát triển.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Sử dụng quỹ hình thành TSCĐ KHCN",
+            "dinh_khoan": "Nợ 211 / Có 3562"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "357",
+    "ten": "Quỹ bình ổn giá",
+    "loai_tai_khoan": "Nợ phải trả",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 64",
+    "ban_chat": "Phản ánh quỹ dùng để bình ổn giá hàng hóa dịch vụ.",
+    "nguyen_tac_ke_toan": "Theo quy định doanh nghiệp và pháp luật về bình ổn giá.",
+    "ket_cau": {
+      "no": "Trích lập quỹ",
+      "co": "Chi sử dụng quỹ"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trích lập quỹ bình ổn giá",
+        "dinh_khoan": "Nợ 811 / Có 357"
+      },
+      {
+        "nghiep_vu": "Chi bình ổn giá",
+        "dinh_khoan": "Nợ 357 / Có 111, 112"
+      }
+    ]
+  },
+  {
+    "ma": "411",
+    "ten": "Vốn đầu tư của chủ sở hữu",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 65",
+    "ban_chat": "Phản ánh vốn góp của chủ sở hữu trong doanh nghiệp.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo số vốn thực tế góp hoặc cam kết góp.",
+    "ket_cau": {
+      "no": "Giảm vốn",
+      "co": "Tăng vốn"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "4111",
+        "ten": "Vốn góp của chủ sở hữu",
+        "cap": 2,
+        "ban_chat": "Gồm các loại cổ phần, vốn góp trực tiếp.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận vốn góp từ cổ đông",
+            "dinh_khoan": "Nợ 111, 112 / Có 4111"
+          },
+          {
+            "nghiep_vu": "Hoàn trả vốn góp",
+            "dinh_khoan": "Nợ 4111 / Có 111, 112"
+          }
+        ],
+        "tai_khoan_con": [
+          {
+            "ma": "41111",
+            "ten": "Cổ phiếu phổ thông có quyền biểu quyết",
+            "cap": 3,
+            "ban_chat": "Cổ phần phổ thông cho phép tham gia biểu quyết",
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Phát hành cổ phiếu phổ thông",
+                "dinh_khoan": "Nợ 111, 112 / Có 41111"
+              }
+            ]
+          },
+          {
+            "ma": "41112",
+            "ten": "Cổ phiếu ưu đãi",
+            "cap": 3,
+            "ban_chat": "Cổ phần ưu đãi về lợi tức hoặc tài sản",
+            "vi_du_dinh_khoan": [
+              {
+                "nghiep_vu": "Phát hành cổ phiếu ưu đãi",
+                "dinh_khoan": "Nợ 111, 112 / Có 41112"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ma": "4112",
+        "ten": "Thặng dư vốn cổ phần",
+        "cap": 2,
+        "ban_chat": "Chênh lệch giữa giá phát hành và mệnh giá cổ phần.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Phát hành cổ phiếu trên mệnh giá",
+            "dinh_khoan": "Nợ 111, 112 / Có 4112"
+          }
+        ]
+      },
+      {
+        "ma": "4113",
+        "ten": "Quyền chọn chuyển đổi trái phiếu",
+        "cap": 2,
+        "ban_chat": "Vốn thu được từ quyền chuyển đổi trái phiếu thành cổ phần.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trái phiếu chuyển đổi được chuyển thành cổ phần",
+            "dinh_khoan": "Nợ 3432 / Có 4113"
+          }
+        ]
+      },
+      {
+        "ma": "4118",
+        "ten": "Vốn khác",
+        "cap": 2,
+        "ban_chat": "Các loại vốn khác chưa phân loại.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Góp vốn khác",
+            "dinh_khoan": "Nợ 111, 112 / Có 4118"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "412",
+    "ten": "Chênh lệch đánh giá lại tài sản",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 66",
+    "ban_chat": "Phản ánh chênh lệch đánh giá lại tài sản cố định, đầu tư tài chính.",
+    "nguyen_tac_ke_toan": "Được ghi nhận khi đánh giá lại theo giá trị hợp lý.",
+    "ket_cau": {
+      "no": "Giảm giá trị",
+      "co": "Tăng giá trị"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Đánh giá lại TSCĐ tăng giá trị",
+        "dinh_khoan": "Nợ 214 / Có 412"
+      },
+      {
+        "nghiep_vu": "Đánh giá lại TSCĐ giảm giá trị",
+        "dinh_khoan": "Nợ 412 / Có 214"
+      }
+    ]
+  },
+  {
+    "ma": "413",
+    "ten": "Chênh lệch tỷ giá hối đoái",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 67",
+    "ban_chat": "Phản ánh chênh lệch tỷ giá từ các khoản mục ngoại tệ thuộc vốn chủ sở hữu.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi chuyển đổi hoặc đánh giá lại các khoản mục tiền tệ ngoại tệ.",
+    "ket_cau": {
+      "no": "Lỗ tỷ giá",
+      "co": "Lãi tỷ giá"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "4131",
+        "ten": "Chênh lệch tỷ giá do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ",
+        "cap": 2,
+        "ban_chat": "Chênh lệch tỷ giá từ việc đánh giá lại cuối kỳ.",
+        "pham_vi_su_dung": "Áp dụng cho các khoản tiền, các khoản phải thu/phải trả bằng ngoại tệ đang theo dõi.",
+        "ket_cau": {
+          "no": "Lỗ tỷ giá khi đánh giá lại",
+          "co": "Lãi tỷ giá khi đánh giá lại"
+        },
+        "nguyen_tac_ke_toan": "Theo đánh giá lại cuối kỳ các khoản mục tiền tệ ngoại tệ theo tỷ giá thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Đánh giá ngoại tệ cuối kỳ tăng giá trị",
+            "dinh_khoan": "Nợ 1122 / Có 4131"
+          },
+          {
+            "nghiep_vu": "Đánh giá ngoại tệ cuối kỳ giảm giá trị",
+            "dinh_khoan": "Nợ 4131 / Có 1122"
+          }
+        ]
+      },
+      {
+        "ma": "4132",
+        "ten": "Chênh lệch tỷ giá hối đoái trong giai đoạn trước hoạt động",
+        "cap": 2,
+        "ban_chat": "Chênh lệch tỷ giá phát sinh trước khi đưa vào hoạt động.",
+        "pham_vi_su_dung": "Áp dụng cho các khoản đầu tư, vốn góp, và giao dịch trước khi hoạt động chính thức.",
+        "ket_cau": {
+          "no": "Lỗ tỷ giá trước khi đưa vào hoạt động",
+          "co": "Lãi tỷ giá trước khi đưa vào hoạt động"
+        },
+        "nguyen_tac_ke_toan": "Theo đánh giá lại tỷ giá trong giai đoạn trước khi hạch toán vào hoạt động chính.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chênh lệch tỷ giá trước khi đưa vào hoạt động",
+            "dinh_khoan": "Nợ 1122 / Có 4132"
+          },
+          {
+            "nghiep_vu": "Chênh lệch tỷ giá giảm trước khi đưa vào hoạt động",
+            "dinh_khoan": "Nợ 4132 / Có 1122"
+          }
+        ]
+      }
+    ],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Chuyển chênh lệch tỷ giá vào lợi nhuận chưa phân phối",
+        "dinh_khoan": "Nợ 413 / Có 421"
+      }
+    ]
+  },
+  {
+    "ma": "414",
+    "ten": "Quỹ đầu tư phát triển",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 68",
+    "ban_chat": "Quỹ dùng cho đầu tư phát triển sản xuất kinh doanh.",
+    "nguyen_tac_ke_toan": "Trích lập theo quyết định của doanh nghiệp.",
+    "ket_cau": {
+      "no": "Sử dụng quỹ",
+      "co": "Trích lập quỹ"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trích lập quỹ đầu tư phát triển",
+        "dinh_khoan": "Nợ 811 / Có 414"
+      },
+      {
+        "nghiep_vu": "Chi sử dụng quỹ đầu tư phát triển",
+        "dinh_khoan": "Nợ 414 / Có 111, 112"
+      }
+    ]
+  },
+  {
+    "ma": "417",
+    "ten": "Quỹ hỗ trợ sắp xếp doanh nghiệp",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 69",
+    "ban_chat": "Quỹ dùng để hỗ trợ sắp xếp, cơ cấu lại doanh nghiệp.",
+    "nguyen_tac_ke_toan": "Trích lập theo quyết định của chủ sở hữu hoặc cơ quan quản lý.",
+    "ket_cau": {
+      "no": "Sử dụng quỹ",
+      "co": "Trích lập quỹ"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trích lập quỹ hỗ trợ sắp xếp doanh nghiệp",
+        "dinh_khoan": "Nợ 811 / Có 417"
+      },
+      {
+        "nghiep_vu": "Chi hỗ trợ sắp xếp doanh nghiệp",
+        "dinh_khoan": "Nợ 417 / Có 111, 112"
+      }
+    ]
+  },
+  {
+    "ma": "418",
+    "ten": "Các quỹ khác thuộc vốn chủ sở hữu",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 70",
+    "ban_chat": "Các quỹ khác không thuộc các loại quỹ đã lập riêng.",
+    "nguyen_tac_ke_toan": "Trích lập theo quyết định của doanh nghiệp hoặc chủ sở hữu.",
+    "ket_cau": {
+      "no": "Sử dụng quỹ",
+      "co": "Trích lập quỹ"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trích lập quỹ khác thuộc vốn chủ sở hữu",
+        "dinh_khoan": "Nợ 811 / Có 418"
+      },
+      {
+        "nghiep_vu": "Sử dụng quỹ khác thuộc vốn chủ sở hữu",
+        "dinh_khoan": "Nợ 418 / Có 111, 112"
+      }
+    ]
+  },
+  {
+    "ma": "419",
+    "ten": "Cổ phiếu quỹ",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 71",
+    "ban_chat": "Phản ánh số cổ phiếu đã mua lại của chính doanh nghiệp.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo giá mua cổ phiếu quỹ.",
+    "ket_cau": {
+      "no": "Mua cổ phiếu quỹ",
+      "co": "Bán hoặc phát hành lại cổ phiếu quỹ"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Doanh nghiệp mua cổ phiếu quỹ",
+        "dinh_khoan": "Nợ 419 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Bán cổ phiếu quỹ",
+        "dinh_khoan": "Nợ 111, 112 / Có 419"
+      }
+    ]
+  },
+  {
+    "ma": "421",
+    "ten": "Lợi nhuận sau thuế chưa phân phối",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 72",
+    "ban_chat": "Phản ánh lợi nhuận sau thuế chưa được phân phối cho chủ sở hữu.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo kết quả xác định lợi nhuận sau thuế.",
+    "ket_cau": {
+      "no": "Trích lợi nhuận cho chi phí hoặc quỹ",
+      "co": "Lợi nhuận tăng"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "4211",
+        "ten": "Lợi nhuận sau thuế chưa phân phối năm trước",
+        "cap": 2,
+        "ban_chat": "Lợi nhuận từ các năm trước chưa phân phối.",
+        "pham_vi_su_dung": "Theo dõi lợi nhuận chưa phân phối từ các năm trước.",
+        "ket_cau": {
+          "no": "Chuyển lợi nhuận sang năm nay hoặc trích lập quỹ",
+          "co": "Giảm lợi nhuận chưa phân phối"
+        },
+        "nguyen_tac_ke_toan": "Theo báo cáo kết quả kinh doanh các năm trước.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chuyển lợi nhuận chưa phân phối sang năm nay",
+            "dinh_khoan": "Nợ 4211 / Có 4212"
+          }
+        ]
+      },
+      {
+        "ma": "4212",
+        "ten": "Lợi nhuận sau thuế chưa phân phối năm nay",
+        "cap": 2,
+        "ban_chat": "Lợi nhuận năm nay chưa phân phối.",
+        "pham_vi_su_dung": "Theo dõi lợi nhuận năm hiện tại chưa phân phối cho chủ sở hữu.",
+        "ket_cau": {
+          "no": "Trích lập quỹ, chi trả cổ tức",
+          "co": "Tăng lợi nhuận chưa phân phối"
+        },
+        "nguyen_tac_ke_toan": "Theo quyết toán lợi nhuận sau thuế năm hiện tại.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Xác định lợi nhuận sau thuế năm nay",
+            "dinh_khoan": "Nợ 911 / Có 4212"
+          }
+        ]
+      }
+    ],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trích lập quỹ đầu tư phát triển từ lợi nhuận chưa phân phối",
+        "dinh_khoan": "Nợ 421 / Có 412"
+      },
+      {
+        "nghiep_vu": "Chi trả cổ tức cho cổ đông từ lợi nhuận chưa phân phối",
+        "dinh_khoan": "Nợ 421 / Có 111, 112"
+      }
+    ]
+  },
+  {
+    "ma": "441",
+    "ten": "Nguồn vốn đầu tư xây dựng cơ bản",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 73",
+    "ban_chat": "Phản ánh nguồn vốn phục vụ đầu tư xây dựng cơ bản.",
+    "nguyen_tac_ke_toan": "Theo quyết định cấp vốn và ghi nhận thực tế đầu tư.",
+    "ket_cau": {
+      "no": "Sử dụng vốn đầu tư",
+      "co": "Cấp vốn xây dựng"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Nhận cấp vốn đầu tư xây dựng",
+        "dinh_khoan": "Nợ 111, 112 / Có 441"
+      },
+      {
+        "nghiep_vu": "Chi cho dự án xây dựng cơ bản",
+        "dinh_khoan": "Nợ 241 / Có 441"
+      }
+    ]
+  },
+  {
+    "ma": "461",
+    "ten": "Nguồn kinh phí sự nghiệp",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 74",
+    "ban_chat": "Phản ánh nguồn kinh phí phục vụ hoạt động sự nghiệp.",
+    "nguyen_tac_ke_toan": "Theo quyết định phân bổ kinh phí và ghi nhận thực tế sử dụng.",
+    "ket_cau": {
+      "no": "Sử dụng kinh phí",
+      "co": "Nhận kinh phí"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "4611",
+        "ten": "Nguồn kinh phí sự nghiệp năm trước",
+        "cap": 2,
+        "ban_chat": "Kinh phí chưa sử dụng của năm trước.",
+        "pham_vi_su_dung": "Theo dõi nguồn kinh phí còn lại từ năm trước.",
+        "ket_cau": {
+          "no": "Chuyển sang năm nay hoặc chi trả",
+          "co": "Giảm nguồn kinh phí năm trước"
+        },
+        "nguyen_tac_ke_toan": "Theo quyết toán kinh phí thực tế của năm trước.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chuyển nguồn kinh phí chưa sử dụng sang năm nay",
+            "dinh_khoan": "Nợ 4611 / Có 4612"
+          }
+        ]
+      },
+      {
+        "ma": "4612",
+        "ten": "Nguồn kinh phí sự nghiệp năm nay",
+        "cap": 2,
+        "ban_chat": "Kinh phí được phân bổ cho năm hiện tại.",
+        "pham_vi_su_dung": "Ghi nhận kinh phí được phân bổ cho các hoạt động sự nghiệp trong năm.",
+        "ket_cau": {
+          "no": "Chi sử dụng kinh phí",
+          "co": "Nhận kinh phí phân bổ"
+        },
+        "nguyen_tac_ke_toan": "Theo quyết định phân bổ kinh phí năm hiện tại.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận kinh phí sự nghiệp năm nay từ ngân sách",
+            "dinh_khoan": "Nợ 111, 112 / Có 4612"
+          },
+          {
+            "nghiep_vu": "Chi cho các hoạt động sự nghiệp",
+            "dinh_khoan": "Nợ 611, 642 / Có 4612"
+          }
+        ]
+      }
+    ],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trích nguồn kinh phí sự nghiệp cho quỹ khen thưởng",
+        "dinh_khoan": "Nợ 461 / Có 353"
+      },
+      {
+        "nghiep_vu": "Chi hỗ trợ hoạt động sự nghiệp",
+        "dinh_khoan": "Nợ 611, 642 / Có 461"
+      }
+    ]
+  },
+  {
+    "ma": "466",
+    "ten": "Nguồn kinh phí đã hình thành TSCĐ",
+    "loai_tai_khoan": "Vốn chủ sở hữu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 75",
+    "ban_chat": "Phản ánh phần kinh phí đã được sử dụng để hình thành tài sản cố định.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi TSCĐ được hình thành từ nguồn kinh phí sự nghiệp.",
+    "ket_cau": {
+      "no": "Sử dụng kinh phí",
+      "co": "Chuyển kinh phí thành TSCĐ"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Hình thành TSCĐ từ nguồn kinh phí",
+        "dinh_khoan": "Nợ 211, 212 / Có 466"
+      }
+    ]
+  },
+  {
+    "ma": "511",
+    "ten": "Doanh thu bán hàng và cung cấp dịch vụ",
+    "loai_tai_khoan": "Doanh thu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 77",
+    "ban_chat": "Phản ánh doanh thu bán hàng hóa, thành phẩm và cung cấp dịch vụ trong kỳ.",
+    "nguyen_tac_ke_toan": "Ghi nhận doanh thu khi hàng hóa, dịch vụ đã chuyển giao cho khách hàng.",
+    "ket_cau": {
+      "no": "Giảm doanh thu",
+      "co": "Tăng doanh thu"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "5111",
+        "ten": "Doanh thu bán hàng hóa",
+        "cap": 2,
+        "ban_chat": "Doanh thu từ bán hàng hóa.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán hàng hóa cho khách",
+            "dinh_khoan": "Nợ 111, 112 / Có 5111"
+          }
+        ]
+      },
+      {
+        "ma": "5112",
+        "ten": "Doanh thu bán các thành phẩm",
+        "cap": 2,
+        "ban_chat": "Doanh thu từ bán thành phẩm sản xuất.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán thành phẩm nhập kho",
+            "dinh_khoan": "Nợ 111, 112 / Có 5112"
+          }
+        ]
+      },
+      {
+        "ma": "5113",
+        "ten": "Doanh thu cung cấp dịch vụ",
+        "cap": 2,
+        "ban_chat": "Doanh thu từ cung cấp dịch vụ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Cung cấp dịch vụ cho khách",
+            "dinh_khoan": "Nợ 111, 112 / Có 5113"
+          }
+        ]
+      },
+      {
+        "ma": "5114",
+        "ten": "Doanh thu trợ cấp, trợ giá",
+        "cap": 2,
+        "ban_chat": "Doanh thu từ trợ cấp, trợ giá nhận được.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận trợ cấp chính phủ",
+            "dinh_khoan": "Nợ 111 / Có 5114"
+          }
+        ]
+      },
+      {
+        "ma": "5117",
+        "ten": "Doanh thu kinh doanh bất động sản đầu tư",
+        "cap": 2,
+        "ban_chat": "Doanh thu từ bán bất động sản đầu tư.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán BĐS đầu tư",
+            "dinh_khoan": "Nợ 111, 112 / Có 5117"
+          }
+        ]
+      },
+      {
+        "ma": "5118",
+        "ten": "Doanh thu khác",
+        "cap": 2,
+        "ban_chat": "Các loại doanh thu khác ngoài bán hàng và dịch vụ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận doanh thu khác",
+            "dinh_khoan": "Nợ 111, 112 / Có 5118"
+          }
+        ]
+      }
+    ],
+    "vi_du_dinh_khoan": []
+  },
+  {
+    "ma": "515",
+    "ten": "Doanh thu hoạt động tài chính",
+    "loai_tai_khoan": "Doanh thu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 78",
+    "ban_chat": "Phản ánh doanh thu từ hoạt động tài chính như lãi tiền gửi, cổ tức, chênh lệch tỷ giá.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi doanh thu phát sinh thực tế.",
+    "ket_cau": {
+      "no": "Giảm doanh thu",
+      "co": "Tăng doanh thu"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Nhận lãi tiền gửi ngân hàng",
+        "dinh_khoan": "Nợ 111, 112 / Có 515"
+      },
+      {
+        "nghiep_vu": "Nhận cổ tức từ công ty con",
+        "dinh_khoan": "Nợ 111 / Có 515"
+      },
+      {
+        "nghiep_vu": "Điều chỉnh chênh lệch tỷ giá tăng doanh thu",
+        "dinh_khoan": "Nợ 133 / Có 515"
+      }
+    ]
+  },
+  {
+    "ma": "521",
+    "ten": "Các khoản giảm trừ doanh thu",
+    "loai_tai_khoan": "Doanh thu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 23",
+    "ban_chat": "Phản ánh các khoản giảm trừ trực tiếp vào doanh thu bán hàng và cung cấp dịch vụ.",
+    "nguyen_tac_ke_toan": "Theo dõi chi tiết từng khoản giảm trừ phát sinh.",
+    "ket_cau": {
+      "no": "Các khoản giảm trừ phát sinh",
+      "co": "Giảm trừ được bù trừ hoặc kết chuyển"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "5211",
+        "ten": "Chiết khấu thương mại",
+        "cap": 2,
+        "ban_chat": "Chiết khấu trực tiếp giảm giá cho khách hàng.",
+        "pham_vi_su_dung": "Áp dụng khi bán hàng kèm chiết khấu thương mại.",
+        "ket_cau": {
+          "no": "Chiết khấu phát sinh",
+          "co": "Kết chuyển hoặc điều chỉnh doanh thu"
+        },
+        "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn, chứng từ giảm trừ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán hàng hóa áp dụng chiết khấu 5%",
+            "dinh_khoan": "Nợ 5211 / Có 5111"
+          }
+        ]
+      },
+      {
+        "ma": "5212",
+        "ten": "Hàng bán bị trả lại",
+        "cap": 2,
+        "ban_chat": "Ghi nhận giá trị hàng hóa khách hàng trả lại.",
+        "pham_vi_su_dung": "Theo dõi hàng bán bị trả lại trong kỳ.",
+        "ket_cau": {
+          "no": "Hàng trả lại phát sinh",
+          "co": "Kết chuyển hoặc điều chỉnh doanh thu"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn trả lại, chứng từ nhập kho.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khách hàng trả lại hàng hóa",
+            "dinh_khoan": "Nợ 5212 / Có 5111"
+          }
+        ]
+      },
+      {
+        "ma": "5213",
+        "ten": "Giảm giá hàng bán",
+        "cap": 2,
+        "ban_chat": "Các khoản giảm giá khác ngoài chiết khấu thương mại.",
+        "pham_vi_su_dung": "Giảm giá khuyến mại, giảm giá đặc biệt.",
+        "ket_cau": {
+          "no": "Giảm giá phát sinh",
+          "co": "Kết chuyển hoặc điều chỉnh doanh thu"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn hoặc chứng từ giảm giá.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Giảm giá bán hàng dịp khuyến mãi",
+            "dinh_khoan": "Nợ 5213 / Có 5111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "611",
+    "ten": "Mua hàng",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 73",
+    "ban_chat": "Phản ánh chi phí mua nguyên liệu, vật liệu, hàng hóa phục vụ sản xuất, kinh doanh.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn, chứng từ mua hàng.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "6111",
+        "ten": "Mua nguyên liệu, vật liệu",
+        "cap": 2,
+        "ban_chat": "Chi phí mua nguyên liệu, vật liệu phục vụ sản xuất.",
+        "pham_vi_su_dung": "Nguyên liệu, vật liệu sản xuất",
+        "ket_cau": {
+          "no": "Mua nguyên vật liệu",
+          "co": "Hoàn nhập, giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn mua hàng thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua vật liệu nhập kho",
+            "dinh_khoan": "Nợ 6111 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "6112",
+        "ten": "Mua hàng hóa",
+        "cap": 2,
+        "ban_chat": "Chi phí mua hàng hóa để bán.",
+        "pham_vi_su_dung": "Hàng hóa thương mại",
+        "ket_cau": {
+          "no": "Mua hàng hóa",
+          "co": "Hoàn nhập, giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn mua hàng thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua hàng hóa nhập kho",
+            "dinh_khoan": "Nợ 6112 / Có 111, 112"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "621",
+    "ten": "Chi phí nguyên liệu, vật liệu trực tiếp",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 74",
+    "ban_chat": "Phản ánh chi phí nguyên liệu, vật liệu trực tiếp sử dụng trong sản xuất.",
+    "nguyen_tac_ke_toan": "Theo thực tế tiêu hao nguyên liệu, vật liệu.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Sử dụng nguyên liệu sản xuất",
+        "dinh_khoan": "Nợ 621 / Có 152, 153"
+      }
+    ]
+  },
+  {
+    "ma": "622",
+    "ten": "Chi phí nhân công trực tiếp",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 75",
+    "ban_chat": "Phản ánh tiền lương, phụ cấp cho công nhân trực tiếp sản xuất.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo bảng lương và chứng từ thanh toán.",
+    "ket_cau": {
+      "no": "Chi phí nhân công phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trả lương công nhân sản xuất",
+        "dinh_khoan": "Nợ 622 / Có 3341"
+      }
+    ]
+  },
+  {
+    "ma": "623",
+    "ten": "Chi phí sử dụng máy thi công",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 76",
+    "ban_chat": "Phản ánh chi phí sử dụng máy thi công, thiết bị trong sản xuất hoặc xây dựng.",
+    "nguyen_tac_ke_toan": "Theo chứng từ thực tế sử dụng máy, vật tư, nhân công phục vụ máy.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "6231",
+        "ten": "Chi phí nhân công",
+        "cap": 2,
+        "ban_chat": "Tiền lương công nhân vận hành máy thi công.",
+        "pham_vi_su_dung": "Công nhân vận hành máy",
+        "ket_cau": {
+          "no": "Trả lương nhân công",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo bảng lương và chứng từ trả lương.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trả lương công nhân vận hành máy",
+            "dinh_khoan": "Nợ 6231 / Có 3341"
+          }
+        ]
+      },
+      {
+        "ma": "6232",
+        "ten": "Chi phí nguyên, vật liệu",
+        "cap": 2,
+        "ban_chat": "Nguyên liệu, vật liệu dùng cho máy thi công.",
+        "pham_vi_su_dung": "Vật tư tiêu hao cho máy",
+        "ket_cau": {
+          "no": "Chi phí vật liệu",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo thực tế tiêu hao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tiêu hao vật liệu cho máy thi công",
+            "dinh_khoan": "Nợ 6232 / Có 152, 153"
+          }
+        ]
+      },
+      {
+        "ma": "6233",
+        "ten": "Chi phí dụng cụ sản xuất",
+        "cap": 2,
+        "ban_chat": "Công cụ, dụng cụ dùng cho máy thi công.",
+        "pham_vi_su_dung": "Dụng cụ, thiết bị phụ trợ",
+        "ket_cau": {
+          "no": "Chi phí dụng cụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo thực tế sử dụng CCDC.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tiêu hao CCDC cho máy thi công",
+            "dinh_khoan": "Nợ 6233 / Có 153"
+          }
+        ]
+      },
+      {
+        "ma": "6234",
+        "ten": "Chi phí khấu hao máy thi công",
+        "cap": 2,
+        "ban_chat": "Khấu hao TSCĐ hữu hình phục vụ máy thi công.",
+        "pham_vi_su_dung": "Khấu hao thiết bị, máy móc",
+        "ket_cau": {
+          "no": "Chi phí khấu hao",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo phương pháp khấu hao tính theo TSCĐ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khấu hao máy thi công tháng 12",
+            "dinh_khoan": "Nợ 6234 / Có 214"
+          }
+        ]
+      },
+      {
+        "ma": "6237",
+        "ten": "Chi phí dịch vụ mua ngoài",
+        "cap": 2,
+        "ban_chat": "Chi phí dịch vụ mua ngoài phục vụ máy thi công.",
+        "pham_vi_su_dung": "Dịch vụ mua ngoài",
+        "ket_cau": {
+          "no": "Chi phí dịch vụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn dịch vụ mua ngoài.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thanh toán dịch vụ mua ngoài cho máy thi công",
+            "dinh_khoan": "Nợ 6237 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "6238",
+        "ten": "Chi phí bằng tiền khác",
+        "cap": 2,
+        "ban_chat": "Chi phí bằng tiền mặt khác phục vụ máy thi công.",
+        "pham_vi_su_dung": "Chi phí tiền mặt",
+        "ket_cau": {
+          "no": "Chi phí phát sinh",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi tiền mặt khác cho máy thi công",
+            "dinh_khoan": "Nợ 6238 / Có 111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "627",
+    "ten": "Chi phí sản xuất chung",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 77",
+    "ban_chat": "Phản ánh chi phí sản xuất chung, quản lý phân xưởng, hao phí, khấu hao, dịch vụ mua ngoài.",
+    "nguyen_tac_ke_toan": "Theo chứng từ, hóa đơn thực tế phát sinh.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "6271",
+        "ten": "Chi phí nhân viên phân xưởng",
+        "cap": 2,
+        "ban_chat": "Tiền lương nhân viên quản lý phân xưởng",
+        "pham_vi_su_dung": "Nhân viên quản lý phân xưởng",
+        "ket_cau": {
+          "no": "Trả lương nhân viên",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo bảng lương và chứng từ thanh toán.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trả lương nhân viên phân xưởng",
+            "dinh_khoan": "Nợ 6271 / Có 3341"
+          }
+        ]
+      },
+      {
+        "ma": "6272",
+        "ten": "Chi phí nguyên, vật liệu",
+        "cap": 2,
+        "ban_chat": "Nguyên, vật liệu dùng chung phân xưởng",
+        "pham_vi_su_dung": "Nguyên vật liệu dùng chung",
+        "ket_cau": {
+          "no": "Chi phí vật liệu",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo thực tế tiêu hao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tiêu hao nguyên liệu chung phân xưởng",
+            "dinh_khoan": "Nợ 6272 / Có 152, 153"
+          }
+        ]
+      },
+      {
+        "ma": "6273",
+        "ten": "Chi phí dụng cụ sản xuất",
+        "cap": 2,
+        "ban_chat": "CCDC dùng chung phân xưởng",
+        "pham_vi_su_dung": "Công cụ, dụng cụ dùng chung",
+        "ket_cau": {
+          "no": "Chi phí dụng cụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo thực tế sử dụng CCDC.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tiêu hao CCDC dùng chung",
+            "dinh_khoan": "Nợ 6273 / Có 153"
+          }
+        ]
+      },
+      {
+        "ma": "6274",
+        "ten": "Chi phí khấu hao TSCĐ",
+        "cap": 2,
+        "ban_chat": "Khấu hao TSCĐ phân xưởng",
+        "pham_vi_su_dung": "Khấu hao máy móc, thiết bị",
+        "ket_cau": {
+          "no": "Chi phí khấu hao",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo phương pháp khấu hao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khấu hao thiết bị phân xưởng tháng 12",
+            "dinh_khoan": "Nợ 6274 / Có 214"
+          }
+        ]
+      },
+      {
+        "ma": "6277",
+        "ten": "Chi phí dịch vụ mua ngoài",
+        "cap": 2,
+        "ban_chat": "Chi phí dịch vụ mua ngoài phục vụ sản xuất chung",
+        "pham_vi_su_dung": "Dịch vụ mua ngoài phân xưởng",
+        "ket_cau": {
+          "no": "Chi phí dịch vụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn dịch vụ mua ngoài.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thanh toán dịch vụ mua ngoài",
+            "dinh_khoan": "Nợ 6277 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "6278",
+        "ten": "Chi phí bằng tiền khác",
+        "cap": 2,
+        "ban_chat": "Chi phí tiền mặt khác phục vụ sản xuất chung",
+        "pham_vi_su_dung": "Tiền mặt phục vụ phân xưởng",
+        "ket_cau": {
+          "no": "Chi phí phát sinh",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi tiền mặt khác cho phân xưởng",
+            "dinh_khoan": "Nợ 6278 / Có 111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "631",
+    "ten": "Giá thành sản xuất",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 77",
+    "ban_chat": "Phản ánh chi phí sản xuất dở dang hoặc đã hoàn thành sản phẩm.",
+    "nguyen_tac_ke_toan": "Ghi nhận chi phí phát sinh theo thực tế sản xuất.",
+    "ket_cau": {
+      "no": "Chi phí sản xuất phát sinh",
+      "co": "Chuyển sang giá vốn hoặc kết chuyển chi phí"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Chuyển chi phí NVL trực tiếp sang giá thành",
+        "dinh_khoan": "Nợ 631 / Có 621"
+      },
+      {
+        "nghiep_vu": "Chuyển chi phí nhân công trực tiếp sang giá thành",
+        "dinh_khoan": "Nợ 631 / Có 622"
+      }
+    ]
+  },
+  {
+    "ma": "632",
+    "ten": "Giá vốn hàng bán",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 78",
+    "ban_chat": "Phản ánh giá vốn của hàng hóa, sản phẩm đã bán.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi hàng bán thực tế phát sinh.",
+    "ket_cau": {
+      "no": "Giá vốn hàng bán phát sinh",
+      "co": "Giảm giá vốn"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Xuất kho hàng hóa bán",
+        "dinh_khoan": "Nợ 632 / Có 156"
+      },
+      {
+        "nghiep_vu": "Xuất kho thành phẩm bán",
+        "dinh_khoan": "Nợ 632 / Có 1551"
+      }
+    ]
+  },
+  {
+    "ma": "635",
+    "ten": "Chi phí tài chính",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 79",
+    "ban_chat": "Phản ánh chi phí lãi vay, chênh lệch tỷ giá, chi phí tài chính khác.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi phát sinh chi phí tài chính thực tế.",
+    "ket_cau": {
+      "no": "Chi phí tài chính phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Trả lãi vay ngân hàng",
+        "dinh_khoan": "Nợ 635 / Có 111, 112"
+      },
+      {
+        "nghiep_vu": "Chênh lệch tỷ giá tiền mặt ngoại tệ",
+        "dinh_khoan": "Nợ 635 / Có 1111"
+      }
+    ]
+  },
+  {
+    "ma": "641",
+    "ten": "Chi phí bán hàng",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 80",
+    "ban_chat": "Phản ánh chi phí phát sinh phục vụ bán hàng.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo chứng từ thực tế phát sinh.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "6411",
+        "ten": "Chi phí nhân viên",
+        "cap": 2,
+        "ban_chat": "Tiền lương, phụ cấp nhân viên bán hàng.",
+        "pham_vi_su_dung": "Nhân viên bán hàng, tiếp thị",
+        "ket_cau": {
+          "no": "Trả lương nhân viên",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo bảng lương và chứng từ trả lương.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trả lương nhân viên bán hàng",
+            "dinh_khoan": "Nợ 6411 / Có 3341"
+          }
+        ]
+      },
+      {
+        "ma": "6412",
+        "ten": "Chi phí nguyên vật liệu, bao bì",
+        "cap": 2,
+        "ban_chat": "Nguyên vật liệu, bao bì phục vụ đóng gói, bán hàng.",
+        "pham_vi_su_dung": "Vật liệu đóng gói",
+        "ket_cau": {
+          "no": "Chi phí vật liệu",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn, chứng từ tiêu hao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tiêu hao bao bì đóng gói",
+            "dinh_khoan": "Nợ 6412 / Có 152, 153"
+          }
+        ]
+      },
+      {
+        "ma": "6413",
+        "ten": "Chi phí dụng cụ, đồ dùng",
+        "cap": 2,
+        "ban_chat": "Công cụ, đồ dùng phục vụ bán hàng.",
+        "pham_vi_su_dung": "Dụng cụ bán hàng",
+        "ket_cau": {
+          "no": "Chi phí dụng cụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tiêu hao dụng cụ bán hàng",
+            "dinh_khoan": "Nợ 6413 / Có 153"
+          }
+        ]
+      },
+      {
+        "ma": "6414",
+        "ten": "Chi phí khấu hao TSCĐ",
+        "cap": 2,
+        "ban_chat": "Khấu hao TSCĐ phục vụ bán hàng.",
+        "pham_vi_su_dung": "Khấu hao máy móc, cửa hàng",
+        "ket_cau": {
+          "no": "Chi phí khấu hao",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo phương pháp khấu hao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khấu hao cửa hàng bán hàng tháng 12",
+            "dinh_khoan": "Nợ 6414 / Có 214"
+          }
+        ]
+      },
+      {
+        "ma": "6415",
+        "ten": "Chi phí bảo hành",
+        "cap": 2,
+        "ban_chat": "Chi phí bảo hành sản phẩm sau bán.",
+        "pham_vi_su_dung": "Bảo hành sản phẩm",
+        "ket_cau": {
+          "no": "Chi phí phát sinh",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo thực tế chi phí bảo hành.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi phí bảo hành sản phẩm tháng 12",
+            "dinh_khoan": "Nợ 6415 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "6417",
+        "ten": "Chi phí dịch vụ mua ngoài",
+        "cap": 2,
+        "ban_chat": "Chi phí dịch vụ bên ngoài phục vụ bán hàng.",
+        "pham_vi_su_dung": "Dịch vụ vận chuyển, marketing",
+        "ket_cau": {
+          "no": "Chi phí dịch vụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn dịch vụ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thanh toán dịch vụ marketing",
+            "dinh_khoan": "Nợ 6417 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "6418",
+        "ten": "Chi phí bằng tiền khác",
+        "cap": 2,
+        "ban_chat": "Chi phí tiền mặt khác phục vụ bán hàng.",
+        "pham_vi_su_dung": "Chi phí tiền mặt",
+        "ket_cau": {
+          "no": "Chi phí phát sinh",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi tiền mặt khác cho bán hàng",
+            "dinh_khoan": "Nợ 6418 / Có 111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "642",
+    "ten": "Chi phí quản lý doanh nghiệp",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 81",
+    "ban_chat": "Phản ánh chi phí phát sinh phục vụ quản lý doanh nghiệp.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo chứng từ thực tế phát sinh.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Hoàn nhập, giảm chi phí"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "6421",
+        "ten": "Chi phí nhân viên quản lý",
+        "cap": 2,
+        "ban_chat": "Tiền lương, phụ cấp nhân viên quản lý.",
+        "pham_vi_su_dung": "Nhân viên văn phòng, ban giám đốc",
+        "ket_cau": {
+          "no": "Trả lương nhân viên",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo bảng lương và chứng từ trả lương.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trả lương nhân viên văn phòng tháng 12",
+            "dinh_khoan": "Nợ 6421 / Có 3341"
+          }
+        ]
+      },
+      {
+        "ma": "6422",
+        "ten": "Chi phí vật liệu quản lý",
+        "cap": 2,
+        "ban_chat": "Nguyên vật liệu, văn phòng phẩm sử dụng cho quản lý.",
+        "pham_vi_su_dung": "Văn phòng phẩm, vật tư quản lý",
+        "ket_cau": {
+          "no": "Chi phí vật liệu",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn, chứng từ tiêu hao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Mua văn phòng phẩm sử dụng cho quản lý",
+            "dinh_khoan": "Nợ 6422 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "6423",
+        "ten": "Chi phí đồ dùng văn phòng",
+        "cap": 2,
+        "ban_chat": "Công cụ, đồ dùng phục vụ quản lý.",
+        "pham_vi_su_dung": "Dụng cụ, thiết bị văn phòng",
+        "ket_cau": {
+          "no": "Chi phí dụng cụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ thực tế sử dụng.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Tiêu hao CCDC văn phòng",
+            "dinh_khoan": "Nợ 6423 / Có 153"
+          }
+        ]
+      },
+      {
+        "ma": "6424",
+        "ten": "Chi phí khấu hao TSCĐ",
+        "cap": 2,
+        "ban_chat": "Khấu hao TSCĐ phục vụ quản lý doanh nghiệp.",
+        "pham_vi_su_dung": "Khấu hao máy móc, thiết bị văn phòng",
+        "ket_cau": {
+          "no": "Chi phí khấu hao",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo phương pháp khấu hao.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Khấu hao máy móc văn phòng tháng 12",
+            "dinh_khoan": "Nợ 6424 / Có 214"
+          }
+        ]
+      },
+      {
+        "ma": "6425",
+        "ten": "Thuế, phí và lệ phí",
+        "cap": 2,
+        "ban_chat": "Chi phí thuế, phí, lệ phí liên quan quản lý doanh nghiệp.",
+        "pham_vi_su_dung": "Thuế môn bài, lệ phí hành chính",
+        "ket_cau": {
+          "no": "Chi phí thuế, phí",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ thuế, phí.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nộp thuế môn bài năm 2025",
+            "dinh_khoan": "Nợ 6425 / Có 333"
+          }
+        ]
+      },
+      {
+        "ma": "6426",
+        "ten": "Chi phí dự phòng",
+        "cap": 2,
+        "ban_chat": "Các khoản dự phòng chi phí quản lý.",
+        "pham_vi_su_dung": "Dự phòng phải trả, dự phòng tổn thất",
+        "ket_cau": {
+          "no": "Chi phí dự phòng",
+          "co": "Hoàn nhập dự phòng"
+        },
+        "nguyen_tac_ke_toan": "Theo đánh giá và chính sách kế toán.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Trích lập dự phòng phải trả quản lý",
+            "dinh_khoan": "Nợ 6426 / Có 3524"
+          }
+        ]
+      },
+      {
+        "ma": "6427",
+        "ten": "Chi phí dịch vụ mua ngoài",
+        "cap": 2,
+        "ban_chat": "Chi phí dịch vụ bên ngoài phục vụ quản lý doanh nghiệp.",
+        "pham_vi_su_dung": "Dịch vụ kế toán, kiểm toán, IT",
+        "ket_cau": {
+          "no": "Chi phí dịch vụ",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo hóa đơn dịch vụ.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thanh toán dịch vụ kiểm toán",
+            "dinh_khoan": "Nợ 6427 / Có 111, 112"
+          }
+        ]
+      },
+      {
+        "ma": "6428",
+        "ten": "Chi phí bằng tiền khác",
+        "cap": 2,
+        "ban_chat": "Chi phí tiền mặt khác phục vụ quản lý doanh nghiệp.",
+        "pham_vi_su_dung": "Chi phí tiền mặt",
+        "ket_cau": {
+          "no": "Chi phí phát sinh",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Chi tiền mặt khác cho quản lý",
+            "dinh_khoan": "Nợ 6428 / Có 111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "711",
+    "ten": "Thu nhập khác",
+    "loai_tai_khoan": "Doanh thu",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 83",
+    "ban_chat": "Phản ánh các khoản thu nhập không thuộc doanh thu bán hàng, cung cấp dịch vụ hay hoạt động tài chính.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi thu nhập phát sinh thực tế và có chứng từ hợp pháp.",
+    "ket_cau": {
+      "no": "Giảm thu nhập",
+      "co": "Tăng thu nhập"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "7111",
+        "ten": "Thu nhập từ hoạt động bán phế liệu, hàng tồn không dùng",
+        "cap": 2,
+        "ban_chat": "Thu nhập từ việc bán các phế liệu hoặc hàng tồn kho không sử dụng được.",
+        "pham_vi_su_dung": "Bán phế liệu, hàng tồn kho loại bỏ",
+        "ket_cau": {
+          "no": "Giảm thu nhập",
+          "co": "Thu nhập phát sinh"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ bán phế liệu/hàng tồn.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Bán phế liệu sắt thép",
+            "dinh_khoan": "Nợ 111, 112 / Có 7111"
+          }
+        ]
+      },
+      {
+        "ma": "7112",
+        "ten": "Thu nhập từ thanh lý TSCĐ",
+        "cap": 2,
+        "ban_chat": "Thu nhập phát sinh từ việc thanh lý tài sản cố định.",
+        "pham_vi_su_dung": "Thanh lý TSCĐ",
+        "ket_cau": {
+          "no": "Giảm thu nhập",
+          "co": "Thu nhập thanh lý"
+        },
+        "nguyen_tac_ke_toan": "Theo biên bản thanh lý và chứng từ thu tiền.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Thanh lý xe ô tô công ty",
+            "dinh_khoan": "Nợ 111 / Có 7112"
+          }
+        ]
+      },
+      {
+        "ma": "7113",
+        "ten": "Thu nhập từ các khoản hỗ trợ, bồi thường",
+        "cap": 2,
+        "ban_chat": "Bao gồm các khoản bồi thường, hỗ trợ nhận được từ bên thứ ba.",
+        "pham_vi_su_dung": "Bồi thường thiệt hại, hỗ trợ từ đối tác, chính phủ",
+        "ket_cau": {
+          "no": "Giảm thu nhập",
+          "co": "Thu nhập phát sinh"
+        },
+        "nguyen_tac_ke_toan": "Theo hợp đồng, biên bản xác nhận thu nhập.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận bồi thường bảo hiểm cháy nổ",
+            "dinh_khoan": "Nợ 111 / Có 7113"
+          }
+        ]
+      },
+      {
+        "ma": "7118",
+        "ten": "Thu nhập khác",
+        "cap": 2,
+        "ban_chat": "Các khoản thu nhập phát sinh khác không thuộc các loại trên.",
+        "pham_vi_su_dung": "Thu nhập bất thường",
+        "ket_cau": {
+          "no": "Giảm thu nhập",
+          "co": "Thu nhập khác"
+        },
+        "nguyen_tac_ke_toan": "Theo chứng từ hợp pháp.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Nhận tiền phạt vi phạm hợp đồng",
+            "dinh_khoan": "Nợ 111 / Có 7118"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ma": "811",
+    "ten": "Chi phí khác",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 85",
+    "ban_chat": "Phản ánh các khoản chi phí phát sinh không thuộc chi phí SXKD, tài chính hay bán hàng.",
+    "nguyen_tac_ke_toan": "Ghi nhận khi chi phí phát sinh thực tế và có chứng từ hợp pháp.",
+    "ket_cau": {
+      "no": "Chi phí phát sinh",
+      "co": "Hoàn nhập hoặc giảm chi phí"
+    },
+    "tai_khoan_con": [],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Chi phí phạt vi phạm hợp đồng",
+        "dinh_khoan": "Nợ 811 / Có 111"
+      },
+      {
+        "nghiep_vu": "Chi phí tổ chức từ thiện, hỗ trợ xã hội",
+        "dinh_khoan": "Nợ 811 / Có 111, 112"
+      }
+    ]
+  },
+  {
+    "ma": "821",
+    "ten": "Chi phí thuế thu nhập doanh nghiệp",
+    "loai_tai_khoan": "Chi phí",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 86",
+    "ban_chat": "Phản ánh chi phí thuế TNDN doanh nghiệp phải nộp cho Nhà nước.",
+    "nguyen_tac_ke_toan": "Ghi nhận theo quyết toán thuế thực tế và ước tính chi phí thuế TNDN.",
+    "ket_cau": {
+      "no": "Chi phí thuế phát sinh",
+      "co": "Hoàn nhập hoặc giảm chi phí"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "8211",
+        "ten": "Chi phí thuế TNDN hiện hành",
+        "cap": 2,
+        "ban_chat": "Chi phí thuế TNDN phát sinh trong kỳ theo thu nhập chịu thuế.",
+        "pham_vi_su_dung": "Chi trả thuế TNDN hiện hành",
+        "ket_cau": {
+          "no": "Chi phí thuế phát sinh",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo quyết toán thuế hiện hành.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Kê khai và nộp thuế TNDN hiện hành tháng 12",
+            "dinh_khoan": "Nợ 8211 / Có 3334"
+          }
+        ]
+      },
+      {
+        "ma": "8212",
+        "ten": "Chi phí thuế TNDN hoãn lại",
+        "cap": 2,
+        "ban_chat": "Chi phí thuế TNDN hoãn lại do chênh lệch tạm thời giữa lợi nhuận kế toán và thu nhập chịu thuế.",
+        "pham_vi_su_dung": "Thuế TNDN hoãn lại theo chuẩn mực kế toán.",
+        "ket_cau": {
+          "no": "Chi phí thuế hoãn lại phát sinh",
+          "co": "Giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Theo chênh lệch tạm thời giữa giá trị kế toán và giá trị thuế.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Ghi nhận chi phí thuế TNDN hoãn lại kỳ 12",
+            "dinh_khoan": "Nợ 8212 / Có 214, 213"
+          }
+        ]
+      }
+    ],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Kê khai và nộp tổng chi phí thuế TNDN kỳ 12",
+        "dinh_khoan": "Nợ 821 / Có 3334"
+      }
+    ]
+  },
+  {
+    "ma": "911",
+    "ten": "Xác định kết quả kinh doanh",
+    "loai_tai_khoan": "Kết quả kinh doanh",
+    "cap": 1,
+    "can_cu": "Thông tư 200/2014/TT-BTC – Điều 89",
+    "ban_chat": "Phản ánh việc tổng hợp doanh thu, chi phí để xác định lợi nhuận hoặc lỗ trong kỳ kế toán.",
+    "nguyen_tac_ke_toan": "Kết chuyển doanh thu và chi phí cuối kỳ để xác định kết quả kinh doanh.",
+    "ket_cau": {
+      "no": "Chi phí và lỗ",
+      "co": "Doanh thu và lợi nhuận"
+    },
+    "tai_khoan_con": [
+      {
+        "ma": "9111",
+        "ten": "Doanh thu bán hàng và cung cấp dịch vụ",
+        "cap": 2,
+        "ban_chat": "Tổng hợp doanh thu từ hoạt động kinh doanh chính.",
+        "pham_vi_su_dung": "Bao gồm các doanh thu bán hàng hóa, thành phẩm, dịch vụ.",
+        "ket_cau": {
+          "no": "Giảm doanh thu",
+          "co": "Tăng doanh thu"
+        },
+        "nguyen_tac_ke_toan": "Chuyển số dư cuối kỳ từ các tài khoản doanh thu.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Kết chuyển doanh thu bán hàng và dịch vụ kỳ 12",
+            "dinh_khoan": "Nợ 511 / Có 9111"
+          }
+        ]
+      },
+      {
+        "ma": "9112",
+        "ten": "Chi phí sản xuất, kinh doanh",
+        "cap": 2,
+        "ban_chat": "Tổng hợp chi phí phát sinh trong kỳ.",
+        "pham_vi_su_dung": "Bao gồm chi phí nguyên liệu, nhân công, sản xuất chung, bán hàng, quản lý doanh nghiệp.",
+        "ket_cau": {
+          "no": "Chi phí phát sinh",
+          "co": "Hoàn nhập, giảm chi phí"
+        },
+        "nguyen_tac_ke_toan": "Chuyển số dư cuối kỳ từ các tài khoản chi phí.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Kết chuyển chi phí sản xuất, kinh doanh kỳ 12",
+            "dinh_khoan": "Nợ 9112 / Có 621, 622, 623, 627, 641, 642"
+          }
+        ]
+      },
+      {
+        "ma": "9118",
+        "ten": "Thu nhập, chi phí khác",
+        "cap": 2,
+        "ban_chat": "Tổng hợp các khoản thu nhập khác và chi phí khác.",
+        "pham_vi_su_dung": "Thu nhập và chi phí ngoài hoạt động kinh doanh chính.",
+        "ket_cau": {
+          "no": "Chi phí khác",
+          "co": "Thu nhập khác"
+        },
+        "nguyen_tac_ke_toan": "Chuyển số dư cuối kỳ từ tài khoản thu nhập và chi phí khác.",
+        "vi_du_dinh_khoan": [
+          {
+            "nghiep_vu": "Kết chuyển thu nhập khác và chi phí khác kỳ 12",
+            "dinh_khoan": "Nợ 711, 811 / Có 9118"
+          }
+        ]
+      }
+    ],
+    "vi_du_dinh_khoan": [
+      {
+        "nghiep_vu": "Xác định kết quả kinh doanh kỳ 12",
+        "dinh_khoan": "Nợ 911 / Có 421 (lợi nhuận sau thuế chưa phân phối) hoặc Nợ 421 / Có 911 nếu lỗ"
+      }
+    ]
+  }
+]

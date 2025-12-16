@@ -1,0 +1,61 @@
+{
+  "ma": "421",
+  "ten": "Lợi nhuận sau thuế chưa phân phối",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 72",
+  "ban_chat": "Phản ánh lợi nhuận sau thuế chưa được phân phối cho chủ sở hữu.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo kết quả xác định lợi nhuận sau thuế.",
+  "ket_cau": {
+    "no": "Trích lợi nhuận cho chi phí hoặc quỹ",
+    "co": "Lợi nhuận tăng"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "4211",
+      "ten": "Lợi nhuận sau thuế chưa phân phối năm trước",
+      "cap": 2,
+      "ban_chat": "Lợi nhuận từ các năm trước chưa phân phối.",
+      "pham_vi_su_dung": "Theo dõi lợi nhuận chưa phân phối từ các năm trước.",
+      "ket_cau": {
+        "no": "Chuyển lợi nhuận sang năm nay hoặc trích lập quỹ",
+        "co": "Giảm lợi nhuận chưa phân phối"
+      },
+      "nguyen_tac_ke_toan": "Theo báo cáo kết quả kinh doanh các năm trước.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chuyển lợi nhuận chưa phân phối sang năm nay",
+          "dinh_khoan": "Nợ 4211 / Có 4212"
+        }
+      ]
+    },
+    {
+      "ma": "4212",
+      "ten": "Lợi nhuận sau thuế chưa phân phối năm nay",
+      "cap": 2,
+      "ban_chat": "Lợi nhuận năm nay chưa phân phối.",
+      "pham_vi_su_dung": "Theo dõi lợi nhuận năm hiện tại chưa phân phối cho chủ sở hữu.",
+      "ket_cau": {
+        "no": "Trích lập quỹ, chi trả cổ tức",
+        "co": "Tăng lợi nhuận chưa phân phối"
+      },
+      "nguyen_tac_ke_toan": "Theo quyết toán lợi nhuận sau thuế năm hiện tại.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Xác định lợi nhuận sau thuế năm nay",
+          "dinh_khoan": "Nợ 911 / Có 4212"
+        }
+      ]
+    }
+  ],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Trích lập quỹ đầu tư phát triển từ lợi nhuận chưa phân phối",
+      "dinh_khoan": "Nợ 421 / Có 412"
+    },
+    {
+      "nghiep_vu": "Chi trả cổ tức cho cổ đông từ lợi nhuận chưa phân phối",
+      "dinh_khoan": "Nợ 421 / Có 111, 112"
+    }
+  ]
+}

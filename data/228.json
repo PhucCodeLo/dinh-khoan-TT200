@@ -1,0 +1,49 @@
+{
+  "ma": "228",
+  "ten": "Đầu tư khác",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 39",
+  "ban_chat": "Các khoản đầu tư không thuộc 221, 222 hoặc 217.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc; đánh giá lại nếu cần.",
+  "ket_cau": {
+    "no": "Đầu tư phát sinh",
+    "co": "Thu hồi, bán"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "2281",
+      "ten": "Đầu tư góp vốn vào đơn vị khác",
+      "cap": 2,
+      "ban_chat": "Góp vốn vào đơn vị không kiểm soát.",
+      "pham_vi_su_dung": "Đầu tư dài hạn nhằm sinh lợi.",
+      "ket_cau": {
+        "no": "Góp vốn",
+        "co": "Thu hồi vốn, chia lợi nhuận"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Góp vốn vào công ty khác",
+          "dinh_khoan": "Nợ 2281 / Có 112"
+        }
+      ]
+    },
+    {
+      "ma": "2288",
+      "ten": "Đầu tư khác",
+      "cap": 2,
+      "ban_chat": "Các khoản đầu tư không thuộc danh mục khác.",
+      "pham_vi_su_dung": "Đầu tư ngắn hoặc dài hạn.",
+      "ket_cau": {
+        "no": "Mua đầu tư khác",
+        "co": "Bán hoặc thu hồi đầu tư"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua trái phiếu doanh nghiệp",
+          "dinh_khoan": "Nợ 2288 / Có 112"
+        }
+      ]
+    }
+  ]
+}

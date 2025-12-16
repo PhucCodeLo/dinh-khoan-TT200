@@ -1,0 +1,51 @@
+{
+  "ma": "133",
+  "ten": "Thuế GTGT được khấu trừ",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 32",
+  "ban_chat": "Phản ánh số thuế GTGT đầu vào được khấu trừ.",
+  "nguyen_tac_ke_toan": "Chỉ ghi nhận thuế GTGT được khấu trừ hợp pháp.",
+  "ket_cau": {
+    "no": "Thuế GTGT đầu vào được khấu trừ",
+    "co": "Thuế GTGT đã khấu trừ hoặc không được khấu trừ"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "1331",
+      "ten": "Thuế GTGT được khấu trừ của hàng hóa, dịch vụ",
+      "cap": 2,
+      "ban_chat": "Thuế GTGT đầu vào của hàng hóa, dịch vụ.",
+      "pham_vi_su_dung": "Mua hàng hóa, dịch vụ chịu thuế GTGT.",
+      "ket_cau": {
+        "no": "Thuế GTGT đầu vào",
+        "co": "Thuế GTGT đã khấu trừ"
+      },
+      "nguyen_tac_ke_toan": "Căn cứ hóa đơn GTGT hợp pháp.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua hàng hóa chịu thuế GTGT",
+          "dinh_khoan": "Nợ 1331 / Có 111, 112, 331"
+        }
+      ]
+    },
+    {
+      "ma": "1332",
+      "ten": "Thuế GTGT được khấu trừ của TSCĐ",
+      "cap": 2,
+      "ban_chat": "Thuế GTGT đầu vào của tài sản cố định.",
+      "pham_vi_su_dung": "Mua sắm TSCĐ chịu thuế GTGT.",
+      "ket_cau": {
+        "no": "Thuế GTGT đầu vào của TSCĐ",
+        "co": "Thuế GTGT đã khấu trừ"
+      },
+      "nguyen_tac_ke_toan": "Khấu trừ theo quy định thuế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua TSCĐ chịu thuế GTGT",
+          "dinh_khoan": "Nợ 1332 / Có 111, 112, 331"
+        }
+      ]
+    }
+  ]
+}

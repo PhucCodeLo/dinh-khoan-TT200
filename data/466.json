@@ -1,0 +1,20 @@
+{
+  "ma": "466",
+  "ten": "Nguồn kinh phí đã hình thành TSCĐ",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 75",
+  "ban_chat": "Phản ánh phần kinh phí đã được sử dụng để hình thành tài sản cố định.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi TSCĐ được hình thành từ nguồn kinh phí sự nghiệp.",
+  "ket_cau": {
+    "no": "Sử dụng kinh phí",
+    "co": "Chuyển kinh phí thành TSCĐ"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Hình thành TSCĐ từ nguồn kinh phí",
+      "dinh_khoan": "Nợ 211, 212 / Có 466"
+    }
+  ]
+}

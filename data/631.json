@@ -1,0 +1,24 @@
+{
+  "ma": "631",
+  "ten": "Giá thành sản xuất",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 77",
+  "ban_chat": "Phản ánh chi phí sản xuất dở dang hoặc đã hoàn thành sản phẩm.",
+  "nguyen_tac_ke_toan": "Ghi nhận chi phí phát sinh theo thực tế sản xuất.",
+  "ket_cau": {
+    "no": "Chi phí sản xuất phát sinh",
+    "co": "Chuyển sang giá vốn hoặc kết chuyển chi phí"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Chuyển chi phí NVL trực tiếp sang giá thành",
+      "dinh_khoan": "Nợ 631 / Có 621"
+    },
+    {
+      "nghiep_vu": "Chuyển chi phí nhân công trực tiếp sang giá thành",
+      "dinh_khoan": "Nợ 631 / Có 622"
+    }
+  ]
+}

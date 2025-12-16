@@ -1,0 +1,20 @@
+{
+  "ma": "347",
+  "ten": "Thuế thu nhập hoãn lại phải trả",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 60",
+  "ban_chat": "Phản ánh số thuế TNDN hoãn lại phải trả.",
+  "nguyen_tac_ke_toan": "Theo số liệu quyết toán thuế, phân loại ngắn hạn hoặc dài hạn.",
+  "ket_cau": {
+    "no": "Phát sinh thuế TNDN hoãn lại",
+    "co": "Trích nộp thuế"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Tính thuế TNDN hoãn lại phải trả",
+      "dinh_khoan": "Nợ 821 / Có 347"
+    }
+  ]
+}

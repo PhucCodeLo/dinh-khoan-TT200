@@ -1,0 +1,39 @@
+{
+  "ma": "334",
+  "ten": "Phải trả người lao động",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 52",
+  "ban_chat": "Phản ánh các khoản phải trả cho người lao động, bao gồm lương, thưởng, BHXH.",
+  "nguyen_tac_ke_toan": "Theo lương thực tế và hợp đồng lao động.",
+  "ket_cau": {
+    "no": "Chi phí lương phát sinh",
+    "co": "Thanh toán cho nhân viên"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3341",
+      "ten": "Phải trả công nhân viên",
+      "cap": 2,
+      "ban_chat": "Lương, thưởng phải trả cho nhân viên.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trả lương nhân viên tháng 12",
+          "dinh_khoan": "Nợ 622 / Có 3341"
+        }
+      ]
+    },
+    {
+      "ma": "3348",
+      "ten": "Phải trả người lao động khác",
+      "cap": 2,
+      "ban_chat": "Các khoản khác phải trả người lao động, như tạm ứng, trợ cấp.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi trợ cấp cho nhân viên",
+          "dinh_khoan": "Nợ 622 / Có 3348"
+        }
+      ]
+    }
+  ]
+}

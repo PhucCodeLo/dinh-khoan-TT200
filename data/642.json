@@ -1,0 +1,159 @@
+{
+  "ma": "642",
+  "ten": "Chi phí quản lý doanh nghiệp",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 81",
+  "ban_chat": "Phản ánh chi phí phát sinh phục vụ quản lý doanh nghiệp.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo chứng từ thực tế phát sinh.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Hoàn nhập, giảm chi phí"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "6421",
+      "ten": "Chi phí nhân viên quản lý",
+      "cap": 2,
+      "ban_chat": "Tiền lương, phụ cấp nhân viên quản lý.",
+      "pham_vi_su_dung": "Nhân viên văn phòng, ban giám đốc",
+      "ket_cau": {
+        "no": "Trả lương nhân viên",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo bảng lương và chứng từ trả lương.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trả lương nhân viên văn phòng tháng 12",
+          "dinh_khoan": "Nợ 6421 / Có 3341"
+        }
+      ]
+    },
+    {
+      "ma": "6422",
+      "ten": "Chi phí vật liệu quản lý",
+      "cap": 2,
+      "ban_chat": "Nguyên vật liệu, văn phòng phẩm sử dụng cho quản lý.",
+      "pham_vi_su_dung": "Văn phòng phẩm, vật tư quản lý",
+      "ket_cau": {
+        "no": "Chi phí vật liệu",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn, chứng từ tiêu hao.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua văn phòng phẩm sử dụng cho quản lý",
+          "dinh_khoan": "Nợ 6422 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "6423",
+      "ten": "Chi phí đồ dùng văn phòng",
+      "cap": 2,
+      "ban_chat": "Công cụ, đồ dùng phục vụ quản lý.",
+      "pham_vi_su_dung": "Dụng cụ, thiết bị văn phòng",
+      "ket_cau": {
+        "no": "Chi phí dụng cụ",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ thực tế sử dụng.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Tiêu hao CCDC văn phòng",
+          "dinh_khoan": "Nợ 6423 / Có 153"
+        }
+      ]
+    },
+    {
+      "ma": "6424",
+      "ten": "Chi phí khấu hao TSCĐ",
+      "cap": 2,
+      "ban_chat": "Khấu hao TSCĐ phục vụ quản lý doanh nghiệp.",
+      "pham_vi_su_dung": "Khấu hao máy móc, thiết bị văn phòng",
+      "ket_cau": {
+        "no": "Chi phí khấu hao",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo phương pháp khấu hao.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Khấu hao máy móc văn phòng tháng 12",
+          "dinh_khoan": "Nợ 6424 / Có 214"
+        }
+      ]
+    },
+    {
+      "ma": "6425",
+      "ten": "Thuế, phí và lệ phí",
+      "cap": 2,
+      "ban_chat": "Chi phí thuế, phí, lệ phí liên quan quản lý doanh nghiệp.",
+      "pham_vi_su_dung": "Thuế môn bài, lệ phí hành chính",
+      "ket_cau": {
+        "no": "Chi phí thuế, phí",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ thuế, phí.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nộp thuế môn bài năm 2025",
+          "dinh_khoan": "Nợ 6425 / Có 333"
+        }
+      ]
+    },
+    {
+      "ma": "6426",
+      "ten": "Chi phí dự phòng",
+      "cap": 2,
+      "ban_chat": "Các khoản dự phòng chi phí quản lý.",
+      "pham_vi_su_dung": "Dự phòng phải trả, dự phòng tổn thất",
+      "ket_cau": {
+        "no": "Chi phí dự phòng",
+        "co": "Hoàn nhập dự phòng"
+      },
+      "nguyen_tac_ke_toan": "Theo đánh giá và chính sách kế toán.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích lập dự phòng phải trả quản lý",
+          "dinh_khoan": "Nợ 6426 / Có 3524"
+        }
+      ]
+    },
+    {
+      "ma": "6427",
+      "ten": "Chi phí dịch vụ mua ngoài",
+      "cap": 2,
+      "ban_chat": "Chi phí dịch vụ bên ngoài phục vụ quản lý doanh nghiệp.",
+      "pham_vi_su_dung": "Dịch vụ kế toán, kiểm toán, IT",
+      "ket_cau": {
+        "no": "Chi phí dịch vụ",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn dịch vụ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thanh toán dịch vụ kiểm toán",
+          "dinh_khoan": "Nợ 6427 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "6428",
+      "ten": "Chi phí bằng tiền khác",
+      "cap": 2,
+      "ban_chat": "Chi phí tiền mặt khác phục vụ quản lý doanh nghiệp.",
+      "pham_vi_su_dung": "Chi phí tiền mặt",
+      "ket_cau": {
+        "no": "Chi phí phát sinh",
+        "co": "Giảm chi phí"
+      },
+      "nguyen_tac_ke_toan": "Theo chứng từ thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi tiền mặt khác cho quản lý",
+          "dinh_khoan": "Nợ 6428 / Có 111"
+        }
+      ]
+    }
+  ]
+}

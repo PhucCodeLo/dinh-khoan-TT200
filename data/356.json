@@ -1,0 +1,43 @@
+{
+  "ma": "356",
+  "ten": "Quỹ phát triển khoa học và công nghệ",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 63",
+  "ban_chat": "Phản ánh quỹ phát triển khoa học, công nghệ phục vụ nghiên cứu và phát triển.",
+  "nguyen_tac_ke_toan": "Trích lập theo quyết định doanh nghiệp và quy định pháp luật.",
+  "ket_cau": {
+    "no": "Trích lập quỹ",
+    "co": "Chi sử dụng quỹ"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3561",
+      "ten": "Quỹ phát triển khoa học và công nghệ",
+      "cap": 2,
+      "ban_chat": "Quỹ dùng cho nghiên cứu phát triển chung.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích lập quỹ phát triển KHCN",
+          "dinh_khoan": "Nợ 811 / Có 3561"
+        },
+        {
+          "nghiep_vu": "Chi nghiên cứu phát triển",
+          "dinh_khoan": "Nợ 3561 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "3562",
+      "ten": "Quỹ phát triển khoa học và công nghệ đã hình thành TSCĐ",
+      "cap": 2,
+      "ban_chat": "Quỹ dùng để hình thành TSCĐ nghiên cứu phát triển.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Sử dụng quỹ hình thành TSCĐ KHCN",
+          "dinh_khoan": "Nợ 211 / Có 3562"
+        }
+      ]
+    }
+  ]
+}

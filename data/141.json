@@ -1,0 +1,20 @@
+{
+  "ma": "141",
+  "ten": "Tạm ứng",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 31",
+  "ban_chat": "Phản ánh các khoản tiền hoặc vật tư đã tạm ứng cho người lao động.",
+  "nguyen_tac_ke_toan": "Phải thanh toán dứt điểm trước khi tạm ứng tiếp.",
+  "ket_cau": {
+    "no": "Tạm ứng",
+    "co": "Thanh toán tạm ứng"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Tạm ứng tiền cho nhân viên",
+      "dinh_khoan": "Nợ 141 / Có 111"
+    }
+  ]
+}

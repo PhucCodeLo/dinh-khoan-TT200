@@ -1,0 +1,65 @@
+{
+  "ma": "413",
+  "ten": "Chênh lệch tỷ giá hối đoái",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 67",
+  "ban_chat": "Phản ánh chênh lệch tỷ giá từ các khoản mục ngoại tệ thuộc vốn chủ sở hữu.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi chuyển đổi hoặc đánh giá lại các khoản mục tiền tệ ngoại tệ.",
+  "ket_cau": {
+    "no": "Lỗ tỷ giá",
+    "co": "Lãi tỷ giá"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "4131",
+      "ten": "Chênh lệch tỷ giá do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ",
+      "cap": 2,
+      "ban_chat": "Chênh lệch tỷ giá từ việc đánh giá lại cuối kỳ.",
+      "pham_vi_su_dung": "Áp dụng cho các khoản tiền, các khoản phải thu/phải trả bằng ngoại tệ đang theo dõi.",
+      "ket_cau": {
+        "no": "Lỗ tỷ giá khi đánh giá lại",
+        "co": "Lãi tỷ giá khi đánh giá lại"
+      },
+      "nguyen_tac_ke_toan": "Theo đánh giá lại cuối kỳ các khoản mục tiền tệ ngoại tệ theo tỷ giá thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Đánh giá ngoại tệ cuối kỳ tăng giá trị",
+          "dinh_khoan": "Nợ 1122 / Có 4131"
+        },
+        {
+          "nghiep_vu": "Đánh giá ngoại tệ cuối kỳ giảm giá trị",
+          "dinh_khoan": "Nợ 4131 / Có 1122"
+        }
+      ]
+    },
+    {
+      "ma": "4132",
+      "ten": "Chênh lệch tỷ giá hối đoái trong giai đoạn trước hoạt động",
+      "cap": 2,
+      "ban_chat": "Chênh lệch tỷ giá phát sinh trước khi đưa vào hoạt động.",
+      "pham_vi_su_dung": "Áp dụng cho các khoản đầu tư, vốn góp, và giao dịch trước khi hoạt động chính thức.",
+      "ket_cau": {
+        "no": "Lỗ tỷ giá trước khi đưa vào hoạt động",
+        "co": "Lãi tỷ giá trước khi đưa vào hoạt động"
+      },
+      "nguyen_tac_ke_toan": "Theo đánh giá lại tỷ giá trong giai đoạn trước khi hạch toán vào hoạt động chính.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chênh lệch tỷ giá trước khi đưa vào hoạt động",
+          "dinh_khoan": "Nợ 1122 / Có 4132"
+        },
+        {
+          "nghiep_vu": "Chênh lệch tỷ giá giảm trước khi đưa vào hoạt động",
+          "dinh_khoan": "Nợ 4132 / Có 1122"
+        }
+      ]
+    }
+  ],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Chuyển chênh lệch tỷ giá vào lợi nhuận chưa phân phối",
+      "dinh_khoan": "Nợ 413 / Có 421"
+    }
+  ]
+}

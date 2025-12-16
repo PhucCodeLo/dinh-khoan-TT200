@@ -1,0 +1,65 @@
+{
+  "ma": "461",
+  "ten": "Nguồn kinh phí sự nghiệp",
+  "loai_tai_khoan": "Vốn chủ sở hữu",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 74",
+  "ban_chat": "Phản ánh nguồn kinh phí phục vụ hoạt động sự nghiệp.",
+  "nguyen_tac_ke_toan": "Theo quyết định phân bổ kinh phí và ghi nhận thực tế sử dụng.",
+  "ket_cau": {
+    "no": "Sử dụng kinh phí",
+    "co": "Nhận kinh phí"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "4611",
+      "ten": "Nguồn kinh phí sự nghiệp năm trước",
+      "cap": 2,
+      "ban_chat": "Kinh phí chưa sử dụng của năm trước.",
+      "pham_vi_su_dung": "Theo dõi nguồn kinh phí còn lại từ năm trước.",
+      "ket_cau": {
+        "no": "Chuyển sang năm nay hoặc chi trả",
+        "co": "Giảm nguồn kinh phí năm trước"
+      },
+      "nguyen_tac_ke_toan": "Theo quyết toán kinh phí thực tế của năm trước.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chuyển nguồn kinh phí chưa sử dụng sang năm nay",
+          "dinh_khoan": "Nợ 4611 / Có 4612"
+        }
+      ]
+    },
+    {
+      "ma": "4612",
+      "ten": "Nguồn kinh phí sự nghiệp năm nay",
+      "cap": 2,
+      "ban_chat": "Kinh phí được phân bổ cho năm hiện tại.",
+      "pham_vi_su_dung": "Ghi nhận kinh phí được phân bổ cho các hoạt động sự nghiệp trong năm.",
+      "ket_cau": {
+        "no": "Chi sử dụng kinh phí",
+        "co": "Nhận kinh phí phân bổ"
+      },
+      "nguyen_tac_ke_toan": "Theo quyết định phân bổ kinh phí năm hiện tại.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận kinh phí sự nghiệp năm nay từ ngân sách",
+          "dinh_khoan": "Nợ 111, 112 / Có 4612"
+        },
+        {
+          "nghiep_vu": "Chi cho các hoạt động sự nghiệp",
+          "dinh_khoan": "Nợ 611, 642 / Có 4612"
+        }
+      ]
+    }
+  ],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Trích nguồn kinh phí sự nghiệp cho quỹ khen thưởng",
+      "dinh_khoan": "Nợ 461 / Có 353"
+    },
+    {
+      "nghiep_vu": "Chi hỗ trợ hoạt động sự nghiệp",
+      "dinh_khoan": "Nợ 611, 642 / Có 461"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "ma": "331",
+  "ten": "Phải trả cho người bán",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 50",
+  "ban_chat": "Phản ánh các khoản nợ phải trả cho nhà cung cấp hàng hóa, dịch vụ.",
+  "pham_vi_su_dung": "Theo dõi các khoản phải trả cho nhà cung cấp, bao gồm hàng hóa, dịch vụ, chi phí phát sinh.",
+  "nguyen_tac_ke_toan": "Ghi nhận khi nhận hóa đơn hoặc chứng từ hợp pháp.",
+  "ket_cau": {
+    "no": "Thanh toán cho người bán",
+    "co": "Phát sinh nợ phải trả"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Nhận hóa đơn mua hàng hóa",
+      "dinh_khoan": "Nợ 156 / Có 331"
+    },
+    {
+      "nghiep_vu": "Thanh toán tiền cho nhà cung cấp",
+      "dinh_khoan": "Nợ 331 / Có 111, 112"
+    }
+  ]
+}

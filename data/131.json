@@ -1,0 +1,69 @@
+{
+  "ma": "131",
+  "ten": "Phải thu của khách hàng",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 29",
+  "ban_chat": "Phản ánh số tiền khách hàng còn nợ doanh nghiệp sau khi bán hàng hóa, cung cấp dịch vụ.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo hóa đơn bán hàng, hợp đồng, chứng từ liên quan.",
+  "ket_cau": {
+    "no": "Phát sinh doanh thu bán hàng chưa thu tiền",
+    "co": "Khách hàng thanh toán, giảm nợ"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Bán hàng hóa chịu thanh toán sau",
+      "dinh_khoan": "Nợ 131 / Có 511"
+    },
+    {
+      "nghiep_vu": "Khách hàng thanh toán tiền hàng",
+      "dinh_khoan": "Nợ 112 / Có 131"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1311",
+      "ten": "Phải thu khách hàng nội địa",
+      "cap": 2,
+      "ban_chat": "Các khoản phải thu từ khách hàng trong nước.",
+      "pham_vi_su_dung": "Bán hàng hóa, cung cấp dịch vụ nội địa chưa thu tiền.",
+      "ket_cau": {
+        "no": "Bán hàng chịu thanh toán",
+        "co": "Khách hàng trả tiền"
+      },
+      "nguyen_tac_ke_toan": "Theo hóa đơn bán hàng nội địa.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán hàng nội địa chịu thanh toán",
+          "dinh_khoan": "Nợ 1311 / Có 511"
+        },
+        {
+          "nghiep_vu": "Khách hàng nội địa thanh toán",
+          "dinh_khoan": "Nợ 112 / Có 1311"
+        }
+      ]
+    },
+    {
+      "ma": "1312",
+      "ten": "Phải thu khách hàng nước ngoài",
+      "cap": 2,
+      "ban_chat": "Các khoản phải thu từ khách hàng nước ngoài.",
+      "pham_vi_su_dung": "Bán hàng xuất khẩu, dịch vụ cung cấp cho khách nước ngoài chưa thu tiền.",
+      "ket_cau": {
+        "no": "Bán hàng xuất khẩu",
+        "co": "Khách hàng thanh toán"
+      },
+      "nguyen_tac_ke_toan": "Theo hợp đồng xuất khẩu và hóa đơn.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Bán hàng hóa xuất khẩu chịu thanh toán",
+          "dinh_khoan": "Nợ 1312 / Có 511"
+        },
+        {
+          "nghiep_vu": "Khách hàng nước ngoài thanh toán",
+          "dinh_khoan": "Nợ 112 / Có 1312"
+        }
+      ]
+    }
+  ]
+}

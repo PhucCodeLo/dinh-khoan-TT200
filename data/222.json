@@ -1,0 +1,25 @@
+{
+  "ma": "222",
+  "ten": "Đầu tư vào công ty liên doanh, liên kết",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 38",
+  "ban_chat": "Phản ánh giá trị đầu tư vào các công ty liên doanh, liên kết.",
+  "pham_vi_su_dung": "Theo dõi toàn bộ khoản đầu tư vào các công ty liên doanh và liên kết.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá gốc và điều chỉnh theo phương pháp vốn chủ sở hữu; đánh giá giảm giá trị nếu có tổn thất.",
+  "ket_cau": {
+    "no": "Đầu tư phát sinh",
+    "co": "Thu hồi hoặc chuyển nhượng"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Góp vốn vào công ty liên doanh",
+      "dinh_khoan": "Nợ 222 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Thu hồi vốn góp từ công ty liên doanh",
+      "dinh_khoan": "Nợ 111, 112 / Có 222"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ma": "171",
+  "ten": "Giao dịch mua bán lại trái phiếu chính phủ",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 29",
+  "ban_chat": "Phản ánh các giao dịch mua bán lại trái phiếu chính phủ nhằm mục đích ngắn hạn.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo giá giao dịch thực tế và lãi phát sinh.",
+  "ket_cau": {
+    "no": "Mua trái phiếu",
+    "co": "Bán trái phiếu"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Mua trái phiếu chính phủ",
+      "dinh_khoan": "Nợ 171 / Có 112"
+    },
+    {
+      "nghiep_vu": "Bán trái phiếu chính phủ",
+      "dinh_khoan": "Nợ 112 / Có 171"
+    }
+  ]
+}

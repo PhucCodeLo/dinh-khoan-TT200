@@ -1,0 +1,75 @@
+{
+  "ma": "112",
+  "ten": "Tiền gửi Ngân hàng",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 25",
+  "ban_chat": "Phản ánh số tiền hiện có và tình hình biến động tiền gửi tại ngân hàng.",
+  "nguyen_tac_ke_toan": "Ghi nhận căn cứ vào giấy báo Có, báo Nợ và sao kê ngân hàng.",
+  "ket_cau": {
+    "no": "Tiền gửi tăng",
+    "co": "Tiền gửi giảm"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Doanh nghiệp nộp tiền mặt vào ngân hàng",
+      "dinh_khoan": "Nợ 112 / Có 111"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1121",
+      "ten": "Tiền Việt Nam",
+      "cap": 2,
+      "ban_chat": "Tiền gửi ngân hàng bằng VND.",
+      "pham_vi_su_dung": "Dùng cho giao dịch không dùng tiền mặt bằng VND.",
+      "ket_cau": {
+        "no": "Nộp tiền, thu tiền qua ngân hàng",
+        "co": "Chi tiền, chuyển khoản"
+      },
+      "nguyen_tac_ke_toan": "Theo số thực tế trên sao kê.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Khách hàng chuyển khoản thanh toán",
+          "dinh_khoan": "Nợ 1121 / Có 131"
+        }
+      ]
+    },
+    {
+      "ma": "1122",
+      "ten": "Ngoại tệ",
+      "cap": 2,
+      "ban_chat": "Tiền gửi ngân hàng bằng ngoại tệ.",
+      "pham_vi_su_dung": "Dùng cho giao dịch ngoại tệ qua ngân hàng.",
+      "ket_cau": {
+        "no": "Thu ngoại tệ",
+        "co": "Chi ngoại tệ"
+      },
+      "nguyen_tac_ke_toan": "Quy đổi theo tỷ giá giao dịch thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Nhận tiền USD qua ngân hàng từ khách hàng",
+          "dinh_khoan": "Nợ 1122 / Có 131"
+        }
+      ]
+    },
+    {
+      "ma": "1123",
+      "ten": "Vàng tiền tệ",
+      "cap": 2,
+      "ban_chat": "Vàng tiền tệ gửi tại ngân hàng.",
+      "pham_vi_su_dung": "Doanh nghiệp gửi vàng tại ngân hàng để bảo quản hoặc thanh toán.",
+      "ket_cau": {
+        "no": "Gửi vàng vào ngân hàng",
+        "co": "Rút vàng ra"
+      },
+      "nguyen_tac_ke_toan": "Theo giá thực tế tại thời điểm phát sinh.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Doanh nghiệp gửi vàng tiền tệ vào ngân hàng",
+          "dinh_khoan": "Nợ 1123 / Có 1113"
+        }
+      ]
+    }
+  ]
+}

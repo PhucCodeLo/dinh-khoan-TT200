@@ -1,0 +1,25 @@
+{
+  "ma": "244",
+  "ten": "Cầm cố, thế chấp, ký quỹ, ký cược",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 44",
+  "ban_chat": "Phản ánh giá trị tài sản doanh nghiệp dùng làm cầm cố, thế chấp, ký quỹ hoặc ký cược.",
+  "pham_vi_su_dung": "Theo dõi tài sản doanh nghiệp đang cầm cố, thế chấp hoặc ký quỹ, ký cược với bên thứ ba.",
+  "nguyen_tac_ke_toan": "Theo dõi chi tiết từng giao dịch, khi hoàn trả sẽ hạch toán giảm.",
+  "ket_cau": {
+    "no": "Giao tài sản cầm cố, ký quỹ",
+    "co": "Nhận lại tài sản hoặc hoàn trả tiền"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Giao tiền ký quỹ cho đối tác",
+      "dinh_khoan": "Nợ 244 / Có 111, 112"
+    },
+    {
+      "nghiep_vu": "Nhận lại tài sản cầm cố",
+      "dinh_khoan": "Nợ 111 / Có 244"
+    }
+  ]
+}

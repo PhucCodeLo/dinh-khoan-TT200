@@ -1,0 +1,20 @@
+{
+  "ma": "621",
+  "ten": "Chi phí nguyên liệu, vật liệu trực tiếp",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 74",
+  "ban_chat": "Phản ánh chi phí nguyên liệu, vật liệu trực tiếp sử dụng trong sản xuất.",
+  "nguyen_tac_ke_toan": "Theo thực tế tiêu hao nguyên liệu, vật liệu.",
+  "ket_cau": {
+    "no": "Chi phí phát sinh",
+    "co": "Hoàn nhập, giảm chi phí"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Sử dụng nguyên liệu sản xuất",
+      "dinh_khoan": "Nợ 621 / Có 152, 153"
+    }
+  ]
+}

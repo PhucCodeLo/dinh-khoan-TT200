@@ -1,0 +1,20 @@
+{
+  "ma": "622",
+  "ten": "Chi phí nhân công trực tiếp",
+  "loai_tai_khoan": "Chi phí",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 75",
+  "ban_chat": "Phản ánh tiền lương, phụ cấp cho công nhân trực tiếp sản xuất.",
+  "nguyen_tac_ke_toan": "Ghi nhận theo bảng lương và chứng từ thanh toán.",
+  "ket_cau": {
+    "no": "Chi phí nhân công phát sinh",
+    "co": "Hoàn nhập, giảm chi phí"
+  },
+  "tai_khoan_con": [],
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Trả lương công nhân sản xuất",
+      "dinh_khoan": "Nợ 622 / Có 3341"
+    }
+  ]
+}

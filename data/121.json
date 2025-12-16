@@ -1,0 +1,87 @@
+{
+  "ma": "121",
+  "ten": "Chứng khoán kinh doanh",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 27",
+  "ban_chat": "Phản ánh giá trị và tình hình biến động của các loại chứng khoán doanh nghiệp nắm giữ nhằm mục đích kinh doanh.",
+  "nguyen_tac_ke_toan": "Chứng khoán kinh doanh được ghi nhận theo giá gốc; cuối kỳ được đánh giá lại theo giá trị hợp lý.",
+  "ket_cau": {
+    "no": "Giá mua chứng khoán kinh doanh",
+    "co": "Giá bán hoặc giá trị chứng khoán kinh doanh đã thanh lý"
+  },
+  "vi_du_dinh_khoan": [
+    {
+      "nghiep_vu": "Doanh nghiệp mua chứng khoán để kinh doanh bằng tiền gửi ngân hàng",
+      "dinh_khoan": "Nợ 121 / Có 112"
+    }
+  ],
+  "tai_khoan_con": [
+    {
+      "ma": "1211",
+      "ten": "Cổ phiếu",
+      "cap": 2,
+      "ban_chat": "Phản ánh giá trị cổ phiếu mua với mục đích kinh doanh.",
+      "pham_vi_su_dung": "Cổ phiếu nắm giữ ngắn hạn để bán kiếm lời.",
+      "ket_cau": {
+        "no": "Mua cổ phiếu",
+        "co": "Bán cổ phiếu"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo giá mua thực tế.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua cổ phiếu niêm yết để kinh doanh",
+          "dinh_khoan": "Nợ 1211 / Có 112"
+        },
+        {
+          "nghiep_vu": "Bán cổ phiếu kinh doanh thu tiền về ngân hàng",
+          "dinh_khoan": "Nợ 112 / Có 1211"
+        }
+      ]
+    },
+    {
+      "ma": "1212",
+      "ten": "Trái phiếu",
+      "cap": 2,
+      "ban_chat": "Phản ánh giá trị trái phiếu mua nhằm mục đích kinh doanh.",
+      "pham_vi_su_dung": "Trái phiếu nắm giữ ngắn hạn.",
+      "ket_cau": {
+        "no": "Mua trái phiếu",
+        "co": "Bán trái phiếu"
+      },
+      "nguyen_tac_ke_toan": "Theo giá gốc, đánh giá lại cuối kỳ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua trái phiếu doanh nghiệp để kinh doanh",
+          "dinh_khoan": "Nợ 1212 / Có 112"
+        },
+        {
+          "nghiep_vu": "Bán trái phiếu kinh doanh",
+          "dinh_khoan": "Nợ 112 / Có 1212"
+        }
+      ]
+    },
+    {
+      "ma": "1218",
+      "ten": "Chứng khoán và công cụ tài chính khác",
+      "cap": 2,
+      "ban_chat": "Các công cụ tài chính khác dùng cho mục đích kinh doanh.",
+      "pham_vi_su_dung": "Chứng chỉ quỹ, hợp đồng phái sinh, công cụ tài chính khác.",
+      "ket_cau": {
+        "no": "Mua công cụ tài chính",
+        "co": "Bán hoặc thanh lý"
+      },
+      "nguyen_tac_ke_toan": "Ghi nhận theo giá trị hợp lý hoặc giá gốc theo quy định.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua chứng chỉ quỹ để kinh doanh",
+          "dinh_khoan": "Nợ 1218 / Có 112"
+        },
+        {
+          "nghiep_vu": "Bán chứng chỉ quỹ kinh doanh",
+          "dinh_khoan": "Nợ 112 / Có 1218"
+        }
+      ]
+    }
+  ]
+}

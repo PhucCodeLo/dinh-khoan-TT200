@@ -1,0 +1,66 @@
+{
+  "ma": "241",
+  "ten": "Xây dựng cơ bản dở dang",
+  "loai_tai_khoan": "Tài sản",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 41",
+  "ban_chat": "Phản ánh giá trị chi phí đầu tư xây dựng cơ bản chưa hoàn thành đưa vào sử dụng.",
+  "nguyen_tac_ke_toan": "Ghi nhận chi phí thực tế phát sinh theo tiến độ xây dựng.",
+  "ket_cau": {
+    "no": "Chi phí xây dựng phát sinh",
+    "co": "Hoàn thành đưa vào sử dụng hoặc thanh lý"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "2411",
+      "ten": "Mua sắm TSCĐ",
+      "cap": 2,
+      "ban_chat": "Chi phí mua sắm TSCĐ cho công trình xây dựng.",
+      "pham_vi_su_dung": "Nhập vật tư, máy móc phục vụ xây dựng.",
+      "ket_cau": {
+        "no": "Mua sắm TSCĐ",
+        "co": "Sử dụng hoặc chuyển sang 211, 212"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Mua máy móc xây dựng",
+          "dinh_khoan": "Nợ 2411 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "2412",
+      "ten": "Xây dựng cơ bản",
+      "cap": 2,
+      "ban_chat": "Chi phí xây dựng công trình.",
+      "pham_vi_su_dung": "Chi phí nhân công, vật liệu, thuê ngoài xây dựng.",
+      "ket_cau": {
+        "no": "Chi phí xây dựng phát sinh",
+        "co": "Hoàn thành đưa vào sử dụng"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Thanh toán chi phí xây dựng",
+          "dinh_khoan": "Nợ 2412 / Có 111, 112, 331"
+        }
+      ]
+    },
+    {
+      "ma": "2413",
+      "ten": "Sửa chữa lớn TSCĐ",
+      "cap": 2,
+      "ban_chat": "Chi phí sửa chữa lớn tài sản cố định trong quá trình xây dựng cơ bản.",
+      "pham_vi_su_dung": "Chi phí nâng cấp, cải tạo công trình.",
+      "ket_cau": {
+        "no": "Chi phí sửa chữa",
+        "co": "Hoàn thành đưa vào TSCĐ"
+      },
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Chi phí sửa chữa lớn công trình",
+          "dinh_khoan": "Nợ 2413 / Có 111, 112"
+        }
+      ]
+    }
+  ]
+}

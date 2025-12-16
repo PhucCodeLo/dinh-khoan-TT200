@@ -1,0 +1,75 @@
+{
+  "ma": "353",
+  "ten": "Quỹ khen thưởng phúc lợi",
+  "loai_tai_khoan": "Nợ phải trả",
+  "cap": 1,
+  "can_cu": "Thông tư 200/2014/TT-BTC – Điều 62",
+  "ban_chat": "Phản ánh các quỹ khen thưởng, phúc lợi của doanh nghiệp cho người lao động.",
+  "nguyen_tac_ke_toan": "Theo quy chế quỹ và quyết định của doanh nghiệp.",
+  "ket_cau": {
+    "no": "Trích lập quỹ",
+    "co": "Chi sử dụng quỹ"
+  },
+  "tai_khoan_con": [
+    {
+      "ma": "3531",
+      "ten": "Quỹ khen thưởng",
+      "cap": 2,
+      "ban_chat": "Quỹ khen thưởng cho cán bộ, nhân viên.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích quỹ khen thưởng",
+          "dinh_khoan": "Nợ 811 / Có 3531"
+        },
+        {
+          "nghiep_vu": "Chi thưởng cho nhân viên",
+          "dinh_khoan": "Nợ 3531 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "3532",
+      "ten": "Quỹ phúc lợi",
+      "cap": 2,
+      "ban_chat": "Quỹ phục vụ phúc lợi cho nhân viên.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích lập quỹ phúc lợi",
+          "dinh_khoan": "Nợ 811 / Có 3532"
+        },
+        {
+          "nghiep_vu": "Chi phúc lợi cho nhân viên",
+          "dinh_khoan": "Nợ 3532 / Có 111, 112"
+        }
+      ]
+    },
+    {
+      "ma": "3533",
+      "ten": "Quỹ phúc lợi đã hình thành TSCĐ",
+      "cap": 2,
+      "ban_chat": "Quỹ phúc lợi dùng để hình thành TSCĐ.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Sử dụng quỹ phúc lợi hình thành TSCĐ",
+          "dinh_khoan": "Nợ 211 / Có 3533"
+        }
+      ]
+    },
+    {
+      "ma": "3534",
+      "ten": "Quỹ thưởng ban quản lý điều hành công ty",
+      "cap": 2,
+      "ban_chat": "Quỹ thưởng cho ban quản lý điều hành.",
+      "vi_du_dinh_khoan": [
+        {
+          "nghiep_vu": "Trích lập quỹ thưởng ban quản lý",
+          "dinh_khoan": "Nợ 811 / Có 3534"
+        },
+        {
+          "nghiep_vu": "Chi thưởng ban quản lý",
+          "dinh_khoan": "Nợ 3534 / Có 111, 112"
+        }
+      ]
+    }
+  ]
+}
